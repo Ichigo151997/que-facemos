@@ -456,6 +456,26 @@
   },
   {
     "title": {
+      "gl": "Obradoiro de animación stop motion con Fernando Cortizo",
+      "es": "Taller de animación stop motion con Fernando Cortizo"
+    },
+    "date": "2026-12-19",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo",
+    "registration_info": "8-15 anos. Inscrición: oficinacinenarua@gmail.com"
+  },
+  {
+    "title": {
       "gl": "Obradoiro de postais de Nadal con acuarelas e lettering",
       "es": "Obradoiro de postais de Nadal con acuarelas e lettering"
     },
@@ -491,6 +511,44 @@
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
     "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro: Decoración e estilismo da mesa de festa",
+      "es": "Taller: Decoración y estilismo de la mesa festiva"
+    },
+    "date": "2026-12-19",
+    "time": "17:30",
+    "end_time": "19:00",
+    "town": "Lugo",
+    "venue": "Fábrica da Luz",
+    "category": "Talleres",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo",
+    "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e"
+  },
+  {
+    "title": {
+      "gl": "Concerto familiar de Mamá Cabra",
+      "es": "Concierto familiar de Mamá Cabra"
+    },
+    "date": "2026-12-19",
+    "time": "18:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
   },
   {
     "title": {
@@ -589,6 +647,26 @@
   },
   {
     "title": {
+      "gl": "Obradoiro: Centros de mesa suspendidos con musgo",
+      "es": "Taller: Centros de mesa suspendidos con musgo"
+    },
+    "date": "2026-12-20",
+    "time": "11:00",
+    "end_time": "13:00",
+    "town": "Lugo",
+    "venue": "Espazo Orixe, Coliving Artístico Municipal",
+    "category": "Artesania",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo",
+    "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -623,6 +701,24 @@
     "verified_on": "2026-12-17",
     "time": "19:30",
     "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Concerto de Nadal da Xove Orquestra de Lugo Terra Nova",
+      "es": "Concierto de Navidad de la Joven Orquesta de Lugo Terra Nova"
+    },
+    "date": "2026-12-20",
+    "time": "19:30",
+    "town": "Lugo",
+    "venue": "Auditorio Fuxan os Ventos",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/xove-orquestra-de-lugo-terra-nova-ofrecera-o-seu-concerto-de-nadal-este-domingo-no-auditorio",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
   },
   {
     "title": {
@@ -673,6 +769,44 @@
     "end_time": "21:30",
     "registration_url": "https://formulario.xuventudelugo.gal/",
     "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
+      "gl": "As veladas do Gabinete",
+      "es": "Las veladas del Gabinete"
+    },
+    "date": "2026-12-21",
+    "time": "21:15",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro de animación stop motion con Fernando Cortizo",
+      "es": "Taller de animación stop motion con Fernando Cortizo"
+    },
+    "date": "2026-12-22",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo",
+    "registration_info": "8-15 anos. Inscrición: oficinacinenarua@gmail.com"
   },
   {
     "title": {
@@ -795,6 +929,44 @@
     "modality": "presencial",
     "price": null,
     "source_id": "cultura:157338"
+  },
+  {
+    "title": {
+      "gl": "As veladas do Gabinete",
+      "es": "Las veladas del Gabinete"
+    },
+    "date": "2026-12-22",
+    "time": "21:15",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro de animación stop motion con Fernando Cortizo",
+      "es": "Taller de animación stop motion con Fernando Cortizo"
+    },
+    "date": "2026-12-23",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo",
+    "registration_info": "8-15 anos. Inscrición: oficinacinenarua@gmail.com"
   },
   {
     "title": {
@@ -970,6 +1142,43 @@
   },
   {
     "title": {
+      "gl": "As veladas do Gabinete",
+      "es": "Las veladas del Gabinete"
+    },
+    "date": "2026-12-23",
+    "time": "21:15",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2026-12-24",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
       "gl": "Cartas desde o Polo Norte",
       "es": "Cartas desde el Polo Norte"
     },
@@ -1067,6 +1276,25 @@
     "verified_on": "2026-12-17",
     "time": "11:00",
     "end_time": "13:00",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2026-12-26",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo"
   },
   {
@@ -1172,6 +1400,25 @@
   },
   {
     "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2026-12-27",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -1230,6 +1477,25 @@
   },
   {
     "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2026-12-28",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
       "gl": "Taller de Galletas Navideñas para Niños de 9 a 12 años (Christmas Cookies Workshop)",
       "es": "Taller de Galletas Navideñas para Niños de 9 a 12 años (Christmas Cookies Workshop)"
     },
@@ -1248,6 +1514,26 @@
     "time": "12:00",
     "end_time": "14:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/56681"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro: Cociña de aproveitamento do Nadal",
+      "es": "Taller: Cocina de aprovechamiento navideño"
+    },
+    "date": "2026-12-28",
+    "time": "12:00",
+    "end_time": "13:30",
+    "town": "Lugo",
+    "venue": "Fábrica da Luz",
+    "category": "Gastronomia",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo",
+    "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e"
   },
   {
     "title": {
@@ -1288,6 +1574,43 @@
   },
   {
     "title": {
+      "gl": "As veladas do Gabinete",
+      "es": "Las veladas del Gabinete"
+    },
+    "date": "2026-12-28",
+    "time": "21:15",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2026-12-29",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -1322,6 +1645,43 @@
     "verified_on": "2026-12-17",
     "time": "20:00",
     "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "As veladas do Gabinete",
+      "es": "Las veladas del Gabinete"
+    },
+    "date": "2026-12-29",
+    "time": "21:15",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2026-12-30",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
   },
   {
     "title": {
@@ -1378,6 +1738,42 @@
     "verified_on": "2026-12-17",
     "time": "18:00",
     "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Concerto de Acordeireta",
+      "es": "Concierto de Acordeireta"
+    },
+    "date": "2026-12-30",
+    "time": "19:30",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "As veladas do Gabinete",
+      "es": "Las veladas del Gabinete"
+    },
+    "date": "2026-12-30",
+    "time": "21:15",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
   },
   {
     "title": {
@@ -1521,6 +1917,25 @@
   },
   {
     "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2027-01-02",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
       "gl": "Os Bolechas van á cabalgata dos Reis Magos",
       "es": "Os Bolechas van á cabalgata dos Reis Magos"
     },
@@ -1604,6 +2019,25 @@
   },
   {
     "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2027-01-03",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
       "gl": "Cousiñas xeitosas: Nadal!",
       "es": "Manualidades: ¡Navidad!"
     },
@@ -1664,6 +2098,25 @@
   },
   {
     "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2027-01-04",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -1718,6 +2171,24 @@
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
     "source_id": "ataquilla:x3amm345-galicia-magic-fest-viveiro"
+  },
+  {
+    "title": {
+      "gl": "As veladas do Gabinete",
+      "es": "Las veladas del Gabinete"
+    },
+    "date": "2027-01-04",
+    "time": "21:15",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
   },
   {
     "title": {
