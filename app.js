@@ -28,7 +28,7 @@ function setLabels(){
  document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));
  $('q').placeholder=t('searchPlaceholder');$('lang').textContent=lang==='gl'?'ES':'GL';$('lang').setAttribute('aria-label',lang==='gl'?'Cambiar a castellano':'Cambiar a galego');
  $('prevMonth').setAttribute('aria-label',t('prev'));$('nextMonth').setAttribute('aria-label',t('next'));
- const towns=[...new Set(events.map(e=>e.town).filter(Boolean))].sort((a,b)=>a.localeCompare(b,locale()));
+ const towns=[...new Set(events.map(e=>e.town).filter(town=>town&&norm(town.trim())!=='online'))].sort((a,b)=>a.localeCompare(b,locale()));
  setOptions('town',towns.map(x=>[x,x]),'allTowns');setOptions('kind',cats.map(x=>[x,t(x)]),'allCategories');setOptions('audience',audiences.map(x=>[x,t(x)]),'allAges');setOptions('modality',Object.entries(modes).map(([v,k])=>[v,t(k)]),'allModes');setOptions('price',[['free',t('free')],['paid',t('paid')],['unknown',t('unknown')]],'allPrices');setOptions('sourceType',['public','private','association','municipality','directory'].map(x=>[x,t(x)]),'allTypes');
  $('chips').replaceChildren();cats.slice(0,6).forEach(cat=>{const b=el('button',null,t(cat));b.type='button';b.dataset.cat=cat;b.addEventListener('click',()=>{$('kind').value=$('kind').value===cat?'':cat;selectedDay=null;render()});$('chips').append(b)});
 }
