@@ -19,6 +19,26 @@
   ],
   "candidates": [
     {
+      "name": "Axenda cultural municipal Lugo — concertos, teatro e humor",
+      "url": "https://concellodelugo.gal/gl/turismo/axenda-en-curso",
+      "type": "municipal_agenda",
+      "status": "candidate_pending_validation",
+      "priority": "high",
+      "integration_strategy": "review_concerts_theatre_comedy_events",
+      "publish_policy": "manual_verification",
+      "notes": "Verificar cartel, data, recinto, entradas e ligazón oficial antes de publicar."
+    },
+    {
+      "name": "Auditorio Municipal Gustavo Freire — programación de espectáculos",
+      "url": "https://www.lugo.gal/",
+      "type": "performing_arts_venue",
+      "status": "candidate_pending_validation",
+      "priority": "high",
+      "integration_strategy": "review_concerts_theatre_comedy_events",
+      "publish_policy": "manual_verification",
+      "notes": "Verificar cartel, data, recinto, entradas e ligazón oficial antes de publicar."
+    },
+    {
       "name": "Cántigas e Frores — cursos e obradoiros tradicionais",
       "url": "https://www.cantigasefrores.gal/",
       "type": "traditional_culture_association",
@@ -276,7 +296,12 @@
       "curso monográfico construción pandeiro Lugo",
       "obradoiro fabricación pandeireta Lugo",
       "masterclass baile tradicional galego Lugo",
-      "curso pandeiro con mestre asociación Lugo"
+      "curso pandeiro con mestre asociación Lugo",
+      "concertos Lugo provincia 2027",
+      "teatro Lugo provincia programación",
+      "monólogos humor Lugo entradas",
+      "espectáculos culturais Lugo concellos",
+      "música en directo Lugo axenda"
     ],
     "verification_fields": [
       "title",
@@ -285,6 +310,6 @@
       "venue",
       "source_url"
     ],
-    "notes": "Instagram é prioritario para descubrir eventos; non implica acceso automático nin permiso de extracción. Non publicar anuncios sen data e lugar comprobados."
+    "notes": "Instagram é prioritario para descubrir eventos; non implica acceso automático nin permiso de extracción. Non publicar anuncios sen data e lugar comprobados. Priorizar tamén concertos, teatro, monólogos, comedia e espectáculos en toda a provincia; verificar datas, recinto e venda de entradas."
   }
 }
