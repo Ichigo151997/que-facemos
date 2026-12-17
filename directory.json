@@ -1,0 +1,1789 @@
+{
+  "updated_on": "2026-12-17",
+  "description": {
+    "gl": "Fontes para descubrir actividades. As ligazóns de directorio e redes son candidatas, non eventos confirmados.",
+    "es": "Fuentes para descubrir actividades. Los enlaces de directorio y redes son candidatos, no eventos confirmados."
+  },
+  "sources": [
+    {
+      "name": "Xuventude Lugo",
+      "url": "https://concellodelugo.gal/gl/general-temas/xuventude",
+      "kind": "public",
+      "area": "Lugo",
+      "topics": [
+        "Obradoiros",
+        "Xuventude",
+        "Natureza"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Vida Láctea / Lug Open Factory",
+      "url": "https://www.lugopenfactory.com/es/home/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Tecnoloxía",
+        "Lecer",
+        "Formación"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Escola Rural de Tempo Libre (ERTL)",
+      "url": "https://www.lugopenfactory.com/es/school/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Cursos",
+        "Lecer"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "UNED — extensión universitaria",
+      "url": "https://extension.uned.es/indice",
+      "kind": "public",
+      "area": "Provincia / online",
+      "topics": [
+        "Cursos",
+        "Cultura",
+        "Tecnoloxía"
+      ],
+      "channel": "official",
+      "status": "import_tested"
+    },
+    {
+      "name": "UNED Lugo e aulas",
+      "url": "https://extension.uned.es/indice/idcentro/41",
+      "kind": "public",
+      "area": "Provincia",
+      "topics": [
+        "Cursos",
+        "Obradoiros"
+      ],
+      "channel": "official",
+      "status": "import_tested"
+    },
+    {
+      "name": "Cultura de Galicia",
+      "url": "https://www.cultura.gal/gl/axenda",
+      "kind": "public",
+      "area": "Galicia / Lugo",
+      "topics": [
+        "Cultura",
+        "Obradoiros"
+      ],
+      "channel": "official",
+      "status": "import_tested"
+    },
+    {
+      "name": "Turismo Lugo — Nadal 2026",
+      "url": "https://mapas.lugo.gal/es/navidad-2026",
+      "kind": "public",
+      "area": "Lugo",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Familia"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Concello de Monforte — cultura",
+      "url": "https://www.monfortedelemos.es/es/cultura/actualidad",
+      "kind": "public",
+      "area": "Monforte de Lemos",
+      "topics": [
+        "Cultura",
+        "Obradoiros"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Concello de Lugo — axenda",
+      "url": "https://concellodelugo.gal/gl/turismo/axenda-en-curso",
+      "kind": "public",
+      "area": "Lugo",
+      "topics": [
+        "Cultura",
+        "Plans"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "O Vello Cárcere",
+      "url": "https://www.ovellocarceredelugo.gal",
+      "kind": "public",
+      "area": "Lugo",
+      "topics": [
+        "Cultura",
+        "Obradoiros"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Biblioteca Pública de Lugo",
+      "url": "https://bibliotecas.xunta.gal/lugo/",
+      "kind": "public",
+      "area": "Lugo",
+      "topics": [
+        "Lectura",
+        "Obradoiros"
+      ],
+      "channel": "official",
+      "status": "candidate"
+    },
+    {
+      "name": "USC Campus Terra",
+      "url": "https://www.usc.gal/",
+      "kind": "public",
+      "area": "Lugo",
+      "topics": [
+        "Cursos",
+        "Cultura",
+        "Deporte"
+      ],
+      "channel": "official",
+      "status": "candidate"
+    },
+    {
+      "name": "Escola de Arte Ramón Falcón",
+      "url": "https://concellodelugo.gal/es/localizaciones/escuela-de-arte-y-superior-de-diseno-ramon-falcon",
+      "kind": "public",
+      "area": "Lugo",
+      "topics": [
+        "Arte",
+        "Deseño"
+      ],
+      "channel": "directory",
+      "status": "manual_review"
+    },
+    {
+      "name": "Centros de convivencia",
+      "url": "https://concellodelugo.gal/gl/actuacions/programa-de-animacion-sociocultural",
+      "kind": "public",
+      "area": "Lugo",
+      "topics": [
+        "Obradoiros",
+        "Familia",
+        "Deporte"
+      ],
+      "channel": "official",
+      "status": "candidate"
+    },
+    {
+      "name": "Registro municipal de asociacións",
+      "url": "https://concellodelugo.gal/es/actuaciones/registro-municipal-de-asociaciones",
+      "kind": "directory",
+      "area": "Lugo",
+      "topics": [
+        "Asociacións",
+        "Veciñanza"
+      ],
+      "channel": "directory",
+      "status": "candidate"
+    },
+    {
+      "name": "Asociacións sociais Concello de Lugo",
+      "url": "https://concellodelugo.gal/es/general-temas/asociaciones-sociales",
+      "kind": "directory",
+      "area": "Lugo",
+      "topics": [
+        "Asociacións",
+        "Obradoiros"
+      ],
+      "channel": "directory",
+      "status": "manual_review"
+    },
+    {
+      "name": "Pangea — recursos sociais",
+      "url": "https://pangea.gal/asociacion-cultural-mil-cores",
+      "kind": "directory",
+      "area": "Lugo",
+      "topics": [
+        "Asociacións",
+        "Arte"
+      ],
+      "channel": "directory",
+      "status": "manual_review"
+    },
+    {
+      "name": "Atopa Saúde — recursos de asociacións",
+      "url": "https://observatoriosaudepublica.sergas.gal/es/atopa-saude/asociacion-mil-colores",
+      "kind": "directory",
+      "area": "Lugo",
+      "topics": [
+        "Asociacións",
+        "Benestar"
+      ],
+      "channel": "directory",
+      "status": "manual_review"
+    },
+    {
+      "name": "Deputación de Lugo — guías e empresas turísticas",
+      "url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos",
+      "kind": "directory",
+      "area": "Provincia",
+      "topics": [
+        "Natureza",
+        "Turismo",
+        "Rutas"
+      ],
+      "channel": "directory",
+      "status": "manual_review"
+    },
+    {
+      "name": "Deputación de Lugo — turismo activo",
+      "url": "https://turismo.deputacionlugo.gal/es/desfruta/turismoactivoegolf",
+      "kind": "directory",
+      "area": "Provincia",
+      "topics": [
+        "Deporte",
+        "Natureza"
+      ],
+      "channel": "directory",
+      "status": "manual_review"
+    },
+    {
+      "name": "AGETAN — empresas turismo activo",
+      "url": "https://turismodeaventuraengalicia.es/empresas/",
+      "kind": "directory",
+      "area": "Galicia / Lugo",
+      "topics": [
+        "Natureza",
+        "Deporte"
+      ],
+      "channel": "directory",
+      "status": "manual_review"
+    },
+    {
+      "name": "Artesanía de Galicia — artesáns",
+      "url": "https://artesaniadegalicia.xunta.gal/gl/taxonomy/term/162",
+      "kind": "directory",
+      "area": "Viveiro",
+      "topics": [
+        "Arte",
+        "Obradoiros"
+      ],
+      "channel": "directory",
+      "status": "manual_review"
+    },
+    {
+      "name": "Quod Fecit",
+      "url": "https://quodfecit.com/shop/17-talleres-y-cursos-presenciales",
+      "kind": "private",
+      "area": "Lugo",
+      "topics": [
+        "Arte",
+        "Cerámica",
+        "Fotografía",
+        "Obradoiros"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Telarete Cerámica",
+      "url": "https://telareteceramica.com/",
+      "kind": "private",
+      "area": "Lugo",
+      "topics": [
+        "Cerámica",
+        "Obradoiros"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Pan de Plata",
+      "url": "https://www.pandeplata77.es/",
+      "kind": "private",
+      "area": "Lugo",
+      "topics": [
+        "Restauración",
+        "Scrapbooking",
+        "Obradoiros"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Let's Dance Lugo",
+      "url": "https://letsdancelugo.es/",
+      "kind": "private",
+      "area": "Lugo",
+      "topics": [
+        "Danza",
+        "Deporte",
+        "Masterclass"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Gravitty",
+      "url": "https://gravitty.es/",
+      "kind": "private",
+      "area": "Lugo",
+      "topics": [
+        "Danza",
+        "Deporte"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "É Ribeira Project",
+      "url": "https://www.instagram.com/eribeiraproject/",
+      "kind": "private",
+      "area": "Monforte de Lemos",
+      "topics": [
+        "Cerámica",
+        "Arte",
+        "Fotografía"
+      ],
+      "channel": "social",
+      "status": "manual_review",
+      "evidence_url": "https://www.paxinasgalegas.es/e-ribeira-project-722309em.html"
+    },
+    {
+      "name": "Regal Cerámica",
+      "url": "https://regalceramica-online.com/",
+      "kind": "private",
+      "area": "Viveiro",
+      "topics": [
+        "Cerámica",
+        "Arte",
+        "Obradoiros"
+      ],
+      "channel": "official",
+      "status": "manual_review",
+      "evidence_url": "https://amarinalucense.gal/es/ceramica-regal-otero"
+    },
+    {
+      "name": "Artesanía do Pasatempo",
+      "url": "https://www.artesaniadopasatempo.eu/actividades/",
+      "kind": "private",
+      "area": "Mondoñedo",
+      "topics": [
+        "Cerámica",
+        "Kintsugi",
+        "Obradoiros"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Clavicémbalo",
+      "url": "https://www.clavicembalo.gal/",
+      "kind": "private",
+      "area": "Lugo",
+      "topics": [
+        "Música",
+        "Teatro",
+        "Cultura"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Club Fluvial de Lugo",
+      "url": "https://ccnorte.com/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Deporte",
+        "Carreiras"
+      ],
+      "channel": "registration",
+      "status": "manual_review",
+      "evidence_url": "https://mapas.lugo.gal/es/navidad-2026/resource/san-silvestre-de-lugo"
+    },
+    {
+      "name": "AJE Lugo",
+      "url": "https://www.ajelugo.com/servicios/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Cursos",
+        "Emprendemento",
+        "Obradoiros"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Mil Cores",
+      "url": "https://www.facebook.com/Mil-Cores-697582586938319/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Arte",
+        "Fotografía",
+        "Obradoiros"
+      ],
+      "channel": "social",
+      "status": "manual_review",
+      "evidence_url": "https://pangea.gal/asociacion-cultural-mil-cores"
+    },
+    {
+      "name": "Hipócrita Teatro",
+      "url": "https://hipocritateatro.blogspot.com/p/quen-somos.html?m=1",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Teatro",
+        "Cursos",
+        "Cultura"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "ADEGA Lugo",
+      "url": "https://adega.gal/directorio.php?id=4&sec=4",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Natureza",
+        "Roteiros",
+        "Obradoiros"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Sociedade Micolóxica Lucus",
+      "url": "https://www.smlucus.org",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate"
+    },
+    {
+      "name": "Sociedad Filarmónica de Lugo",
+      "url": "https://www.filarmonicadelugo.com",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Música",
+        "Cultura"
+      ],
+      "channel": "official",
+      "status": "candidate"
+    },
+    {
+      "name": "Fonmiñá",
+      "url": "https://www.fonmiña.es",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Cine",
+        "Fotografía",
+        "Cultura"
+      ],
+      "channel": "official",
+      "status": "candidate"
+    },
+    {
+      "name": "Madia Leva",
+      "url": "https://observatoriosaudepublica.sergas.gal/es/atopa-saude/centro-social-madia-leva",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Cultura",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate"
+    },
+    {
+      "name": "FADAS Lugo",
+      "url": "https://www.instagram.com/fadaslugo/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Actividades",
+        "Obradoiros"
+      ],
+      "channel": "social",
+      "status": "candidate"
+    },
+    {
+      "name": "Ludus Gallaeciae",
+      "url": "https://www.instagram.com/ludusgallaeciae/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Actividades",
+        "Obradoiros"
+      ],
+      "channel": "social",
+      "status": "candidate"
+    },
+    {
+      "name": "Bico de Leite",
+      "url": "https://www.instagram.com/bicodeleite/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Actividades",
+        "Obradoiros"
+      ],
+      "channel": "social",
+      "status": "candidate"
+    },
+    {
+      "name": "GDR Comarca de Lugo",
+      "url": "https://www.instagram.com/gdrcomarcadelugo/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Actividades",
+        "Obradoiros"
+      ],
+      "channel": "social",
+      "status": "candidate"
+    },
+    {
+      "name": "Roq Sport",
+      "url": "https://www.roqsport.com/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Deporte",
+        "Natureza"
+      ],
+      "channel": "official",
+      "status": "manual_review",
+      "evidence_url": "https://turismodeaventuraengalicia.es/empresas/"
+    },
+    {
+      "name": "La Guiateca",
+      "url": "https://www.escapalandia.com/laguiateca/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Señora María Turismo",
+      "url": "https://sramaria.com/es/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "A paraxe da bolboreta",
+      "url": "https://aparaxedabolboreta.com/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Guido Guía, guía oficial de turismo",
+      "url": "https://guidoalvarezparga.com/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Guías Lugo",
+      "url": "https://guiasbierzo.com/guias-lugo-turismo-y-visitas-guiadas-en-lugo/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Novas rutas",
+      "url": "https://www.novasrutas.com/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Sinte Lugo",
+      "url": "https://www.sintelugo.com/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Galsentur",
+      "url": "https://turismo.ribeirasacra.org/es/servicios/galsentur",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Siente Galicia",
+      "url": "https://www.sientegalicia.com/provincia/2/Lugo.html",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Naviaventours",
+      "url": "https://www.experienciasancaresburon.com/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Tee Travel",
+      "url": "https://www.tee-travel.com/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Enoturismo Galicia",
+      "url": "https://www.enoturismogalicia.es/es",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Monte da roda",
+      "url": "https://montedaroda.com/es/1312-2/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Coureleando",
+      "url": "https://coureleando.com/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Sacra Activa",
+      "url": "https://www.sacraactiva.com/",
+      "kind": "private",
+      "area": "Provincia",
+      "topics": [
+        "Turismo",
+        "Natureza",
+        "Roteiros"
+      ],
+      "channel": "official",
+      "status": "candidate",
+      "evidence_url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos"
+    },
+    {
+      "name": "Concello de Abadín",
+      "url": "https://www.fegamp.gal/concello/abadin",
+      "kind": "municipality",
+      "area": "Abadín",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.abadin.es"
+    },
+    {
+      "name": "Concello de Alfoz do Castrodouro",
+      "url": "https://www.fegamp.gal/concello/alfoz-do-castrodouro",
+      "kind": "municipality",
+      "area": "Alfoz do Castrodouro",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://concellodealfoz.com"
+    },
+    {
+      "name": "Concello de Antas de Ulla",
+      "url": "https://www.fegamp.gal/concello/antas-de-ulla",
+      "kind": "municipality",
+      "area": "Antas de Ulla",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodeantas.org"
+    },
+    {
+      "name": "Concello de Baleira",
+      "url": "https://www.fegamp.gal/concello/baleira",
+      "kind": "municipality",
+      "area": "Baleira",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellobaleira.es"
+    },
+    {
+      "name": "Concello de Baralla",
+      "url": "https://www.fegamp.gal/concello/baralla",
+      "kind": "municipality",
+      "area": "Baralla",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellobaralla.es"
+    },
+    {
+      "name": "Concello de Barreiros",
+      "url": "https://www.fegamp.gal/concello/barreiros",
+      "kind": "municipality",
+      "area": "Barreiros",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "https://www.concellodebarreiros.gal/gl"
+    },
+    {
+      "name": "Concello de Becerreá",
+      "url": "https://www.fegamp.gal/concello/becerrea",
+      "kind": "municipality",
+      "area": "Becerreá",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellobecerrea.es"
+    },
+    {
+      "name": "Concello de Begonte",
+      "url": "https://www.fegamp.gal/concello/begonte",
+      "kind": "municipality",
+      "area": "Begonte",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodebegonte.es"
+    },
+    {
+      "name": "Concello de Bóveda",
+      "url": "https://www.fegamp.gal/concello/boveda",
+      "kind": "municipality",
+      "area": "Bóveda",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.boveda.gob.es/"
+    },
+    {
+      "name": "Concello de Burela",
+      "url": "https://www.fegamp.gal/concello/burela",
+      "kind": "municipality",
+      "area": "Burela",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.burela.org"
+    },
+    {
+      "name": "Concello de Carballedo",
+      "url": "https://www.fegamp.gal/concello/carballedo",
+      "kind": "municipality",
+      "area": "Carballedo",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellocarballedo.es"
+    },
+    {
+      "name": "Concello de Castro de Rei",
+      "url": "https://www.fegamp.gal/concello/castro-de-rei",
+      "kind": "municipality",
+      "area": "Castro de Rei",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "https://www.castroderei.gal/es/"
+    },
+    {
+      "name": "Concello de Castroverde",
+      "url": "https://www.fegamp.gal/concello/castroverde",
+      "kind": "municipality",
+      "area": "Castroverde",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://concellodecastroverde.gal"
+    },
+    {
+      "name": "Concello de Cervantes",
+      "url": "https://www.fegamp.gal/concello/cervantes",
+      "kind": "municipality",
+      "area": "Cervantes",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellocervantes.es"
+    },
+    {
+      "name": "Concello de Cervo",
+      "url": "https://www.fegamp.gal/concello/cervo",
+      "kind": "municipality",
+      "area": "Cervo",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodecervo.com"
+    },
+    {
+      "name": "Concello de Chantada",
+      "url": "https://www.fegamp.gal/concello/chantada",
+      "kind": "municipality",
+      "area": "Chantada",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodechantada.org"
+    },
+    {
+      "name": "Concello de O Corgo",
+      "url": "https://www.fegamp.gal/concello/corgo-o",
+      "kind": "municipality",
+      "area": "O Corgo",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodocorgo.com/"
+    },
+    {
+      "name": "Concello de Cospeito",
+      "url": "https://www.fegamp.gal/concello/cospeito",
+      "kind": "municipality",
+      "area": "Cospeito",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodecospeito.es/"
+    },
+    {
+      "name": "Concello de Folgoso do Courel",
+      "url": "https://www.fegamp.gal/concello/folgoso-do-courel",
+      "kind": "municipality",
+      "area": "Folgoso do Courel",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.folgosodocourel.com"
+    },
+    {
+      "name": "Concello de A Fonsagrada",
+      "url": "https://www.fegamp.gal/concello/fonsagrada",
+      "kind": "municipality",
+      "area": "A Fonsagrada",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://es.afonsagrada.org/"
+    },
+    {
+      "name": "Concello de Foz",
+      "url": "https://www.fegamp.gal/concello/foz",
+      "kind": "municipality",
+      "area": "Foz",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodefoz.es"
+    },
+    {
+      "name": "Concello de Friol",
+      "url": "https://www.fegamp.gal/concello/friol",
+      "kind": "municipality",
+      "area": "Friol",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodefriol.es"
+    },
+    {
+      "name": "Concello de Guitiriz",
+      "url": "https://www.fegamp.gal/concello/guitiriz",
+      "kind": "municipality",
+      "area": "Guitiriz",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "https://www.concellodeguitiriz.com/gl"
+    },
+    {
+      "name": "Concello de Guntín",
+      "url": "https://www.fegamp.gal/concello/guntin",
+      "kind": "municipality",
+      "area": "Guntín",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodeguntin.es/"
+    },
+    {
+      "name": "Concello de O Incio",
+      "url": "https://www.fegamp.gal/concello/incio-o",
+      "kind": "municipality",
+      "area": "O Incio",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellooincio.es"
+    },
+    {
+      "name": "Concello de Láncara",
+      "url": "https://www.fegamp.gal/concello/lancara",
+      "kind": "municipality",
+      "area": "Láncara",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodelancara.com/gl"
+    },
+    {
+      "name": "Concello de Lourenzá",
+      "url": "https://www.fegamp.gal/concello/lourenza",
+      "kind": "municipality",
+      "area": "Lourenzá",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodelourenza.gal/"
+    },
+    {
+      "name": "Concello de Lugo",
+      "url": "https://www.fegamp.gal/concello/lugo",
+      "kind": "municipality",
+      "area": "Lugo",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://lugo.gal/"
+    },
+    {
+      "name": "Concello de Meira",
+      "url": "https://www.fegamp.gal/concello/meira",
+      "kind": "municipality",
+      "area": "Meira",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodemeira.com"
+    },
+    {
+      "name": "Concello de Mondoñedo",
+      "url": "https://www.fegamp.gal/concello/mondonedo",
+      "kind": "municipality",
+      "area": "Mondoñedo",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellomondonedo.es"
+    },
+    {
+      "name": "Concello de Monforte de Lemos",
+      "url": "https://www.fegamp.gal/concello/monforte-de-lemos",
+      "kind": "municipality",
+      "area": "Monforte de Lemos",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.monfortedelemos.es"
+    },
+    {
+      "name": "Concello de Monterroso",
+      "url": "https://www.fegamp.gal/concello/monterroso",
+      "kind": "municipality",
+      "area": "Monterroso",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.monterroso.es"
+    },
+    {
+      "name": "Concello de Muras",
+      "url": "https://www.fegamp.gal/concello/muras",
+      "kind": "municipality",
+      "area": "Muras",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://muras.gal/"
+    },
+    {
+      "name": "Concello de Navia de Suarna",
+      "url": "https://www.fegamp.gal/concello/navia-de-suarna",
+      "kind": "municipality",
+      "area": "Navia de Suarna",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellonaviadesuarna.es"
+    },
+    {
+      "name": "Concello de Negueira de Muñiz",
+      "url": "https://www.fegamp.gal/concello/negueira-de-muniz",
+      "kind": "municipality",
+      "area": "Negueira de Muñiz",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "https://concellodenegueira.es/"
+    },
+    {
+      "name": "Concello de As Nogais",
+      "url": "https://www.fegamp.gal/concello/nogais",
+      "kind": "municipality",
+      "area": "As Nogais",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concelloasnogais.es"
+    },
+    {
+      "name": "Concello de Ourol",
+      "url": "https://www.fegamp.gal/concello/ourol",
+      "kind": "municipality",
+      "area": "Ourol",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodeourol.es/"
+    },
+    {
+      "name": "Concello de Outeiro de Rei",
+      "url": "https://www.fegamp.gal/concello/outeiro-de-rei",
+      "kind": "municipality",
+      "area": "Outeiro de Rei",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.outeiroderei.org"
+    },
+    {
+      "name": "Concello de Palas de Rei",
+      "url": "https://www.fegamp.gal/concello/palas-de-rei",
+      "kind": "municipality",
+      "area": "Palas de Rei",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellopalasderei.es"
+    },
+    {
+      "name": "Concello de Pantón",
+      "url": "https://www.fegamp.gal/concello/panton",
+      "kind": "municipality",
+      "area": "Pantón",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodepanton.es"
+    },
+    {
+      "name": "Concello de Paradela",
+      "url": "https://www.fegamp.gal/concello/paradela",
+      "kind": "municipality",
+      "area": "Paradela",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.paradela.es"
+    },
+    {
+      "name": "Concello de O Páramo",
+      "url": "https://www.fegamp.gal/concello/paramo-o",
+      "kind": "municipality",
+      "area": "O Páramo",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodeparamo.es"
+    },
+    {
+      "name": "Concello de Pastoriza",
+      "url": "https://www.fegamp.gal/concello/pastoriza",
+      "kind": "municipality",
+      "area": "Pastoriza",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodapastoriza.es"
+    },
+    {
+      "name": "Concello de Pedrafita do Cebreiro",
+      "url": "https://www.fegamp.gal/concello/pedrafita-do-cebreiro",
+      "kind": "municipality",
+      "area": "Pedrafita do Cebreiro",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellopedrafita.es"
+    },
+    {
+      "name": "Concello de A Pobra do Brollón",
+      "url": "https://www.fegamp.gal/concello/pobra-do-brollon",
+      "kind": "municipality",
+      "area": "A Pobra do Brollón",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodapobradobrollon.gal/es/nova/la-nueva-web-del-ayuntamiento"
+    },
+    {
+      "name": "Concello de Pol",
+      "url": "https://www.fegamp.gal/concello/pol",
+      "kind": "municipality",
+      "area": "Pol",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellopol.es"
+    },
+    {
+      "name": "Concello de A Pontenova",
+      "url": "https://www.fegamp.gal/concello/pontenova",
+      "kind": "municipality",
+      "area": "A Pontenova",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodapontenova.org"
+    },
+    {
+      "name": "Concello de Portomarín",
+      "url": "https://www.fegamp.gal/concello/portomarin",
+      "kind": "municipality",
+      "area": "Portomarín",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodeportomarin.es"
+    },
+    {
+      "name": "Concello de Quiroga",
+      "url": "https://www.fegamp.gal/concello/quiroga",
+      "kind": "municipality",
+      "area": "Quiroga",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodequiroga.com"
+    },
+    {
+      "name": "Concello de Rábade",
+      "url": "https://www.fegamp.gal/concello/rabade",
+      "kind": "municipality",
+      "area": "Rábade",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellorabade.es/"
+    },
+    {
+      "name": "Concello de Ribadeo",
+      "url": "https://www.fegamp.gal/concello/ribadeo",
+      "kind": "municipality",
+      "area": "Ribadeo",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://ribadeo.gal/"
+    },
+    {
+      "name": "Concello de Ribas de Sil",
+      "url": "https://www.fegamp.gal/concello/ribas-de-sil",
+      "kind": "municipality",
+      "area": "Ribas de Sil",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concelloribasdesil.es"
+    },
+    {
+      "name": "Concello de A Ribeira de Piquín",
+      "url": "https://www.fegamp.gal/concello/ribeira-de-piquin",
+      "kind": "municipality",
+      "area": "A Ribeira de Piquín",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.ribeiradepiquin.es"
+    },
+    {
+      "name": "Concello de Riotorto",
+      "url": "https://www.fegamp.gal/concello/riotorto",
+      "kind": "municipality",
+      "area": "Riotorto",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concelloderiotorto.gal/"
+    },
+    {
+      "name": "Concello de Samos",
+      "url": "https://www.fegamp.gal/concello/samos",
+      "kind": "municipality",
+      "area": "Samos",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellosamos.es"
+    },
+    {
+      "name": "Concello de Sarria",
+      "url": "https://www.fegamp.gal/concello/sarria",
+      "kind": "municipality",
+      "area": "Sarria",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.sarria.es"
+    },
+    {
+      "name": "Concello de O Saviñao",
+      "url": "https://www.fegamp.gal/concello/savinao-o",
+      "kind": "municipality",
+      "area": "O Saviñao",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "https://www.xn--concellodosaviao-kub.com/es/category/ayuntamiento/"
+    },
+    {
+      "name": "Concello de Sober",
+      "url": "https://www.fegamp.gal/concello/sober",
+      "kind": "municipality",
+      "area": "Sober",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodesober.com"
+    },
+    {
+      "name": "Concello de Taboada",
+      "url": "https://www.fegamp.gal/concello/taboada",
+      "kind": "municipality",
+      "area": "Taboada",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellotaboada.es"
+    },
+    {
+      "name": "Concello de Trabada",
+      "url": "https://www.fegamp.gal/concello/trabada",
+      "kind": "municipality",
+      "area": "Trabada",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.trabada.es"
+    },
+    {
+      "name": "Concello de Triacastela",
+      "url": "https://www.fegamp.gal/concello/triacastela",
+      "kind": "municipality",
+      "area": "Triacastela",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellotriacastela.es"
+    },
+    {
+      "name": "Concello de O Valadouro",
+      "url": "https://www.fegamp.gal/concello/valadouro-o",
+      "kind": "municipality",
+      "area": "O Valadouro",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.valadouro.org"
+    },
+    {
+      "name": "Concello de O Vicedo",
+      "url": "https://www.fegamp.gal/concello/vicedo-o",
+      "kind": "municipality",
+      "area": "O Vicedo",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.concellodovicedo.org"
+    },
+    {
+      "name": "Concello de Vilalba",
+      "url": "https://www.fegamp.gal/concello/vilalba",
+      "kind": "municipality",
+      "area": "Vilalba",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "https://www.vilalba.gal/es/"
+    },
+    {
+      "name": "Concello de Viveiro",
+      "url": "https://www.fegamp.gal/concello/viveiro",
+      "kind": "municipality",
+      "area": "Viveiro",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.viveiro.es"
+    },
+    {
+      "name": "Concello de Xermade",
+      "url": "https://www.fegamp.gal/concello/xermade",
+      "kind": "municipality",
+      "area": "Xermade",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.xermade.org"
+    },
+    {
+      "name": "Concello de Xove",
+      "url": "https://www.fegamp.gal/concello/xove",
+      "kind": "municipality",
+      "area": "Xove",
+      "topics": [
+        "Cultura",
+        "Obradoiros",
+        "Actividades"
+      ],
+      "channel": "directory",
+      "status": "candidate",
+      "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
+      "website_url": "http://www.xove.es"
+    }
+  ]
+}

@@ -20,6 +20,69 @@
   },
   {
     "title": {
+      "gl": "Geopolítica Atlántica: Asimetrías Norte-Sur",
+      "es": "Geopolítica Atlántica: Asimetrías Norte-Sur"
+    },
+    "town": "Online",
+    "venue": "UNED Gran Canaria",
+    "date": "2026-12-17",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56025",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Gran Canaria",
+    "source_id": "uned:56025",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56025"
+  },
+  {
+    "title": {
+      "gl": "Inglés para viajar por el mundo. Christmas Edition",
+      "es": "Inglés para viajar por el mundo. Christmas Edition"
+    },
+    "town": "Online",
+    "venue": "UNED Aula Vimianzo",
+    "date": "2026-12-17",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56813",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 45.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Aula Vimianzo",
+    "source_id": "uned:56813",
+    "end_date": "2026-12-18",
+    "date_type": "range",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56813"
+  },
+  {
+    "title": {
+      "gl": "Convierte tu voz en ventas: autoconfianza y estrategias para vender con naturalidad",
+      "es": "Convierte tu voz en ventas: autoconfianza y estrategias para vender con naturalidad"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2026-12-17",
+    "source_url": "https://extension.uned.es/actividad/idactividad/53859",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 45.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:53859",
+    "end_date": "2027-02-04",
+    "date_type": "range",
+    "time": "10:00",
+    "end_time": "14:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/53859"
+  },
+  {
+    "title": {
       "gl": "Escritura creativa: Remitente, Polo Norte",
       "es": "Escritura creativa: Remitente, Polo Norte"
     },
@@ -40,6 +103,27 @@
     "time": "17:30",
     "end_time": "18:30",
     "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
+      "gl": "La emigración de Postguerra a Ultramar por el puerto de Vigo: o no sólo hubo Buenos Aires",
+      "es": "La emigración de Postguerra a Ultramar por el puerto de Vigo: o no sólo hubo Buenos Aires"
+    },
+    "town": "Online",
+    "venue": "UNED Aula Vigo",
+    "date": "2026-12-17",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56351",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Aula Vigo",
+    "source_id": "uned:56351",
+    "time": "18:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56351"
   },
   {
     "title": {
@@ -68,6 +152,149 @@
   },
   {
     "title": {
+      "gl": "CHARLAS PARA TU FUTURO PROFESIONAL. Empleo para todas las personas: programas para un mercado laboral más inclusivo",
+      "es": "CHARLAS PARA TU FUTURO PROFESIONAL. Empleo para todas las personas: programas para un mercado laboral más inclusivo"
+    },
+    "town": "Online",
+    "venue": "UNED A Coruña",
+    "date": "2026-12-17",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56801",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED A Coruña",
+    "source_id": "uned:56801",
+    "time": "19:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56801"
+  },
+  {
+    "title": {
+      "gl": "Contenidos y prácticas para la Antropología Social en otras aulas",
+      "es": "Contenidos y prácticas para la Antropología Social en otras aulas"
+    },
+    "town": "Online",
+    "venue": "UNED La Palma",
+    "date": "2026-12-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57311",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED La Palma",
+    "source_id": "uned:57311",
+    "end_date": "2026-12-19",
+    "date_type": "range",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57311"
+  },
+  {
+    "title": {
+      "gl": "Estadística para comprender e interpretar datos",
+      "es": "Estadística para comprender e interpretar datos"
+    },
+    "town": "Online",
+    "venue": "UNED Vila-real",
+    "date": "2026-12-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56585",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 30.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Vila-real",
+    "source_id": "uned:56585",
+    "end_date": "2026-12-19",
+    "date_type": "range",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56585"
+  },
+  {
+    "title": {
+      "gl": "IV GALA PREMIOS MUNDO EDUSO – UNED PONFERRADA – TASOCTUR 2026",
+      "es": "IV GALA PREMIOS MUNDO EDUSO – UNED PONFERRADA – TASOCTUR 2026"
+    },
+    "town": "Online",
+    "venue": "UNED Ponferrada",
+    "date": "2026-12-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55373",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Ponferrada",
+    "source_id": "uned:55373",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55373"
+  },
+  {
+    "title": {
+      "gl": "LO VIVIDO TAMBIÉN ES SABER “El apoyo entre iguales: de la experiencia vivida al reconocimiento profesional”",
+      "es": "LO VIVIDO TAMBIÉN ES SABER “El apoyo entre iguales: de la experiencia vivida al reconocimiento profesional”"
+    },
+    "town": "Online",
+    "venue": "UNED Tudela",
+    "date": "2026-12-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55845",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Tudela",
+    "source_id": "uned:55845",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55845"
+  },
+  {
+    "title": {
+      "gl": "Seminario profesional sobre Lectura Fácil",
+      "es": "Seminario profesional sobre Lectura Fácil"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2026-12-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56355",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:56355",
+    "time": "10:00",
+    "end_time": "12:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56355"
+  },
+  {
+    "title": {
+      "gl": "Encuentro profesional de escritores y agentes del sector editorial: creación, edición y retos del oficio",
+      "es": "Encuentro profesional de escritores y agentes del sector editorial: creación, edición y retos del oficio"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2026-12-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56357",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:56357",
+    "time": "12:00",
+    "end_time": "14:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56357"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -87,6 +314,48 @@
   },
   {
     "title": {
+      "gl": "De Hispania a España: dos mil años de historia",
+      "es": "De Hispania a España: dos mil años de historia"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2026-12-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56805",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:56805",
+    "time": "17:00",
+    "end_time": "19:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56805"
+  },
+  {
+    "title": {
+      "gl": "Semana Santa Viveirense. Patrimonio, cultura y tradición.",
+      "es": "Semana Santa Viveirense. Patrimonio, cultura y tradición."
+    },
+    "town": "Viveiro",
+    "venue": "UNED Viveiro",
+    "date": "2026-12-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56641",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "mixta",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Viveiro",
+    "source_id": "uned:56641",
+    "time": "17:00",
+    "end_time": "18:45",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56641"
+  },
+  {
+    "title": {
       "gl": "Festival do Conservatorio Municipal",
       "es": "Festival del Conservatorio Municipal"
     },
@@ -102,6 +371,25 @@
     "verified_on": "2026-12-17",
     "time": "20:00",
     "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Presentación do libro: Eres sombra",
+      "es": "Presentación do libro: Eres sombra"
+    },
+    "town": "Lugo",
+    "venue": "Biblioteca Pública de Lugo",
+    "date": "2026-12-18",
+    "source_url": "https://www.cultura.gal/gl/evento/129417/22/157727",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Cultura de Galicia",
+    "source_id": "cultura:157727",
+    "time": "20:00"
   },
   {
     "title": {
@@ -165,6 +453,25 @@
     "time": "11:00",
     "end_time": "13:00",
     "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro de postais de Nadal con acuarelas e lettering",
+      "es": "Obradoiro de postais de Nadal con acuarelas e lettering"
+    },
+    "town": "Lugo",
+    "venue": "Biblioteca Pública de Lugo",
+    "date": "2026-12-19",
+    "source_url": "https://www.cultura.gal/gl/evento/129415/21/157725",
+    "category": "Talleres",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Cultura de Galicia",
+    "source_id": "cultura:157725",
+    "time": "12:00"
   },
   {
     "title": {
@@ -454,6 +761,25 @@
   },
   {
     "title": {
+      "gl": "Concerto de Nadal: Panxoliñas",
+      "es": "Concerto de Nadal: Panxoliñas"
+    },
+    "town": "Lugo",
+    "venue": "Biblioteca Pública de Lugo",
+    "date": "2026-12-22",
+    "source_url": "https://www.cultura.gal/gl/evento/129443/7/157751",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Cultura de Galicia",
+    "source_id": "cultura:157751",
+    "time": "20:00"
+  },
+  {
+    "title": {
       "gl": "Na cerna do son",
       "es": "Na cerna do son"
     },
@@ -467,7 +793,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "modality": "presencial",
-    "price": null
+    "price": null,
+    "source_id": "cultura:157338"
   },
   {
     "title": {
@@ -843,6 +1170,48 @@
     "verified_on": "2026-12-17",
     "time": "18:00",
     "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Taller de Galletas Navideñas para Niños de 5 a 8 años (Christmas Cookies Workshop)",
+      "es": "Taller de Galletas Navideñas para Niños de 5 a 8 años (Christmas Cookies Workshop)"
+    },
+    "town": "Foz",
+    "venue": "UNED Foz",
+    "date": "2026-12-28",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56679",
+    "category": "Cursos",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": 5.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Foz",
+    "source_id": "uned:56679",
+    "time": "10:00",
+    "end_time": "12:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56679"
+  },
+  {
+    "title": {
+      "gl": "Taller de Galletas Navideñas para Niños de 9 a 12 años (Christmas Cookies Workshop)",
+      "es": "Taller de Galletas Navideñas para Niños de 9 a 12 años (Christmas Cookies Workshop)"
+    },
+    "town": "Foz",
+    "venue": "UNED Foz",
+    "date": "2026-12-28",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56681",
+    "category": "Cursos",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": 5.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Foz",
+    "source_id": "uned:56681",
+    "time": "12:00",
+    "end_time": "14:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56681"
   },
   {
     "title": {
@@ -1348,7 +1717,8 @@
     "venue": "UNED Lugo",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/54233",
     "organizer": "UNED Lugo",
-    "date_type": "range"
+    "date_type": "range",
+    "source_id": "uned:54233"
   },
   {
     "title": {
@@ -1370,6 +1740,122 @@
     "organizer": "UNED Lugo",
     "date_type": "range",
     "time": "16:30",
-    "end_time": "19:30"
+    "end_time": "19:30",
+    "source_id": "uned:52573"
+  },
+  {
+    "title": {
+      "gl": "Bienestar Físico y Emocional",
+      "es": "Bienestar Físico y Emocional"
+    },
+    "town": "Viveiro",
+    "venue": "UNED Viveiro",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56707",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 35.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Viveiro",
+    "source_id": "uned:56707",
+    "end_date": "2027-01-15",
+    "date_type": "range",
+    "time": "17:00",
+    "end_time": "19:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56707"
+  },
+  {
+    "title": {
+      "gl": "Síndrome del cuidador",
+      "es": "Síndrome del cuidador"
+    },
+    "town": "Viveiro",
+    "venue": "UNED Viveiro",
+    "date": "2027-02-15",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55369",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "mixta",
+    "price": 30.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Viveiro",
+    "source_id": "uned:55369",
+    "end_date": "2027-02-24",
+    "date_type": "range",
+    "time": "18:00",
+    "end_time": "20:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55369"
+  },
+  {
+    "title": {
+      "gl": "Taller de Dibujo a través del recuerdo",
+      "es": "Taller de Dibujo a través del recuerdo"
+    },
+    "town": "Foz",
+    "venue": "UNED Foz",
+    "date": "2027-02-19",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56091",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "mixta",
+    "price": 35.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Foz",
+    "source_id": "uned:56091",
+    "end_date": "2027-03-18",
+    "date_type": "range",
+    "time": "17:00",
+    "end_time": "19:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56091"
+  },
+  {
+    "title": {
+      "gl": "Cada alumno una respuesta: estrategias y recursos para la respuesta educativa al alumnado con Necesidades Educativas Especiales.",
+      "es": "Cada alumno una respuesta: estrategias y recursos para la respuesta educativa al alumnado con Necesidades Educativas Especiales."
+    },
+    "town": "Viveiro",
+    "venue": "UNED Viveiro",
+    "date": "2027-03-03",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55413",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 30.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Viveiro",
+    "source_id": "uned:55413",
+    "end_date": "2027-03-17",
+    "date_type": "range",
+    "time": "17:00",
+    "end_time": "19:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55413"
+  },
+  {
+    "title": {
+      "gl": "Curso para opositores: Nociones fundamentales sobre la Constitución Española de 1978 y la LEY 39/2015, de 1 de octubre DEL PROCEDIMIENTO ADMINISTRATIVO COMÚN DE LAS AA.PP (4ª edición)",
+      "es": "Curso para opositores: Nociones fundamentales sobre la Constitución Española de 1978 y la LEY 39/2015, de 1 de octubre DEL PROCEDIMIENTO ADMINISTRATIVO COMÚN DE LAS AA.PP (4ª edición)"
+    },
+    "town": "Foz",
+    "venue": "UNED Foz",
+    "date": "2027-03-08",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56171",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "mixta",
+    "price": 45.0,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "UNED Foz",
+    "source_id": "uned:56171",
+    "end_date": "2027-03-11",
+    "date_type": "range",
+    "time": "15:30",
+    "end_time": "20:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56171"
   }
 ]

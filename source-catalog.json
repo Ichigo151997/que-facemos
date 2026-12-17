@@ -2,7 +2,7 @@
   "sources": [
     {
       "name": "Vida Láctea",
-      "url": "https://www.vidalactea.com/",
+      "url": "https://www.lugopenfactory.com/es/home/",
       "type": "official_website",
       "location": "Lugo",
       "topics": [
@@ -11,12 +11,12 @@
         "obradoiros",
         "actividades"
       ],
-      "collection_status": "needs_adapter",
+      "collection_status": "manual_review",
       "publish_automatically": false
     },
     {
       "name": "Lug Open Factory",
-      "url": "https://www.lugopenfactory.com/",
+      "url": "https://www.lugopenfactory.com/es/school/",
       "type": "official_website",
       "location": "Lugo",
       "topics": [
@@ -25,7 +25,7 @@
         "formacion",
         "emprendemento"
       ],
-      "collection_status": "needs_adapter",
+      "collection_status": "manual_review",
       "publish_automatically": false
     },
     {
@@ -92,5 +92,6 @@
       "publish_automatically": false
     }
   ],
-  "note": "Catálogo de fontes candidatas; só as URLs xa comprobadas se inclúen. Non son feeds RSS; non incorporar a sources.json sen adaptador e validación de datas, lugar e vixencia."
+  "note": "Catalog histórico. O directorio ampliado e mantido está en directory.json; os adaptadores activos están en sources.json.",
+  "directory": "directory.json"
 }

@@ -1,0 +1,99 @@
+'use strict';
+const $=id=>document.getElementById(id);
+const tr={
+ gl:{subtitle:'Descubre plans, obradoiros e experiencias por toda a provincia.',sources:'Fontes',filterTitle:'Atopa o teu próximo plan',search:'Buscar',searchPlaceholder:'Busca por título, lugar ou entidade',town:'Concello',category:'Categoría',age:'Idade',mode:'Modalidade',price:'Prezo',allTowns:'Todos os concellos',allCategories:'Todas as categorías',allAges:'Todas as idades',allModes:'Todas as modalidades',allPrices:'Todos os prezos',clear:'Limpar filtros',agenda:'AXENDA',today:'Hoxe',hint:'Escolle un día para filtrar. Os cursos de varios días aparecen na data de inicio; consulta o seu programa.',allUpcoming:'Todos os próximos plans',thisMonth:'Ver este mes',monthResults:'Plans do mes',dayResults:'Plans do día',upcoming:'Próximos plans',empty:'Non hai plans que coincidan. Proba outra data ou limpa os filtros.',loading:'Cargando a axenda…',error:'Non se puido cargar a axenda. Téntao de novo máis tarde.',sourceHeading:'Directorio de fontes',municipalWebsite:'Web municipal',sourceIntro:'Atopa entidades que organizan actividades. Non todos os enlaces teñen eventos con datas confirmadas.',showSources:'Explorar o directorio',sourceType:'Tipo de entidade',allTypes:'Todas as entidades',footer:'Consulta sempre a fonte oficial: horarios e dispoñibilidade poden cambiar.',free:'De balde',paid:'De pago',unknown:'Consultar prezo',from:'Desde',source:'Fonte oficial',register:'Inscrición',noTime:'Hora por confirmar',period:'Período',ongoing:'En curso',count:'actividades',directoryCount:'fontes',prev:'Mes anterior',next:'Mes seguinte',sourceError:'Non se puido cargar o directorio.',online:'Online',physical:'Presencial',mixed:'Presencial / online',adult:'Adultos',kids:'Infantil',family:'Familiar',youth:'Xuventude',senior:'Sénior',all:'Todos os públicos',public:'Pública',private:'Empresa privada',association:'Asociación / entidade',municipality:'Concello (directorio)',directory:'Directorio',manual_review:'Revisión manual',candidate:'Por comprobar',import_tested:'Importación probada',Talleres:'Obradoiros',Cursos:'Cursos',Natureza:'Natureza',Deporte:'Deporte',Cultura:'Cultura',Familia:'Familia',Gastronomia:'Gastronomía',Tecnoloxia:'Tecnoloxía',Outros:'Outros'},
+ es:{subtitle:'Descubre planes, talleres y experiencias por toda la provincia.',sources:'Fuentes',filterTitle:'Encuentra tu próximo plan',search:'Buscar',searchPlaceholder:'Busca por título, lugar o entidad',town:'Municipio',category:'Categoría',age:'Edad',mode:'Modalidad',price:'Precio',allTowns:'Todos los municipios',allCategories:'Todas las categorías',allAges:'Todas las edades',allModes:'Todas las modalidades',allPrices:'Todos los precios',clear:'Limpiar filtros',agenda:'AGENDA',today:'Hoy',hint:'Elige un día para filtrar. Los cursos de varios días aparecen en la fecha de inicio; consulta su programa.',allUpcoming:'Todos los próximos planes',thisMonth:'Ver este mes',monthResults:'Planes del mes',dayResults:'Planes del día',upcoming:'Próximos planes',empty:'No hay planes que coincidan. Prueba otra fecha o limpia los filtros.',loading:'Cargando la agenda…',error:'No se pudo cargar la agenda. Inténtalo de nuevo más tarde.',sourceHeading:'Directorio de fuentes',municipalWebsite:'Web municipal',sourceIntro:'Encuentra entidades que organizan actividades. No todos los enlaces tienen eventos con fechas confirmadas.',showSources:'Explorar el directorio',sourceType:'Tipo de entidad',allTypes:'Todas las entidades',footer:'Consulta siempre la fuente oficial: horarios y disponibilidad pueden cambiar.',free:'Gratis',paid:'De pago',unknown:'Consultar precio',from:'Desde',source:'Fuente oficial',register:'Inscripción',noTime:'Hora por confirmar',period:'Periodo',ongoing:'En curso',count:'actividades',directoryCount:'fuentes',prev:'Mes anterior',next:'Mes siguiente',sourceError:'No se pudo cargar el directorio.',online:'Online',physical:'Presencial',mixed:'Presencial / online',adult:'Adultos',kids:'Infantil',family:'Familiar',youth:'Juventud',senior:'Sénior',all:'Todos los públicos',public:'Pública',private:'Empresa privada',association:'Asociación / entidad',municipality:'Municipio (directorio)',directory:'Directorio',manual_review:'Revisión manual',candidate:'Por comprobar',import_tested:'Importación probada',Talleres:'Talleres',Cursos:'Cursos',Natureza:'Naturaleza',Deporte:'Deporte',Cultura:'Cultura',Familia:'Familia',Gastronomia:'Gastronomía',Tecnoloxia:'Tecnología',Outros:'Otros'}
+};
+function readLang(){try{return localStorage.getItem('qf-language')==='es'?'es':'gl'}catch{return 'gl'}}
+let lang=readLang(),events=[],sources=[],monthCursor,selectedDay=null,allMode=false,loading=true,failed=false,sourceFailed=false;
+const t=k=>tr[lang][k]||k;
+const locale=()=>lang==='gl'?'gl-ES':'es-ES';
+const dateParts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+const todayISO=['year','month','day'].map(k=>dateParts.find(x=>x.type===k).value).join('-');
+const iso=(y,m,d)=>[y,String(m+1).padStart(2,'0'),String(d).padStart(2,'0')].join('-');
+const parse=s=>new Date(s+'T12:00:00');
+monthCursor=parse(todayISO);monthCursor.setDate(1);
+const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const display=x=>typeof x==='object'&&x!==null?(x[lang]||x.gl||x.es||''):String(x??'');
+const dateLabel=s=>new Intl.DateTimeFormat(locale(),{day:'numeric',month:'long',year:'numeric'}).format(parse(s));
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
+function safeLink(url){try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null}catch{return null}}
+const modes={presencial:'physical',online:'online',mixta:'mixed'};
+const cats=['Talleres','Cursos','Cultura','Natureza','Deporte','Familia','Gastronomia','Tecnoloxia','Outros'];
+const audiences=['adult','kids','family','youth','senior','all'];
+function setOptions(id,opts,empty){const e=$(id),current=e.value;e.replaceChildren(new Option(t(empty),''));opts.forEach(([val,label])=>e.add(new Option(label,val)));if([...e.options].some(o=>o.value===current))e.value=current}
+function setLabels(){
+ document.documentElement.lang=lang;
+ document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));
+ $('q').placeholder=t('searchPlaceholder');$('lang').textContent=lang==='gl'?'ES':'GL';$('lang').setAttribute('aria-label',lang==='gl'?'Cambiar a castellano':'Cambiar a galego');
+ $('prevMonth').setAttribute('aria-label',t('prev'));$('nextMonth').setAttribute('aria-label',t('next'));
+ const towns=[...new Set(events.map(e=>e.town).filter(Boolean))].sort((a,b)=>a.localeCompare(b,locale()));
+ setOptions('town',towns.map(x=>[x,x]),'allTowns');setOptions('kind',cats.map(x=>[x,t(x)]),'allCategories');setOptions('audience',audiences.map(x=>[x,t(x)]),'allAges');setOptions('modality',Object.entries(modes).map(([v,k])=>[v,t(k)]),'allModes');setOptions('price',[['free',t('free')],['paid',t('paid')],['unknown',t('unknown')]],'allPrices');setOptions('sourceType',['public','private','association','municipality','directory'].map(x=>[x,t(x)]),'allTypes');
+ $('chips').replaceChildren();cats.slice(0,6).forEach(cat=>{const b=el('button',null,t(cat));b.type='button';b.dataset.cat=cat;b.addEventListener('click',()=>{$('kind').value=$('kind').value===cat?'':cat;selectedDay=null;render()});$('chips').append(b)});
+}
+function filtered(){
+ const q=norm($('q').value.trim()),town=$('town').value,cat=$('kind').value,age=$('audience').value,mode=$('modality').value,price=$('price').value;
+ const ageMatch=e=>!age||e.audience===age||e.audience==='all'||(age==='kids'&&e.audience==='family');
+ const modeMatch=e=>!mode||e.modality===mode||e.modality==='mixta'&&['online','presencial'].includes(mode);
+ return events.filter(e=>(!town||e.town===town)&&(!cat||e.category===cat)&&ageMatch(e)&&modeMatch(e)&&(!price||price==='free'&&e.price===0||price==='paid'&&typeof e.price==='number'&&e.price>0||price==='unknown'&&e.price==null)&&(!q||norm([e.title?.gl,e.title?.es,display(e.title),e.town,e.venue,e.organizer,display(e.description),t(e.category)].join(' ')).includes(q)));
+}
+// Ranges are shown once (start or first available day of month), never as invented daily sessions.
+function anchorDay(e,start,end){
+ if(e.date<todayISO&&e.end_date>=todayISO&&todayISO>=start&&todayISO<=end)return todayISO;
+ if(e.date>=start&&e.date<=end)return e.date;
+ if(e.date<start&&e.end_date&&e.end_date>=start)return start<todayISO&&todayISO<=end?todayISO:start;
+ return null;
+}
+function drawCalendar(rows){
+ const y=monthCursor.getFullYear(),m=monthCursor.getMonth(),last=new Date(y,m+1,0).getDate(),offset=(new Date(y,m,1).getDay()+6)%7,start=iso(y,m,1),end=iso(y,m,last);
+ $('calendarTitle').textContent=new Intl.DateTimeFormat(locale(),{month:'long',year:'numeric'}).format(monthCursor);
+ const root=$('calendar');root.replaceChildren();
+ (lang==='gl'?['Lun','Mar','Mér','Xov','Ven','Sáb','Dom']:['Lun','Mar','Mié','Jue','Vie','Sáb','Dom']).forEach(k=>root.append(el('div','weekday',k)));
+ const groups={};rows.forEach(e=>{const day=anchorDay(e,start,end);if(day)(groups[day]??=[]).push(e)});
+ for(let i=0;i<Math.ceil((offset+last)/7)*7;i++){
+  const n=i-offset+1;if(n<1||n>last){root.append(el('div','day muted'));continue}
+  const day=iso(y,m,n),matches=groups[day]||[],b=el('button','day'+(day===todayISO?' today':'')+(day===selectedDay?' selected':''));
+  b.type='button';b.setAttribute('aria-pressed',String(day===selectedDay));b.setAttribute('aria-label',dateLabel(day)+': '+matches.length+' '+t('count'));
+  const line=el('span','day-number');line.append(el('span',null,n));if(matches.length)line.append(el('span','day-count',matches.length));b.append(line);
+  matches.slice(0,2).forEach(e=>b.append(el('span','day-label',display(e.title))));b.addEventListener('click',()=>{selectedDay=selectedDay===day?null:day;allMode=false;render();$('activities').scrollIntoView({block:'start'})});root.append(b);
+ }
+ return {start,end};
+}
+function priceLabel(e){if(e.price===0)return t('free');if(typeof e.price==='number')return (e.price_type==='from'?t('from')+' ':'')+new Intl.NumberFormat(locale(),{style:'currency',currency:'EUR'}).format(e.price);return t('unknown')}
+function link(label,url,primary=false){const safe=safeLink(url);if(!safe)return null;const a=el('a',primary?'primary':null,label);a.href=safe;a.target='_blank';a.rel='noopener noreferrer';return a}
+function card(e){
+ const a=el('article','card'),head=el('div','card-head');head.append(el('span','card-category',t(e.category)),el('span','price'+(e.price===0?' free':''),priceLabel(e)));
+ a.append(head,el('h3',null,display(e.title)));const meta=el('div','meta');let dates=dateLabel(e.date);if(e.end_date&&e.end_date!==e.date)dates=t('period')+': '+dates+' – '+dateLabel(e.end_date);
+ if(e.end_date&&e.date<todayISO)dates=t('ongoing')+' · '+dates;
+ meta.append(el('div','date-line',dates),el('div',null,e.time?(e.time+(e.end_time?' – '+e.end_time:'')):t('noTime')),el('div',null,[e.town,e.venue].filter(Boolean).join(' · ')),el('div',null,[t(modes[e.modality]||'physical'),t(e.audience),e.age_range].filter(Boolean).join(' · ')));
+ if(e.organizer&&e.organizer!==e.venue)meta.append(el('div',null,e.organizer));a.append(meta);if(e.description)a.append(el('p','desc',display(e.description)));
+ const actions=el('div','buttons'),src=link(t('source'),e.source_url),reg=link(t('register'),e.registration_url,true);if(src)actions.append(src);if(reg&&e.registration_url!==e.source_url)actions.append(reg);a.append(actions);return a;
+}
+function render(){
+ document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.cat===$('kind').value)));
+ const rows=filtered(),{start,end}=drawCalendar(rows);
+ const matches=allMode?rows:rows.filter(e=>selectedDay?anchorDay(e,start,end)===selectedDay:anchorDay(e,start,end));
+ $('heading').textContent=allMode?t('upcoming'):selectedDay?dateLabel(selectedDay):t('monthResults');
+ $('allUpcoming').textContent=allMode?t('thisMonth'):t('allUpcoming');
+ $('resultCount').textContent=loading||failed?'':matches.length+' '+t('count');
+ $('items').replaceChildren();
+ $('loadStatus').textContent=loading?t('loading'):failed?t('error'):'';
+ if(!loading&&!failed){if(!matches.length)$('items').append(el('p','empty',t('empty')));else matches.slice().sort((a,b)=>a.date.localeCompare(b.date)||(a.time||'').localeCompare(b.time||'')).forEach(e=>$('items').append(card(e)))}
+ renderSources();
+}
+function renderSources(){
+ const q=norm($('sourceQuery').value),kind=$('sourceType').value;
+ const list=sources.filter(e=>(!kind||e.kind===kind)&&(!q||norm([e.name,e.area,...(e.topics||[]),t(e.kind)].join(' ')).includes(q)));
+ $('sourceCount').textContent=sourceFailed?t('sourceError'):list.length+' '+t('directoryCount');
+ $('sourceItems').replaceChildren();list.forEach(e=>{const item=el('div','source-item'),a=link(e.name,e.url);if(a)item.append(a);else item.append(el('strong',null,e.name));item.append(el('p',null,[e.area,t(e.kind),t(e.status)].join(' · ')),el('p',null,(e.topics||[]).join(' · ')));if(e.website_url){const website=link(t('municipalWebsite'),e.website_url);if(website)item.append(website);else item.append(el('p',null,t('municipalWebsite')+': '+e.website_url))}$('sourceItems').append(item)});
+}
+function moveMonth(n){monthCursor.setMonth(monthCursor.getMonth()+n);selectedDay=null;allMode=false;render()}
+$('prevMonth').onclick=()=>moveMonth(-1);$('nextMonth').onclick=()=>moveMonth(1);$('today').onclick=()=>{monthCursor=parse(todayISO);monthCursor.setDate(1);selectedDay=todayISO;allMode=false;render()};
+$('allUpcoming').onclick=()=>{allMode=!allMode;selectedDay=null;render()};
+$('lang').onclick=()=>{lang=lang==='gl'?'es':'gl';try{localStorage.setItem('qf-language',lang)}catch{}setLabels();render()};
+['q','town','kind','audience','modality','price'].forEach(id=>$(id).addEventListener('input',()=>{selectedDay=null;render()}));
+$('reset').onclick=()=>{['q','town','kind','audience','modality','price'].forEach(id=>$(id).value='');selectedDay=null;allMode=false;render()};
+$('sourceQuery').oninput=renderSources;$('sourceType').oninput=renderSources;
+setLabels();render();
+fetch('./events.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>{if(!Array.isArray(data))throw Error('invalid events');events=data.filter(e=>e.verified===true&&typeof e.date==='string'&&(e.end_date||e.date)>=todayISO&&safeLink(e.source_url));loading=false;setLabels();render()}).catch(()=>{loading=false;failed=true;render()});
+fetch('./directory.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>{if(!Array.isArray(data.sources))throw Error('invalid directory');sources=data.sources;renderSources()}).catch(()=>{sourceFailed=true;renderSources()});
