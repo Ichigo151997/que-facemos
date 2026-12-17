@@ -1,0 +1,57 @@
+"""Browser smoke test on the current public files, independent of external sites.
+Run: playwright install chromium; python tests/browser_smoke.py
+Set CHROMIUM_EXECUTABLE for a preinstalled compatible browser.
+"""
+import os
+import json
+import threading
+from datetime import datetime
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+ROOT=Path(__file__).resolve().parents[1]
+class Handler(SimpleHTTPRequestHandler):
+    def __init__(self,*args,**kwargs): super().__init__(*args,directory=str(ROOT/'dist'),**kwargs)
+    def log_message(self,*args): pass
+
+def main():
+    server=ThreadingHTTPServer(('127.0.0.1',0),Handler)
+    threading.Thread(target=server.serve_forever,daemon=True).start()
+    url=f'http://127.0.0.1:{server.server_port}/'
+    with sync_playwright() as p:
+        opts=dict(headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
+        if os.getenv('CHROMIUM_EXECUTABLE'):opts['executable_path']=os.environ['CHROMIUM_EXECUTABLE']
+        b=p.chromium.launch(**opts)
+        page=b.new_page(viewport={'width':1366,'height':1000},timezone_id='Europe/Madrid')
+        errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+        page.clock.install(time=datetime(2026,12,17,12,0))
+        page.goto(url,wait_until='networkidle');page.wait_for_selector('#items article')
+        print('Desktop:',page.title(),page.locator('#resultCount').inner_text(),page.locator('#sourceCount').inner_text(),flush=True)
+        assert page.locator('#items article').count()>30
+        assert 'decembro' in page.locator('#calendarTitle').text_content()
+        directory=json.loads((ROOT/'directory.json').read_text())['sources']
+        page.wait_for_function('document.querySelectorAll(".source-item").length > 0')
+        assert page.locator('.source-item').count()==len(directory)
+        assert page.evaluate('document.documentElement.scrollWidth===document.documentElement.clientWidth')
+        if os.getenv('SMOKE_SCREENSHOTS'):page.screenshot(path='/tmp/qf-desktop.png',full_page=False)
+        page.locator('#q').fill('galletas');assert page.locator('#items article').count()>=2
+        page.locator('#reset').click();page.locator('#town').select_option('Monforte de Lemos');assert page.locator('#items article').count()>=10
+        page.locator('#reset').click();page.locator('#modality').select_option('online');assert all('Online' in x or 'online' in x for x in page.locator('.card .meta').all_inner_texts())
+        page.locator('#reset').click();page.locator('#lang').click();assert page.locator('html').get_attribute('lang')=='es';assert page.locator('#filterTitle').inner_text()=='Encuentra tu próximo plan'
+        assert page.locator('#kind option[value=Talleres]').inner_text()=='Talleres'
+        page.reload(wait_until='networkidle');assert page.locator('html').get_attribute('lang')=='es'
+        page.locator('#nextMonth').click();assert 'enero' in page.locator('#calendarTitle').inner_text().lower(),page.locator('#calendarTitle').inner_text()
+        page.locator('#prevMonth').click();page.get_by_role('button',name='19 de diciembre de 2026:',exact=False).click();assert page.locator('#heading').inner_text().startswith('19')
+        page.locator('#sourceDetails summary').click();page.locator('#sourceType').select_option('private');assert page.locator('.source-item').count()==sum(s['kind']=='private' for s in directory)
+        page.locator('#sourceQuery').fill('ceramica');assert page.locator('.source-item').count()>1
+        assert not errors,errors
+        print('Desktop: search, municipality, modality, calendar day/month, language persistence, source directory PASS',flush=True)
+        mobile=b.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,device_scale_factor=1,timezone_id='Europe/Madrid')
+        mobile.clock.install(time=datetime(2026,12,17,12,0));mobile.goto(url,wait_until='networkidle');mobile.wait_for_selector('.card')
+        assert mobile.evaluate('document.documentElement.scrollWidth===document.documentElement.clientWidth')
+        if os.getenv('SMOKE_SCREENSHOTS'):mobile.screenshot(path='/tmp/qf-mobile.png',full_page=False)
+        mobile.locator('#price').select_option('free');assert mobile.locator('.card').count()>0;assert all(i=='De balde' for i in mobile.locator('.card .price').all_inner_texts())
+        print('Mobile 390px: no horizontal overflow; free-price filter PASS',flush=True)
+        b.close()
+    server.shutdown()
+if __name__=='__main__':main()

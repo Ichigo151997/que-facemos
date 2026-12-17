@@ -7,7 +7,8 @@ const tr={
 function readLang(){try{return localStorage.getItem('qf-language')==='es'?'es':'gl'}catch{return 'gl'}}
 let lang=readLang(),events=[],sources=[],monthCursor,selectedDay=null,allMode=false,loading=true,failed=false,sourceFailed=false;
 const t=k=>tr[lang][k]||k;
-const locale=()=>lang==='gl'?'gl-ES':'es-ES';
+const locale=()=>lang==='gl'&&Intl.DateTimeFormat.supportedLocalesOf(['gl-ES']).length?'gl-ES':'es-ES';
+const months={gl:['xaneiro','febreiro','marzo','abril','maio','xuño','xullo','agosto','setembro','outubro','novembro','decembro'],es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']};
 const dateParts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
 const todayISO=['year','month','day'].map(k=>dateParts.find(x=>x.type===k).value).join('-');
 const iso=(y,m,d)=>[y,String(m+1).padStart(2,'0'),String(d).padStart(2,'0')].join('-');
@@ -15,7 +16,7 @@ const parse=s=>new Date(s+'T12:00:00');
 monthCursor=parse(todayISO);monthCursor.setDate(1);
 const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const display=x=>typeof x==='object'&&x!==null?(x[lang]||x.gl||x.es||''):String(x??'');
-const dateLabel=s=>new Intl.DateTimeFormat(locale(),{day:'numeric',month:'long',year:'numeric'}).format(parse(s));
+const dateLabel=s=>{const d=parse(s);return `${d.getDate()} de ${months[lang][d.getMonth()]} de ${d.getFullYear()}`};
 function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
 function safeLink(url){try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null}catch{return null}}
 const modes={presencial:'physical',online:'online',mixta:'mixed'};
@@ -46,7 +47,7 @@ function anchorDay(e,start,end){
 }
 function drawCalendar(rows){
  const y=monthCursor.getFullYear(),m=monthCursor.getMonth(),last=new Date(y,m+1,0).getDate(),offset=(new Date(y,m,1).getDay()+6)%7,start=iso(y,m,1),end=iso(y,m,last);
- $('calendarTitle').textContent=new Intl.DateTimeFormat(locale(),{month:'long',year:'numeric'}).format(monthCursor);
+ $('calendarTitle').textContent=`${months[lang][m]} de ${y}`;
  const root=$('calendar');root.replaceChildren();
  (lang==='gl'?['Lun','Mar','Mér','Xov','Ven','Sáb','Dom']:['Lun','Mar','Mié','Jue','Vie','Sáb','Dom']).forEach(k=>root.append(el('div','weekday',k)));
  const groups={};rows.forEach(e=>{const day=anchorDay(e,start,end);if(day)(groups[day]??=[]).push(e)});

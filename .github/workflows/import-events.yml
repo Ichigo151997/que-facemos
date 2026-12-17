@@ -3,27 +3,49 @@ on:
   schedule:
     - cron: '37 7 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/import_events.py
+      - .github/workflows/import-events.yml
 permissions:
   contents: write
+concurrency:
+  group: que-facemos-data-update
+  cancel-in-progress: false
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Importar só fontes validadas
-        run: python scripts/import_events.py
+      - run: pip install -r requirements.txt
+      - name: Probas de adaptadores
+        run: python -m unittest discover -s tests -v
+      - name: Importar fontes públicas verificadas
+        run: |
+          if [ "${{ github.event_name }}" = push ]; then
+            python -u scripts/import_events.py --dry-run --center-limit 0 --report import-report.json
+          else
+            python -u scripts/import_events.py
+          fi
       - name: Validar eventos antes de publicar
         run: python scripts/validate_events.py
-      - name: Gardar novos eventos
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: import-report
+          path: |
+            import-report.json
+            review.json
+          if-no-files-found: warn
+      - name: Gardar novos eventos e rexistro
+        if: github.event_name != 'push'
         run: |
-          if ! git diff --quiet -- events.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add events.json
-            git commit -m "Actualizar eventos verificados automaticamente"
-            git push
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add events.json review.json import-report.json
+          git diff --cached --quiet || (git commit -m "Actualizar eventos verificados automaticamente" && git push)
