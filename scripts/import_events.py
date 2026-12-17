@@ -143,6 +143,7 @@ def parse_uned_listing(data,today):
         link=urljoin(UNED,urls[0]) if urls else ''
         try:
             if typ not in ('Extensión Universitaria','Cursos de centros'): continue
+            # Actividades UNED fóra dos centros locais: só con acceso online confirmado.
             if center not in LOCAL and modality not in ('Online','Online o presencial'): continue
             if not title or not center or not re.fullmatch(r'https://extension\.uned\.es/actividad/idactividad/\d+',link): raise ValueError('missing title/center/detail URL')
             if modality not in ('Online','Online o presencial','Presencial','Semipresencial'): raise ValueError('unknown modality')
