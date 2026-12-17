@@ -19,6 +19,26 @@
   ],
   "candidates": [
     {
+      "name": "Cántigas e Frores — cursos e obradoiros tradicionais",
+      "url": "https://www.cantigasefrores.gal/",
+      "type": "traditional_culture_association",
+      "status": "candidate_pending_validation",
+      "priority": "high",
+      "integration_strategy": "review_official_program_and_workshops",
+      "publish_policy": "manual_verification",
+      "notes": "Investigar monográficos e cursos de baile, pandeireta, pandeiro e artesanía de instrumentos."
+    },
+    {
+      "name": "Tradescola — baile, canto, pandeireta, pandeiro e construción tradicional",
+      "url": "https://tradescola.agg.gal/",
+      "type": "traditional_music_school",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "integration_strategy": "review_course_announcements_and_one_off_workshops",
+      "publish_policy": "manual_verification",
+      "notes": "Buscar cursos monográficos con docente, data, lugar, matrícula e prezo; incluír construción de pandeiros e pandeiretas, baile tradicional e percusión."
+    },
+    {
       "name": "Biblioteca Pública de Lugo — axenda oficial",
       "url": "https://bibliotecas.xunta.gal/gl/lugo/axenda",
       "type": "html_events",
@@ -252,7 +272,11 @@
       "taller cocina Navidad Lugo",
       "obradoiro cociña Nadal",
       "actividades asociación veciñal Lugo",
-      "obradoiros Lugo provincia"
+      "obradoiros Lugo provincia",
+      "curso monográfico construción pandeiro Lugo",
+      "obradoiro fabricación pandeireta Lugo",
+      "masterclass baile tradicional galego Lugo",
+      "curso pandeiro con mestre asociación Lugo"
     ],
     "verification_fields": [
       "title",
