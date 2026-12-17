@@ -8,6 +8,7 @@ def load(name,default):
 sources=load("sources.json",{}).get("sources",[])
 review=load("review.json",[])
 seen={x.get("url") for x in review if isinstance(x,dict)}
+seen.update(x.get("source_url") for x in load("events.json",[]) if isinstance(x,dict))
 for src in sources:
  url=src.get("url","")
  if not url.startswith("https://"):continue
@@ -17,10 +18,15 @@ for src in sources:
    xml=response.read(2_000_000)
   root=ET.fromstring(xml)
   entries=root.findall(".//item")
+  # También admite Atom, sin dar por verificados sus registros.
+  if not entries: entries=root.findall(".//{http://www.w3.org/2005/Atom}entry")
   for item in entries:
    link=(item.findtext("link") or "").strip()
-   title=(item.findtext("title") or "").strip()
-   if not link or not title or link in seen:continue
+   if not link:
+    atom_link=item.find("{http://www.w3.org/2005/Atom}link")
+    link=(atom_link.get("href","") if atom_link is not None else "").strip()
+   title=(item.findtext("title") or item.findtext("{http://www.w3.org/2005/Atom}title") or "").strip()
+   if not link.startswith("https://") or not title or link in seen:continue
    review.append({"title":title,"url":link,"source":src.get("name",""),"status":"pending_review"})
    seen.add(link)
  except Exception as exc:print(f"Source failed: {url}: {exc}")
