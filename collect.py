@@ -1,34 +1,34 @@
 #!/usr/bin/env python3
-"""Revisa fuentes RSS configuradas; NO publica automáticamente eventos sin validar."""
-import json, pathlib, urllib.request, xml.etree.ElementTree as ET
-ROOT=pathlib.Path(__file__).resolve().parent
-def load(name,default):
- try:return json.loads((ROOT/name).read_text(encoding="utf-8"))
- except (FileNotFoundError,ValueError):return default
-sources=load("sources.json",{}).get("sources",[])
-review=load("review.json",[])
-seen={x.get("url") for x in review if isinstance(x,dict)}
-seen.update(x.get("source_url") for x in load("events.json",[]) if isinstance(x,dict))
-for src in sources:
- url=src.get("url","")
- if not url.startswith("https://"):continue
- try:
-  req=urllib.request.Request(url,headers={"User-Agent":"QueFacemos/0.1 (+public event aggregator)"})
-  with urllib.request.urlopen(req,timeout=15) as response:
-   xml=response.read(2_000_000)
-  root=ET.fromstring(xml)
-  entries=root.findall(".//item")
-  # También admite Atom, sin dar por verificados sus registros.
-  if not entries: entries=root.findall(".//{http://www.w3.org/2005/Atom}entry")
-  for item in entries:
-   link=(item.findtext("link") or "").strip()
-   if not link:
-    atom_link=item.find("{http://www.w3.org/2005/Atom}link")
-    link=(atom_link.get("href","") if atom_link is not None else "").strip()
-   title=(item.findtext("title") or item.findtext("{http://www.w3.org/2005/Atom}title") or "").strip()
-   if not link.startswith("https://") or not title or link in seen:continue
-   review.append({"title":title,"url":link,"source":src.get("name",""),"status":"pending_review"})
-   seen.add(link)
- except Exception as exc:print(f"Source failed: {url}: {exc}")
-(ROOT/"review.json").write_text(json.dumps(review,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-print(f"Sources: {len(sources)}; pending review: {len(review)}; published automatically: 0")
+"""Discovery only; candidates from public listing links require human review."""
+import json
+from urllib.parse import urljoin,urlparse
+from scripts.import_events import Fetcher, parse_html, write_json, ROOT
+from scripts.validate_events import safe_https
+from datetime import datetime
+from zoneinfo import ZoneInfo
+FEEDS=[
+ ('Xuventude Lugo','https://concellodelugo.gal/gl/general-temas/xuventude','/gl/novas/'),
+ ('Lug Open Factory ERTL','https://www.lugopenfactory.com/es/school/','/es/portfolios/'),
+ ('Turismo Lugo Nadal','https://mapas.lugo.gal/es/navidad-2026','/resource/'),
+ ('Concello de Monforte','https://www.monfortedelemos.es/es/cultura/actualidad','/noticias/')
+]
+def discover():
+ fetch=Fetcher(); review=json.loads((ROOT/'review.json').read_text()); seen={x.get('url') for x in review}
+ seen.update(e.get('source_url') for e in json.loads((ROOT/'events.json').read_text()))
+ logs=[]
+ for name,url,pattern in FEEDS:
+  count=0
+  try:
+   doc=parse_html(fetch(url))
+   for a in doc.xpath('//a[@href]'):
+    link=urljoin(url,a.get('href')); title=' '.join(a.text_content().split())
+    if not safe_https(link) or urlparse(link).hostname!=urlparse(url).hostname or pattern not in link or not title or link in seen: continue
+    review.append({'title':title[:200],'url':link,'source':name,'status':'pending_review','reason':'Listing only: check full event date, timing, access, location and price.'})
+    seen.add(link);count+=1
+    if count>=25:break
+   logs.append({'name':name,'status':'ok','new_candidates':count})
+  except Exception as e: logs.append({'name':name,'status':'error','error':str(e)[:250]})
+  print(logs[-1],flush=True)
+ write_json(ROOT/'review.json',review)
+ write_json(ROOT/'discovery-report.json',{'checked_at':datetime.now(ZoneInfo('Europe/Madrid')).isoformat(),'results':logs})
+if __name__=='__main__':discover()

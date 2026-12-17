@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-17",
+  "results": [
+    {
+      "name": "Cultura de Galicia — RSS axenda",
+      "url": "https://www.cultura.gal/gl/rssaxenda",
+      "status": "ok",
+      "verified": 4,
+      "review": 0,
+      "review_examples": []
+    },
+    {
+      "name": "UNED — índice oficial de actividades",
+      "url": "https://extension.uned.es/indice",
+      "status": "partial",
+      "verified": 22,
+      "review": 3,
+      "review_examples": [
+        {
+          "title": "Encuentro de auditores del SGICG-CA- Acciones de transmisión del conocimiento (2026)",
+          "url": "https://extension.uned.es/actividad/idactividad/57365",
+          "status": "pending_review",
+          "reason": "public registration link not found; access not confirmed"
+        },
+        {
+          "title": "Jornadas “Cómo afrontar los Exámenes en UNED Pamplona. Un reto al alcance de todo el alumnado ” (2026-2027) Grados",
+          "url": "https://extension.uned.es/actividad/idactividad/56629",
+          "status": "pending_review",
+          "reason": "public registration link not found; access not confirmed"
+        },
+        {
+          "title": "Jornadas “Cómo afrontar los Exámenes en UNED Pamplona. Un reto al alcance de todo el alumnado” (2026-2027) ACCESO",
+          "url": "https://extension.uned.es/actividad/idactividad/56627",
+          "status": "pending_review",
+          "reason": "public registration link not found; access not confirmed"
+        }
+      ]
+    }
+  ],
+  "added": 23,
+  "updated": 3,
+  "total": 91,
+  "validation_errors": []
+}

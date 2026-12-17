@@ -1,36 +1,31 @@
 #!/usr/bin/env python3
-"""Check candidate sources without publishing unverified events."""
+"""Check availability (not import validity); do not access restricted social networks."""
+import argparse
 import json
-import urllib.request
-import urllib.error
-import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
-from pathlib import Path
+from datetime import datetime
+from urllib.parse import urlparse
+from zoneinfo import ZoneInfo
+from import_events import Fetcher, ROOT, write_json
+from validate_events import safe_https
 
-root = Path(__file__).resolve().parents[1]
-sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
-report = {"checked_at": datetime.now(timezone.utc).isoformat(), "results": []}
-for source in sources.get("candidates", []):
-    url = source.get("rss_url") or source.get("url")
-    if not url:
-        report["results"].append({"name": source["name"], "status": "manual_integration_required"})
-        continue
-    result = {"name": source["name"], "url": url}
-    try:
-        request = urllib.request.Request(url, headers={"User-Agent": "QueFacemosSourceMonitor/0.1"})
-        with urllib.request.urlopen(request, timeout=15) as response:
-            data = response.read(2_000_000)
-            content_type = response.headers.get("Content-Type", "")
-            result["http_status"] = response.status
-            result["content_type"] = content_type
-            if source.get("rss_url"):
-                parsed = ET.fromstring(data)
-                result["status"] = "feed_reachable" if parsed.tag.lower().endswith(("rss", "feed")) else "unexpected_xml"
-            else:
-                result["status"] = "page_reachable"
-    except (urllib.error.URLError, TimeoutError, ValueError, ET.ParseError, OSError) as exc:
-        result["status"] = "error"
-        result["error"] = str(exc)[:250]
-    report["results"].append(result)
-(root / "source-health.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-print(json.dumps(report, ensure_ascii=False, indent=2))
+SOCIAL = {'instagram.com','facebook.com','tiktok.com','x.com','twitter.com','linkedin.com'}
+def main():
+    parser=argparse.ArgumentParser(); parser.add_argument('--limit',type=int,default=12); args=parser.parse_args()
+    sources=json.loads((ROOT/'sources.json').read_text()); fetch=Fetcher()
+    report={'checked_at':datetime.now(ZoneInfo('Europe/Madrid')).isoformat(),'results':[]}
+    seen=set(); count=0
+    for source in sources['sources']+sources['candidates']:
+        url=source.get('rss_url') or source.get('url'); result={'name':source['name'],'url':url}
+        host=urlparse(url or '').hostname or ''
+        if not url or not safe_https(url) or any(host==s or host.endswith('.'+s) for s in SOCIAL): result['status']='manual_review'
+        elif url in seen: continue
+        elif count>=args.limit: result['status']='not_checked_this_run'
+        else:
+            count+=1; seen.add(url)
+            try:
+                fetch(url); result['status']='reachable_not_import_verified'
+            except Exception as exc:
+                result['status']='error'; result['error']=str(exc)[:250]
+        report['results'].append(result); print(result,flush=True)
+    write_json(ROOT/'source-health.json',report)
+if __name__=='__main__':main()

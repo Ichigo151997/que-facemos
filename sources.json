@@ -1,5 +1,22 @@
 {
-  "sources": [],
+  "sources": [
+    {
+      "name": "Cultura de Galicia — RSS axenda",
+      "url": "https://www.cultura.gal/gl/rssaxenda",
+      "type": "cultura_rss",
+      "status": "validated",
+      "scope": "Lugo province",
+      "notes": "Official RSS; date and time cross-checked against the visible event information; province must be Lugo."
+    },
+    {
+      "name": "UNED — índice oficial de actividades",
+      "url": "https://extension.uned.es/indice",
+      "type": "uned_index",
+      "status": "validated",
+      "scope": "Lugo in-person; online courses from all centers",
+      "notes": "Official open-registration listings plus detail cross-check. Local campus always; national centers rotate daily."
+    }
+  ],
   "candidates": [
     {
       "name": "Axenda Cultura Galicia",

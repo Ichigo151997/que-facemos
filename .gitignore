@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+dist/
+source-health.json
+discovery-report.json
+*.tmp
