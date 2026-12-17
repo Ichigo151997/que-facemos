@@ -173,5 +173,27 @@
       "publish_policy": "manual_verification_until_parser_tested",
       "notes": "Identificada en directorio o fuente pública; no se ha comprobado extracción automática de publicaciones."
     }
-  ]
+  ],
+  "discovery_strategy": {
+    "priority": [
+      "public_instagram_profiles_and_posts",
+      "association_and_community_websites",
+      "municipal_and_cultural_agendas"
+    ],
+    "search_terms": [
+      "obradoiro de Nadal Lugo",
+      "taller cocina Navidad Lugo",
+      "obradoiro cociña Nadal",
+      "actividades asociación veciñal Lugo",
+      "obradoiros Lugo provincia"
+    ],
+    "verification_fields": [
+      "title",
+      "event_date",
+      "town",
+      "venue",
+      "source_url"
+    ],
+    "notes": "Instagram é prioritario para descubrir eventos; non implica acceso automático nin permiso de extracción. Non publicar anuncios sen data e lugar comprobados."
+  }
 }
