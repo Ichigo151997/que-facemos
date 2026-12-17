@@ -88,7 +88,8 @@ def main():
         if os.getenv('SMOKE_SCREENSHOTS'):page.screenshot(path='/tmp/qf-desktop.png',full_page=False)
         page.locator('#q').fill('galletas');assert page.locator('#items article').count()>=2
         page.locator('#reset').click();page.locator('#town').select_option('Monforte de Lemos');assert page.locator('#items article').count()>=10
-        page.locator('#reset').click();page.locator('#modality').select_option('online');assert all('Online' in x or 'online' in x for x in page.locator('.card .meta').all_inner_texts())
+        assert page.locator('#town option[value=Online]').count()==0
+        page.locator('#reset').click();page.locator('#modality').select_option('online');assert page.locator('#items article').count()>0;assert all('Online' in x or 'online' in x for x in page.locator('.card .meta').all_inner_texts())
         page.locator('#reset').click();page.locator('#lang').click();assert page.locator('html').get_attribute('lang')=='es';assert page.locator('#filterTitle').inner_text()=='Encuentra tu próximo plan'
         assert page.locator('#kind option[value=Talleres]').inner_text()=='Talleres'
         page.reload(wait_until='networkidle');assert page.locator('html').get_attribute('lang')=='es'
