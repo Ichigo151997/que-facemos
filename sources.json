@@ -29,6 +29,62 @@
       "status": "official_page_verified",
       "type": "html",
       "notes": "Fonte oficial municipal; integración automatizada pendente."
+    },
+    {
+      "name": "Registro municipal de asociaciones de Lugo",
+      "url": "https://concellodelugo.gal/es/actuaciones/registro-municipal-de-asociaciones",
+      "type": "directory",
+      "status": "candidate_pending_validation",
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+    },
+    {
+      "name": "Programa centros de convivencia Lugo",
+      "url": "https://concellodelugo.gal/gl/actuacions/programa-de-animacion-sociocultural",
+      "type": "municipal_program",
+      "status": "candidate_pending_validation",
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+    },
+    {
+      "name": "Federación vecinal Lucus Augusti - directorio por investigar",
+      "url": "https://terrachaxa.com/es/news/la-federacion-de-asociaciones-vecinales-lucus-augusti-suma-siete-nuevas-entidades/125954/",
+      "type": "discovery_article",
+      "status": "candidate_pending_validation",
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+    },
+    {
+      "name": "Sociedade Micolóxica Lucus",
+      "url": "https://www.smlucus.org",
+      "type": "association",
+      "status": "candidate_pending_validation",
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+    },
+    {
+      "name": "Sociedad Filarmónica de Lugo",
+      "url": "https://www.filarmonicadelugo.com",
+      "type": "association",
+      "status": "candidate_pending_validation",
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+    },
+    {
+      "name": "Grupo Fotocinematográfico Fonmiñá",
+      "url": "https://www.fonmiña.es",
+      "type": "association",
+      "status": "candidate_pending_validation",
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+    },
+    {
+      "name": "Centro Social Madia Leva",
+      "url": "https://observatoriosaudepublica.sergas.gal/es/atopa-saude/centro-social-madia-leva",
+      "type": "community_center",
+      "status": "candidate_pending_validation",
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+    },
+    {
+      "name": "O Vello Cárcere Lugo",
+      "url": "https://www.ovellocarceredelugo.gal",
+      "type": "cultural_center",
+      "status": "candidate_pending_validation",
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
     }
   ]
 }
