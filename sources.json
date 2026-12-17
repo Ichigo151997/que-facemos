@@ -194,12 +194,14 @@
       "notes": "Complementaria a extensión UNED; revisar noticias, talleres y actividades."
     },
     {
-      "name": "Vida Láctea — actividades",
-      "type": "organization_pending_url",
-      "status": "pending_identity_and_url",
-      "integration_strategy": "identify_official_public_profile",
+      "name": "Vida Láctea / Lug Open Factory — actividades",
+      "type": "organization_website",
+      "status": "candidate_pending_event_validation",
+      "integration_strategy": "review_official_site_and_linked_public_social_channels_for_dated_events",
       "publish_policy": "manual_verification",
-      "notes": "Fuente solicitada por la usuaria; no inventar web ni perfil. Confirmar entidad exacta antes de conectar."
+      "notes": "La usuaria confirma que esta es la web correcta para Vida Láctea. Web comprobada; no hay aún eventos con fecha verificados ni importador activo.",
+      "url": "https://www.lugopenfactory.com/es/home/",
+      "priority": "high"
     }
   ],
   "discovery_strategy": {
