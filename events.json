@@ -1,6 +1,73 @@
 [
   {
     "title": {
+      "gl": "Exposición: Os ritmos na cerna",
+      "es": "Exposición: Os ritmos na cerna"
+    },
+    "town": "Lugo",
+    "date": "2026-12-01",
+    "venue": "UNED Lugo",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://extension.uned.es/actividad/idactividad/57203",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "end_date": "2027-02-12",
+    "date_type": "range",
+    "organizer": "UNED Lugo"
+  },
+  {
+    "title": {
+      "gl": "Escritura creativa: Remitente, Polo Norte",
+      "es": "Escritura creativa: Remitente, Polo Norte"
+    },
+    "town": "Lugo",
+    "date": "2026-12-17",
+    "venue": "O Vello Cárcere",
+    "category": "Talleres",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/talleres-y-cuentos-de-navidad-en-o-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Reserva no 982 297 195 ou vellocarcere@lugo.gal.",
+      "es": "Reserva en el 982 297 195 o vellocarcere@lugo.gal."
+    },
+    "time": "17:30",
+    "end_time": "18:30",
+    "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
+      "gl": "Fala con seguridade, pisa con forza",
+      "es": "Habla con seguridad, pisa con fuerza"
+    },
+    "town": "Lugo",
+    "date": "2026-12-17",
+    "venue": "Casa da Xuventude",
+    "category": "Talleres",
+    "audience": "youth",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-de-lugo-presenta-unha-programacion-xuvenil-gratuita-de-outubro-decembro-con-seis",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "age_range": "14–35",
+    "description": {
+      "gl": "Prazas limitadas; confirmar dispoñibilidade coa organización.",
+      "es": "Plazas limitadas; confirmar disponibilidad con la organización."
+    },
+    "time": "18:30",
+    "end_time": "20:30",
+    "registration_url": "https://formulario.xuventudelugo.gal/",
+    "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -14,9 +81,90 @@
     "end_time": "20:30",
     "venue": "Pazo de Feiras e Congresos",
     "modality": "presencial",
-    "price": null,
+    "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
     "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Festival do Conservatorio Municipal",
+      "es": "Festival del Conservatorio Municipal"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-18",
+    "venue": "Edificio Multiusos",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "20:00",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Belén de cumio do Pico Tres Bispos",
+      "es": "Belén de cumbre del Pico Tres Bispos"
+    },
+    "town": "Lugo",
+    "date": "2026-12-19",
+    "venue": "Saída: Casa da Xuventude · Ancares",
+    "category": "Natureza",
+    "audience": "youth",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-de-lugo-presenta-unha-programacion-xuvenil-gratuita-de-outubro-decembro-con-seis",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "age_range": "14–35",
+    "description": {
+      "gl": "Prazas limitadas; confirmar dispoñibilidade coa organización.",
+      "es": "Plazas limitadas; confirmar disponibilidad con la organización."
+    },
+    "registration_url": "https://formulario.xuventudelugo.gal/",
+    "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
+      "gl": "Mercado de Nadal",
+      "es": "Mercado de Navidad"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-19",
+    "venue": "Praza de Abastos",
+    "category": "Familia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/alcalde-informa-de-que-plaza-abastos-acogera-dias-19-y-20-mercado-de-nadal",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Horario 10:00–14:00 e 17:00–20:30.",
+      "es": "Horario 10:00–14:00 y 17:00–20:30."
+    },
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Paseo Novo Norte: Arte nas rúas",
+      "es": "Paseo Novo Norte: Arte en las calles"
+    },
+    "town": "Lugo",
+    "date": "2026-12-19",
+    "venue": "Saída: Mercado de Nadal, Praza Maior",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/paseos-guiados-novo-norte",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "11:00",
+    "end_time": "13:00",
+    "organizer": "Concello de Lugo"
   },
   {
     "title": {
@@ -39,6 +187,101 @@
   },
   {
     "title": {
+      "gl": "Jano Costas: circo e malabares",
+      "es": "Jano Costas: circo y malabares"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-19",
+    "venue": "Praza de Abastos",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/alcalde-informa-de-que-plaza-abastos-acogera-dias-19-y-20-mercado-de-nadal",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "18:30",
+    "end_time": "19:30",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Concerto coral de Nadal",
+      "es": "Concierto coral de Navidad"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-19",
+    "venue": "Casa da Cultura",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "19:00",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Deloreans",
+      "es": "Deloreans"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-19",
+    "venue": "Rúa Cardenal",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "20:30",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Ismael Serrano: guitarra e voz",
+      "es": "Ismael Serrano: guitarra y voz"
+    },
+    "town": "Lugo",
+    "date": "2026-12-19",
+    "venue": "Auditorio Fuxan os Ventos",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": 35.2,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/ismael-serrano-guitarra-y-voz",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "price_type": "from",
+    "time": "20:30",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "Mercado de Nadal",
+      "es": "Mercado de Navidad"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-20",
+    "venue": "Praza de Abastos",
+    "category": "Familia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/alcalde-informa-de-que-plaza-abastos-acogera-dias-19-y-20-mercado-de-nadal",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Horario 10:00–14:00 e 17:00–20:30.",
+      "es": "Horario 10:00–14:00 y 17:00–20:30."
+    },
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -58,18 +301,94 @@
   },
   {
     "title": {
-      "gl": "Na cerna do son",
-      "es": "Na cerna do son"
+      "gl": "Xove Orquestra Terra Nova",
+      "es": "Xove Orquesta Tierra Nueva"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-20",
+    "venue": "Edificio Multiusos",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "19:30",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Fotografía con móbil e cámara",
+      "es": "Fotografía con móvil y cámara"
+    },
+    "town": "Lugo",
+    "date": "2026-12-21",
+    "venue": "Casa da Xuventude",
+    "category": "Talleres",
+    "audience": "youth",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-de-lugo-presenta-unha-programacion-xuvenil-gratuita-de-outubro-decembro-con-seis",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "age_range": "14–35",
+    "description": {
+      "gl": "Prazas limitadas; confirmar dispoñibilidade coa organización.",
+      "es": "Plazas limitadas; confirmar disponibilidad con la organización."
+    },
+    "time": "16:30",
+    "end_time": "18:30",
+    "registration_url": "https://formulario.xuventudelugo.gal/",
+    "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
+      "gl": "Zumba",
+      "es": "Zumba"
+    },
+    "town": "Lugo",
+    "date": "2026-12-21",
+    "venue": "Casa da Xuventude",
+    "category": "Deporte",
+    "audience": "youth",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-de-lugo-presenta-unha-programacion-xuvenil-gratuita-de-outubro-decembro-con-seis",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "age_range": "14–35",
+    "description": {
+      "gl": "Prazas limitadas; confirmar dispoñibilidade coa organización.",
+      "es": "Plazas limitadas; confirmar disponibilidad con la organización."
+    },
+    "time": "20:30",
+    "end_time": "21:30",
+    "registration_url": "https://formulario.xuventudelugo.gal/",
+    "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
+      "gl": "Crea+: A casa vestida de Nadal",
+      "es": "Crea+: La casa vestida de Navidad"
     },
     "town": "Lugo",
     "date": "2026-12-22",
-    "time": "20:30",
-    "venue": "Auditorio Fuxan os Ventos",
-    "category": "Cultura",
-    "audience": "adult",
-    "source_url": "https://www.cultura.gal/gl/evento/128888/13/157338",
+    "venue": "O Vello Cárcere",
+    "category": "Talleres",
+    "audience": "senior",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/talleres-y-cuentos-de-navidad-en-o-vello-carcere",
     "verified": true,
-    "verified_on": "2026-12-17"
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Reserva no 982 297 195 ou vellocarcere@lugo.gal.",
+      "es": "Reserva en el 982 297 195 o vellocarcere@lugo.gal."
+    },
+    "time": "16:30",
+    "end_time": "17:30",
+    "organizer": "O Vello Cárcere"
   },
   {
     "title": {
@@ -89,6 +408,66 @@
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
     "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Tempo de Nadal: obradoiro interxeracional",
+      "es": "Tempo de Nadal: taller intergeneracional"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-22",
+    "venue": "Centro Cívico Social, 2ª planta",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/gl/novas/2026/alcalde-anuncia-celebracion-obradoiro-interxeracional-tempo-nadal-programa-activa",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "age_range": "55+ / 5+",
+    "time": "17:00",
+    "end_time": "18:30",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Á marxe: O ano en recortes",
+      "es": "Á marxe: El año en recortes"
+    },
+    "town": "Lugo",
+    "date": "2026-12-22",
+    "venue": "O Vello Cárcere",
+    "category": "Talleres",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/talleres-y-cuentos-de-navidad-en-o-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Reserva no 982 297 195 ou vellocarcere@lugo.gal.",
+      "es": "Reserva en el 982 297 195 o vellocarcere@lugo.gal."
+    },
+    "time": "17:30",
+    "end_time": "18:30",
+    "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
+      "gl": "Na cerna do son",
+      "es": "Na cerna do son"
+    },
+    "town": "Lugo",
+    "date": "2026-12-22",
+    "time": "20:30",
+    "venue": "Auditorio Fuxan os Ventos",
+    "category": "Cultura",
+    "audience": "adult",
+    "source_url": "https://www.cultura.gal/gl/evento/128888/13/157338",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "modality": "presencial",
+    "price": null
   },
   {
     "title": {
@@ -111,6 +490,247 @@
   },
   {
     "title": {
+      "gl": "Cociña de Nadal",
+      "es": "Cocina de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-23",
+    "venue": "Casa da Xuventude",
+    "category": "Talleres",
+    "audience": "youth",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-de-lugo-presenta-unha-programacion-xuvenil-gratuita-de-outubro-decembro-con-seis",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "age_range": "14–35",
+    "description": {
+      "gl": "Prazas limitadas; confirmar dispoñibilidade coa organización.",
+      "es": "Plazas limitadas; confirmar disponibilidad con la organización."
+    },
+    "time": "17:00",
+    "end_time": "19:00",
+    "registration_url": "https://formulario.xuventudelugo.gal/",
+    "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
+      "gl": "Esgrima",
+      "es": "Esgrima"
+    },
+    "town": "Lugo",
+    "date": "2026-12-23",
+    "venue": "Casa da Xuventude",
+    "category": "Deporte",
+    "audience": "youth",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-de-lugo-presenta-unha-programacion-xuvenil-gratuita-de-outubro-decembro-con-seis",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "age_range": "14–35",
+    "description": {
+      "gl": "Prazas limitadas; confirmar dispoñibilidade coa organización.",
+      "es": "Plazas limitadas; confirmar disponibilidad con la organización."
+    },
+    "time": "17:00",
+    "end_time": "19:00",
+    "registration_url": "https://formulario.xuventudelugo.gal/",
+    "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
+      "gl": "Paseo Novo Norte: Patrimonio milenario",
+      "es": "Paseo Novo Norte: Patrimonio milenario"
+    },
+    "town": "Lugo",
+    "date": "2026-12-23",
+    "venue": "Saída: Mercado de Nadal, Praza Maior",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/paseos-guiados-novo-norte",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "17:00",
+    "end_time": "19:00",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "A tropa do Nadal",
+      "es": "A tropa do Nadal"
+    },
+    "town": "Lugo",
+    "date": "2026-12-23",
+    "venue": "O Vello Cárcere",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/talleres-y-cuentos-de-navidad-en-o-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Reserva no 982 297 195 ou vellocarcere@lugo.gal.",
+      "es": "Reserva en el 982 297 195 o vellocarcere@lugo.gal."
+    },
+    "time": "17:30",
+    "end_time": "18:30",
+    "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
+      "gl": "Cine-concerto Caspervek",
+      "es": "Cine-concierto Caspervek"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-23",
+    "venue": "Casa da Cultura",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "20:15",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Ioga",
+      "es": "Yoga"
+    },
+    "town": "Lugo",
+    "date": "2026-12-23",
+    "venue": "Casa da Xuventude",
+    "category": "Deporte",
+    "audience": "youth",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-de-lugo-presenta-unha-programacion-xuvenil-gratuita-de-outubro-decembro-con-seis",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "age_range": "14–35",
+    "description": {
+      "gl": "Prazas limitadas; confirmar dispoñibilidade coa organización.",
+      "es": "Plazas limitadas; confirmar disponibilidad con la organización."
+    },
+    "time": "20:30",
+    "end_time": "21:30",
+    "registration_url": "https://formulario.xuventudelugo.gal/",
+    "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
+      "gl": "Cartas desde o Polo Norte",
+      "es": "Cartas desde el Polo Norte"
+    },
+    "town": "Lugo",
+    "date": "2026-12-24",
+    "venue": "O Vello Cárcere",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/talleres-y-cuentos-de-navidad-en-o-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Reserva no 982 297 195 ou vellocarcere@lugo.gal.",
+      "es": "Reserva en el 982 297 195 o vellocarcere@lugo.gal."
+    },
+    "time": "17:00",
+    "end_time": "18:00",
+    "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
+      "gl": "Escape room de Nadal",
+      "es": "Escape room de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-26",
+    "venue": "Casa da Xuventude",
+    "category": "Talleres",
+    "audience": "youth",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/escape-room-de-navidad-en-la-casa-da-xuventude",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "registration_url": "https://xuventudelugo.gal/",
+    "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
+      "gl": "O castiñeiro do Apalpador",
+      "es": "O castiñeiro do Apalpador"
+    },
+    "town": "Lugo",
+    "date": "2026-12-26",
+    "venue": "O Vello Cárcere",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/talleres-y-cuentos-de-navidad-en-o-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Reserva no 982 297 195 ou vellocarcere@lugo.gal.",
+      "es": "Reserva en el 982 297 195 o vellocarcere@lugo.gal."
+    },
+    "time": "11:00",
+    "end_time": "12:30",
+    "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
+      "gl": "Paseo Novo Norte: Patrimonio natural",
+      "es": "Paseo Novo Norte: Patrimonio natural"
+    },
+    "town": "Lugo",
+    "date": "2026-12-26",
+    "venue": "Saída: Mercado de Nadal, Praza Maior",
+    "category": "Natureza",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/paseos-guiados-novo-norte",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "11:00",
+    "end_time": "13:00",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "O castiñeiro do Apalpador",
+      "es": "O castiñeiro do Apalpador"
+    },
+    "town": "Lugo",
+    "date": "2026-12-26",
+    "venue": "O Vello Cárcere",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/talleres-y-cuentos-de-navidad-en-o-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Reserva no 982 297 195 ou vellocarcere@lugo.gal.",
+      "es": "Reserva en el 982 297 195 o vellocarcere@lugo.gal."
+    },
+    "time": "12:30",
+    "end_time": "14:00",
+    "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -127,6 +747,65 @@
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
     "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Cool Flanders",
+      "es": "Cool Flanders"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-26",
+    "venue": "Rúa Cardenal",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "20:30",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Escape room de Nadal",
+      "es": "Escape room de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-27",
+    "venue": "Casa da Xuventude",
+    "category": "Talleres",
+    "audience": "youth",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/escape-room-de-navidad-en-la-casa-da-xuventude",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "registration_url": "https://xuventudelugo.gal/",
+    "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
+      "gl": "Cousiñas xeitosas: Nadal!",
+      "es": "Manualidades: ¡Navidad!"
+    },
+    "town": "Lugo",
+    "date": "2026-12-27",
+    "venue": "O Vello Cárcere",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/talleres-y-cuentos-de-navidad-en-o-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Reserva no 982 297 195 ou vellocarcere@lugo.gal.",
+      "es": "Reserva en el 982 297 195 o vellocarcere@lugo.gal."
+    },
+    "time": "11:00",
+    "end_time": "12:30",
+    "organizer": "O Vello Cárcere"
   },
   {
     "title": {
@@ -149,6 +828,24 @@
   },
   {
     "title": {
+      "gl": "Flash! · Dani García",
+      "es": "Flash! · Dani García"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-27",
+    "venue": "Casa da Cultura",
+    "category": "Cultura",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "18:00",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -165,6 +862,24 @@
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
     "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Os Bolechas · O tizón de Nadal",
+      "es": "Os Bolechas · O tizón de Nadal"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-28",
+    "venue": "Casa da Cultura",
+    "category": "Cultura",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "18:00",
+    "organizer": "Concello de Monforte de Lemos"
   },
   {
     "title": {
@@ -187,6 +902,24 @@
   },
   {
     "title": {
+      "gl": "Concerto lírico",
+      "es": "Concierto lírico"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-29",
+    "venue": "Casa da Cultura",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "20:00",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -203,6 +936,103 @@
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
     "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Paseo Novo Norte: Patrimonio contemporáneo",
+      "es": "Paseo Novo Norte: Patrimonio contemporáneo"
+    },
+    "town": "Lugo",
+    "date": "2026-12-30",
+    "venue": "Saída: Mercado de Nadal, Praza Maior",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/paseos-guiados-novo-norte",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "17:00",
+    "end_time": "19:00",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "Nadal Máxico",
+      "es": "Navidad Mágica"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-30",
+    "venue": "Edificio Multiusos",
+    "category": "Cultura",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "18:00",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "San Silvestre · benxamín e alevín",
+      "es": "San Silvestre · benjamín y alevín"
+    },
+    "town": "Lugo",
+    "date": "2026-12-31",
+    "venue": "Club Fluvial de Lugo",
+    "category": "Deporte",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": 6,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/san-silvestre-de-lugo",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "registration_deadline": "2026-12-27",
+    "time": "16:35",
+    "registration_url": "https://ccnorte.com/",
+    "organizer": "Club Fluvial de Lugo"
+  },
+  {
+    "title": {
+      "gl": "San Silvestre · infantil e cadete",
+      "es": "San Silvestre · infantil y cadete"
+    },
+    "town": "Lugo",
+    "date": "2026-12-31",
+    "venue": "Club Fluvial de Lugo",
+    "category": "Deporte",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": 6,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/san-silvestre-de-lugo",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "registration_deadline": "2026-12-27",
+    "time": "16:45",
+    "registration_url": "https://ccnorte.com/",
+    "organizer": "Club Fluvial de Lugo"
+  },
+  {
+    "title": {
+      "gl": "San Silvestre · absoluta",
+      "es": "San Silvestre · absoluta"
+    },
+    "town": "Lugo",
+    "date": "2026-12-31",
+    "venue": "Club Fluvial de Lugo",
+    "category": "Deporte",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/san-silvestre-de-lugo",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "registration_deadline": "2026-12-27",
+    "time": "17:05",
+    "registration_url": "https://ccnorte.com/",
+    "organizer": "Club Fluvial de Lugo"
   },
   {
     "title": {
@@ -225,6 +1055,70 @@
   },
   {
     "title": {
+      "gl": "Escape room de Nadal",
+      "es": "Escape room de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2027-01-02",
+    "venue": "Casa da Xuventude",
+    "category": "Talleres",
+    "audience": "youth",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/escape-room-de-navidad-en-la-casa-da-xuventude",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "registration_url": "https://xuventudelugo.gal/",
+    "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
+      "gl": "Os Bolechas van á cabalgata dos Reis Magos",
+      "es": "Os Bolechas van á cabalgata dos Reis Magos"
+    },
+    "town": "Lugo",
+    "date": "2027-01-02",
+    "venue": "O Vello Cárcere",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/talleres-y-cuentos-de-navidad-en-o-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Reserva no 982 297 195 ou vellocarcere@lugo.gal.",
+      "es": "Reserva en el 982 297 195 o vellocarcere@lugo.gal."
+    },
+    "time": "11:00",
+    "end_time": "12:30",
+    "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
+      "gl": "Os Bolechas van á cabalgata dos Reis Magos",
+      "es": "Os Bolechas van á cabalgata dos Reis Magos"
+    },
+    "town": "Lugo",
+    "date": "2027-01-02",
+    "venue": "O Vello Cárcere",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/talleres-y-cuentos-de-navidad-en-o-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Reserva no 982 297 195 ou vellocarcere@lugo.gal.",
+      "es": "Reserva en el 982 297 195 o vellocarcere@lugo.gal."
+    },
+    "time": "12:30",
+    "end_time": "14:00",
+    "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -241,6 +1135,70 @@
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
     "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Escape room de Nadal",
+      "es": "Escape room de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2027-01-03",
+    "venue": "Casa da Xuventude",
+    "category": "Talleres",
+    "audience": "youth",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/escape-room-de-navidad-en-la-casa-da-xuventude",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "registration_url": "https://xuventudelugo.gal/",
+    "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
+      "gl": "Cousiñas xeitosas: Nadal!",
+      "es": "Manualidades: ¡Navidad!"
+    },
+    "town": "Lugo",
+    "date": "2027-01-03",
+    "venue": "O Vello Cárcere",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/talleres-y-cuentos-de-navidad-en-o-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Reserva no 982 297 195 ou vellocarcere@lugo.gal.",
+      "es": "Reserva en el 982 297 195 o vellocarcere@lugo.gal."
+    },
+    "time": "11:00",
+    "end_time": "12:30",
+    "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
+      "gl": "Cousiñas xeitosas: Nadal!",
+      "es": "Manualidades: ¡Navidad!"
+    },
+    "town": "Lugo",
+    "date": "2027-01-03",
+    "venue": "O Vello Cárcere",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/talleres-y-cuentos-de-navidad-en-o-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "description": {
+      "gl": "Reserva no 982 297 195 ou vellocarcere@lugo.gal.",
+      "es": "Reserva en el 982 297 195 o vellocarcere@lugo.gal."
+    },
+    "time": "12:30",
+    "end_time": "14:00",
+    "organizer": "O Vello Cárcere"
   },
   {
     "title": {
@@ -263,6 +1221,24 @@
   },
   {
     "title": {
+      "gl": "Gaela quere ser druída",
+      "es": "Gaela quere ser druída"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2027-01-03",
+    "venue": "Casa da Cultura",
+    "category": "Cultura",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "18:00",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -279,6 +1255,42 @@
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
     "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Dous rombos... Pasa para a cama!",
+      "es": "Dous rombos... Pasa para a cama!"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2027-01-04",
+    "venue": "Casa da Cultura",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "20:00",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Escape room de Nadal",
+      "es": "Escape room de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2027-01-06",
+    "venue": "Casa da Xuventude",
+    "category": "Talleres",
+    "audience": "youth",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://mapas.lugo.gal/es/navidad-2026/resource/escape-room-de-navidad-en-la-casa-da-xuventude",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "registration_url": "https://xuventudelugo.gal/",
+    "organizer": "Xuventude Lugo"
   },
   {
     "title": {
@@ -320,32 +1332,44 @@
   },
   {
     "title": {
-      "gl": "Obradoiro de acompañamento educativo inclusivo e afectivo",
-      "es": "Taller de acompañamiento educativo inclusivo y afectivo"
-    },
-    "town": "Lugo",
-    "date": "2027-01-11",
-    "category": "Talleres",
-    "audience": "adult",
-    "verified": true,
-    "verified_on": "2026-12-17",
-    "end_date": "2027-01-14",
-    "modality": "online",
-    "source_url": "https://www.uned.es/universidad/centros/lugo/extension-universitaria/extension-uned.html"
-  },
-  {
-    "title": {
       "gl": "Mediación civil, familiar e comunitaria (8ª edición)",
       "es": "Mediación civil, familiar y comunitaria (8ª edición)"
     },
     "town": "Lugo",
     "date": "2027-01-11",
-    "category": "Talleres",
+    "category": "Cursos",
     "audience": "adult",
     "verified": true,
     "verified_on": "2026-12-17",
     "end_date": "2027-03-09",
     "modality": "online",
-    "source_url": "https://www.uned.es/universidad/centros/lugo/extension-universitaria/extension-uned.html"
+    "source_url": "https://extension.uned.es/actividad/idactividad/54233",
+    "price": 405,
+    "venue": "UNED Lugo",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54233",
+    "organizer": "UNED Lugo",
+    "date_type": "range"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro de acompañamento educativo inclusivo e afectivo",
+      "es": "Taller de acompañamiento educativo inclusivo y afectivo"
+    },
+    "town": "Lugo",
+    "date": "2027-01-11",
+    "category": "Cursos",
+    "audience": "adult",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "end_date": "2027-01-14",
+    "modality": "online",
+    "source_url": "https://extension.uned.es/actividad/idactividad/52573",
+    "price": 35,
+    "venue": "UNED Lugo",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/52573",
+    "organizer": "UNED Lugo",
+    "date_type": "range",
+    "time": "16:30",
+    "end_time": "19:30"
   }
 ]
