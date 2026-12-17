@@ -172,6 +172,32 @@
       "integration_strategy": "discover_organizations_only",
       "publish_policy": "manual_verification_until_parser_tested",
       "notes": "Identificada en directorio o fuente pública; no se ha comprobado extracción automática de publicaciones."
+    },
+    {
+      "name": "UNED — actividades de extensión universitaria (todos los centros)",
+      "url": "https://extension.uned.es/",
+      "type": "university_events",
+      "status": "candidate_pending_validation",
+      "integration_strategy": "discover_events_by_center_and_location",
+      "publish_policy": "manual_verification_until_parser_tested",
+      "notes": "Cobertura de actividades de extensión de UNED; filtrar eventos presenciales en provincia de Lugo y actividades online pertinentes."
+    },
+    {
+      "name": "UNED Lugo — centro asociado",
+      "url": "https://www.unedlugo.es/",
+      "type": "university_events",
+      "status": "candidate_pending_validation",
+      "integration_strategy": "review_public_events_and_courses",
+      "publish_policy": "manual_verification_until_parser_tested",
+      "notes": "Complementaria a extensión UNED; revisar noticias, talleres y actividades."
+    },
+    {
+      "name": "Vida Láctea — actividades",
+      "type": "organization_pending_url",
+      "status": "pending_identity_and_url",
+      "integration_strategy": "identify_official_public_profile",
+      "publish_policy": "manual_verification",
+      "notes": "Fuente solicitada por la usuaria; no inventar web ni perfil. Confirmar entidad exacta antes de conectar."
     }
   ],
   "discovery_strategy": {
