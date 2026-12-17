@@ -1,1 +1,12 @@
-{"sources":[]}
+{
+  "sources": [
+    {
+      "name": "Axenda de Cultura de Galicia (Xunta)",
+      "url": "https://www.cultura.gal/gl/rssaxenda",
+      "type": "rss",
+      "scope": "Galicia",
+      "review_required": true,
+      "official_reference": "https://www.cultura.gal/gl/rss"
+    }
+  ]
+}
