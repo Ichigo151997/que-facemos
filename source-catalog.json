@@ -75,6 +75,21 @@
       "type": "public_institution",
       "collection_status": "identify_official_channel",
       "publish_automatically": false
+    },
+    {
+      "name": "Universidade de Santiago de Compostela (USC)",
+      "type": "university",
+      "url": "https://www.usc.gal/",
+      "location": "Lugo — Campus Terra",
+      "topics": [
+        "extension_universitaria",
+        "cultura",
+        "deporte",
+        "talleres",
+        "conferencias"
+      ],
+      "collection_status": "identify_official_agenda_and_adapter",
+      "publish_automatically": false
     }
   ],
   "note": "Catálogo de fontes candidatas; só as URLs xa comprobadas se inclúen. Non son feeds RSS; non incorporar a sources.json sen adaptador e validación de datas, lugar e vixencia."
