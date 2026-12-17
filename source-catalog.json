@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "name": "Vida Láctea",
+      "url": "https://www.vidalactea.com/",
+      "type": "official_website",
+      "location": "Lugo",
+      "topics": [
+        "natureza",
+        "campamentos",
+        "obradoiros",
+        "actividades"
+      ],
+      "collection_status": "needs_adapter",
+      "publish_automatically": false
+    },
+    {
+      "name": "Lug Open Factory",
+      "url": "https://www.lugopenfactory.com/",
+      "type": "official_website",
+      "location": "Lugo",
+      "topics": [
+        "fabricacion_dixital",
+        "tecnoloxia",
+        "formacion",
+        "emprendemento"
+      ],
+      "collection_status": "needs_adapter",
+      "publish_automatically": false
+    }
+  ],
+  "note": "Catálogo de fontes candidatas verificadas como webs oficiais. Non son feeds RSS; non as engadir a sources.json ata ter un adaptador e comprobación de datas."
+}
