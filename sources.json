@@ -1,12 +1,12 @@
 {
-  "sources": [
+  "sources": [],
+  "candidates": [
     {
-      "name": "Axenda de Cultura de Galicia (Xunta)",
-      "url": "https://www.cultura.gal/gl/rssaxenda",
-      "type": "rss",
-      "scope": "Galicia",
-      "review_required": true,
-      "official_reference": "https://www.cultura.gal/gl/rss"
+      "name": "Axenda Cultura Galicia",
+      "rss_url": "https://www.cultura.gal/gl/rssaxenda",
+      "official_listing": "https://www.cultura.gal/gl/rss",
+      "status": "pending_feed_validation",
+      "reason": "El sitio oficial enlaza el RSS, pero el endpoint no se pudo recuperar para comprobar que devuelve XML."
     }
   ]
 }
