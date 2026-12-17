@@ -64,7 +64,7 @@ function priceLabel(e){if(e.price===0)return t('free');if(typeof e.price==='numb
 function link(label,url,primary=false){const safe=safeLink(url);if(!safe)return null;const a=el('a',primary?'primary':null,label);a.href=safe;a.target='_blank';a.rel='noopener noreferrer';return a}
 function card(e){
  const a=el('article','card'),head=el('div','card-head');head.append(el('span','card-category',t(e.category)),el('span','price'+(e.price===0?' free':''),priceLabel(e)));
- a.append(head,el('h3',null,display(e.title)));const meta=el('div','meta');let dates=dateLabel(e.date);if(e.end_date&&e.end_date!==e.date)dates=t('period')+': '+dates+' – '+dateLabel(e.end_date);
+ a.append(head,el('h3',null,display(e.title)));const meta=el('div','meta');let dates=selectedDay&&!allMode?dateLabel(selectedDay):dateLabel(e.date);if(e.end_date&&e.end_date!==e.date)dates=t('period')+': '+dateLabel(e.date)+' – '+dateLabel(e.end_date);
  if(e.end_date&&e.date<todayISO)dates=t('ongoing')+' · '+dates;
  meta.append(el('div','date-line',dates),el('div',null,e.time?(e.time+(e.end_time?' – '+e.end_time:'')):t('noTime')),el('div',null,[e.town,e.venue].filter(Boolean).join(' · ')),el('div',null,[t(modes[e.modality]||'physical'),t(e.audience),e.age_range].filter(Boolean).join(' · ')));
  if(e.organizer&&e.organizer!==e.venue)meta.append(el('div',null,e.organizer));a.append(meta);if(e.description)a.append(el('p','desc',display(e.description)));
@@ -73,7 +73,7 @@ function card(e){
 function render(){
  document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.cat===$('kind').value)));
  const rows=filtered(),{start,end}=drawCalendar(rows);
- const matches=allMode?rows:rows.filter(e=>selectedDay?anchorDay(e,start,end)===selectedDay:anchorDay(e,start,end));
+ const matches=allMode?rows:rows.filter(e=>selectedDay?e.date===selectedDay||e.end_date&&e.date<=selectedDay&&e.end_date>=selectedDay:anchorDay(e,start,end));
  $('heading').textContent=allMode?t('upcoming'):selectedDay?dateLabel(selectedDay):t('monthResults');
  $('allUpcoming').textContent=allMode?t('thisMonth'):t('allUpcoming');
  $('resultCount').textContent=loading||failed?'':matches.length+' '+t('count');
