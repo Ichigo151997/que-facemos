@@ -27,7 +27,55 @@
       ],
       "collection_status": "needs_adapter",
       "publish_automatically": false
+    },
+    {
+      "name": "UNED Lugo y aulas de Monforte, Viveiro y Foz",
+      "type": "university",
+      "collection_status": "identify_official_channel",
+      "publish_automatically": false
+    },
+    {
+      "name": "Xuventude da Deputación de Lugo",
+      "type": "public_institution",
+      "collection_status": "identify_official_channel",
+      "publish_automatically": false
+    },
+    {
+      "name": "Vitae",
+      "type": "association",
+      "collection_status": "identify_official_channel",
+      "publish_automatically": false
+    },
+    {
+      "name": "Erdeira",
+      "type": "association",
+      "collection_status": "identify_official_channel",
+      "publish_automatically": false
+    },
+    {
+      "name": "Fuxan os Ventos",
+      "type": "music_group",
+      "collection_status": "identify_official_channel",
+      "publish_automatically": false
+    },
+    {
+      "name": "Concellos da provincia de Lugo",
+      "type": "municipal_sources",
+      "collection_status": "identify_official_channel",
+      "publish_automatically": false
+    },
+    {
+      "name": "Axenda Cultura de Galicia",
+      "type": "public_institution",
+      "collection_status": "identify_official_channel",
+      "publish_automatically": false
+    },
+    {
+      "name": "Deputación de Lugo Cultura",
+      "type": "public_institution",
+      "collection_status": "identify_official_channel",
+      "publish_automatically": false
     }
   ],
-  "note": "Catálogo de fontes candidatas verificadas como webs oficiais. Non son feeds RSS; non as engadir a sources.json ata ter un adaptador e comprobación de datas."
+  "note": "Catálogo de fontes candidatas; só as URLs xa comprobadas se inclúen. Non son feeds RSS; non incorporar a sources.json sen adaptador e validación de datas, lugar e vixencia."
 }
