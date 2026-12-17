@@ -6,7 +6,9 @@
       "rss_url": "https://www.cultura.gal/gl/rssaxenda",
       "official_listing": "https://www.cultura.gal/gl/rss",
       "status": "pending_feed_validation",
-      "reason": "El sitio oficial enlaza el RSS, pero el endpoint no se pudo recuperar para comprobar que devuelve XML."
+      "reason": "El sitio oficial enlaza el RSS, pero el endpoint no se pudo recuperar para comprobar que devuelve XML.",
+      "integration_strategy": "rss_validate_schema",
+      "publish_policy": "manual_verification_until_structured_feed_validated"
     },
     {
       "name": "Axenda Cultura Galicia - API pública documentada",
@@ -14,77 +16,99 @@
       "endpoint": "https://www.cultura.gal/services/abertos",
       "method": "POST",
       "status": "documented_pending_integration",
-      "notes": "API oficial JSON con concello, datas, título e lugar; validar acceso e filtrado provincial antes de publicar."
+      "notes": "API oficial JSON con concello, datas, título e lugar; validar acceso e filtrado provincial antes de publicar.",
+      "integration_strategy": "api_validate_contract",
+      "publish_policy": "manual_verification_until_structured_feed_validated"
     },
     {
       "name": "Axenda Cultura Galicia - web oficial",
       "url": "https://www.cultura.gal/gl/axenda",
       "status": "official_page_verified",
       "type": "html",
-      "notes": "Páxina con eventos e datas; pendente conector HTML."
+      "notes": "Páxina con eventos e datas; pendente conector HTML.",
+      "integration_strategy": "review_official_web_events",
+      "publish_policy": "manual_verification_until_structured_feed_validated"
     },
     {
       "name": "Concello de Lugo - Axenda sociocultural",
       "url": "https://concellodelugo.gal/gl/turismo/axenda-en-curso",
       "status": "official_page_verified",
       "type": "html",
-      "notes": "Fonte oficial municipal; integración automatizada pendente."
+      "notes": "Fonte oficial municipal; integración automatizada pendente.",
+      "integration_strategy": "review_official_web_events",
+      "publish_policy": "manual_verification_until_structured_feed_validated"
     },
     {
       "name": "Registro municipal de asociaciones de Lugo",
       "url": "https://concellodelugo.gal/es/actuaciones/registro-municipal-de-asociaciones",
       "type": "directory",
       "status": "candidate_pending_validation",
-      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar.",
+      "integration_strategy": "discover_organizations_only",
+      "publish_policy": "manual_verification_until_structured_feed_validated"
     },
     {
       "name": "Programa centros de convivencia Lugo",
       "url": "https://concellodelugo.gal/gl/actuacions/programa-de-animacion-sociocultural",
       "type": "municipal_program",
       "status": "candidate_pending_validation",
-      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar.",
+      "integration_strategy": "review_official_web_events",
+      "publish_policy": "manual_verification_until_structured_feed_validated"
     },
     {
       "name": "Federación vecinal Lucus Augusti - directorio por investigar",
       "url": "https://terrachaxa.com/es/news/la-federacion-de-asociaciones-vecinales-lucus-augusti-suma-siete-nuevas-entidades/125954/",
       "type": "discovery_article",
       "status": "candidate_pending_validation",
-      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar.",
+      "integration_strategy": "discover_organizations_only",
+      "publish_policy": "manual_verification_until_structured_feed_validated"
     },
     {
       "name": "Sociedade Micolóxica Lucus",
       "url": "https://www.smlucus.org",
       "type": "association",
       "status": "candidate_pending_validation",
-      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar.",
+      "integration_strategy": "review_public_calendar_or_social_posts",
+      "publish_policy": "manual_verification_until_structured_feed_validated"
     },
     {
       "name": "Sociedad Filarmónica de Lugo",
       "url": "https://www.filarmonicadelugo.com",
       "type": "association",
       "status": "candidate_pending_validation",
-      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar.",
+      "integration_strategy": "review_public_calendar_or_social_posts",
+      "publish_policy": "manual_verification_until_structured_feed_validated"
     },
     {
       "name": "Grupo Fotocinematográfico Fonmiñá",
       "url": "https://www.fonmiña.es",
       "type": "association",
       "status": "candidate_pending_validation",
-      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar.",
+      "integration_strategy": "review_public_calendar_or_social_posts",
+      "publish_policy": "manual_verification_until_structured_feed_validated"
     },
     {
       "name": "Centro Social Madia Leva",
       "url": "https://observatoriosaudepublica.sergas.gal/es/atopa-saude/centro-social-madia-leva",
       "type": "community_center",
       "status": "candidate_pending_validation",
-      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar.",
+      "integration_strategy": "review_public_calendar_or_social_posts",
+      "publish_policy": "manual_verification_until_structured_feed_validated"
     },
     {
       "name": "O Vello Cárcere Lugo",
       "url": "https://www.ovellocarceredelugo.gal",
       "type": "cultural_center",
       "status": "candidate_pending_validation",
-      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar."
+      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar.",
+      "integration_strategy": "review_official_web_events",
+      "publish_policy": "manual_verification_until_structured_feed_validated"
     }
   ]
 }
