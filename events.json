@@ -393,6 +393,24 @@
   },
   {
     "title": {
+      "gl": "Concerto Solsticio de inverno de SOAN",
+      "es": "Concierto Solsticio de invierno de SOAN"
+    },
+    "date": "2026-12-18",
+    "time": "20:00",
+    "town": "Lugo",
+    "venue": "Auditorio Gustavo Freire",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://vivalugo.es/evento/concerto-solsticio-de-inverno-de-soan/",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Organización da actividade"
+  },
+  {
+    "title": {
       "gl": "Belén de cumio do Pico Tres Bispos",
       "es": "Belén de cumbre del Pico Tres Bispos"
     },
@@ -473,6 +491,25 @@
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
     "registration_info": "8-15 anos. Inscrición: oficinacinenarua@gmail.com"
+  },
+  {
+    "title": {
+      "gl": "A Domus do Mitreo a través do tempo",
+      "es": "La Domus del Mitreo a través del tiempo"
+    },
+    "date": "2026-12-19",
+    "time": "11:30",
+    "town": "Lugo",
+    "venue": "Museo Universitario Domus do Mitreo",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/agenda/categoria/varios/",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Museo Universitario Domus do Mitreo",
+    "registration_info": "Reserva: museomitreo.lugo@fundacionusc.gal. Incluído na entrada."
   },
   {
     "title": {
@@ -586,6 +623,26 @@
     "verified_on": "2026-12-17",
     "time": "19:00",
     "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Menú Esquecido: sesión especial de Nadal",
+      "es": "Menú olvidado: sesión especial de Navidad"
+    },
+    "date": "2026-12-19",
+    "time": "19:30",
+    "end_time": "21:30",
+    "town": "Lugo",
+    "venue": "Fábrica da Luz",
+    "category": "Gastronomia",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo",
+    "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e"
   },
   {
     "title": {
@@ -810,6 +867,25 @@
   },
   {
     "title": {
+      "gl": "A Domus do Mitreo a través do tempo",
+      "es": "La Domus del Mitreo a través del tiempo"
+    },
+    "date": "2026-12-22",
+    "time": "11:30",
+    "town": "Lugo",
+    "venue": "Museo Universitario Domus do Mitreo",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/agenda/categoria/varios/",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Museo Universitario Domus do Mitreo",
+    "registration_info": "Reserva: museomitreo.lugo@fundacionusc.gal. Incluído na entrada."
+  },
+  {
+    "title": {
       "gl": "Crea+: A casa vestida de Nadal",
       "es": "Crea+: La casa vestida de Navidad"
     },
@@ -892,6 +968,43 @@
     "time": "17:30",
     "end_time": "18:30",
     "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
+      "gl": "Club de lectura: Xa vemos palmeiras, de Ana Cabaleiro",
+      "es": "Club de lectura: Xa vemos palmeiras, de Ana Cabaleiro"
+    },
+    "date": "2026-12-22",
+    "time": "18:30",
+    "town": "Lugo",
+    "venue": "O Vello Cárcere",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/agenda/page/2/",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Organización da actividade",
+    "registration_info": "Contacto: clubdelecturalugo@gmail.com"
+  },
+  {
+    "title": {
+      "gl": "Encontro 8000 Días con Pedro Piqueras, Benjamín Prado e Carlos Blanco",
+      "es": "Encuentro 8000 Días con Pedro Piqueras, Benjamín Prado y Carlos Blanco"
+    },
+    "date": "2026-12-22",
+    "time": "19:00",
+    "town": "Lugo",
+    "venue": "Círculo das Artes",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/agenda/page/2/",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Organización da actividade"
   },
   {
     "title": {
@@ -1933,6 +2046,25 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "A Domus do Mitreo a través do tempo",
+      "es": "La Domus del Mitreo a través del tiempo"
+    },
+    "date": "2027-01-02",
+    "time": "11:30",
+    "town": "Lugo",
+    "venue": "Museo Universitario Domus do Mitreo",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/agenda/categoria/varios/",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Museo Universitario Domus do Mitreo",
+    "registration_info": "Reserva: museomitreo.lugo@fundacionusc.gal. Incluído na entrada."
   },
   {
     "title": {
