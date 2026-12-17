@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
-CATEGORIES = {'Cultura','Talleres','Cursos','Natureza','Deporte','Familia','Gastronomia','Tecnoloxia','Outros'}
+CATEGORIES = {'Cultura','Talleres','Ceramica','Artesania','Terapias','Cursos','Natureza','Deporte','Familia','Gastronomia','Tecnoloxia','Outros'}
 AUDIENCES = {'adult','kids','family','youth','senior','all'}
 MODALITIES = {'presencial','online','mixta'}
 
