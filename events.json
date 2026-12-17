@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "title": {
+      "gl": "Na cerna do son",
+      "es": "Na cerna do son"
+    },
+    "town": "Lugo",
+    "date": "2026-12-22",
+    "time": "20:30",
+    "venue": "Auditorio Fuxan os Ventos",
+    "category": "Cultura",
+    "audience": "adult",
+    "source_url": "https://www.cultura.gal/gl/evento/128888/13/157338",
+    "verified": true,
+    "verified_on": "2026-12-17"
+  }
+]
