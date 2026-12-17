@@ -9,3 +9,10 @@ main{width:min(1120px,90%);margin:auto}.filters{background:white;padding:24px;bo
 
 .calendar-nav h2::first-letter{text-transform:uppercase}
 @media(max-width:600px){select{font-size:.87rem;padding:10px 6px}}
+
+
+/* Compact activity photos; fixed space avoids layout jumps as images load. */
+.card-photo{position:relative;margin:0 0 3px;overflow:hidden;border-radius:12px;background:#efe4eb;height:124px;flex-shrink:0}
+.card-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.card-photo figcaption{position:absolute;right:6px;bottom:6px;max-width:calc(100% - 12px);padding:3px 6px;border-radius:5px;background:#211b24d9;color:#fff;font-size:.67rem;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+@media(max-width:600px){.card-photo{height:112px}}

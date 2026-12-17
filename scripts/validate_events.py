@@ -53,6 +53,10 @@ def validate(records):
         except ValueError: fail('invalid verification date')
         if not safe_https(e.get('source_url')): fail('invalid source URL')
         if e.get('registration_url') and not safe_https(e['registration_url']): fail('invalid registration URL')
+        if 'image_path' in e:
+            image_path=e.get('image_path')
+            if not isinstance(image_path,str) or not re.fullmatch(r'images/events/[a-z0-9][a-z0-9_-]*\.webp',image_path): fail('invalid image path')
+            if not isinstance(e.get('image_credit'),str) or not e['image_credit'].strip(): fail('missing image credit')
         if e.get('verified') is not True: fail('not verified')
         if e.get('category') not in CATEGORIES: fail('invalid category')
         if e.get('audience') not in AUDIENCES: fail('invalid audience')
@@ -76,3 +80,4 @@ if __name__=='__main__':
     print(f'Checked {len(records) if isinstance(records,list) else 0} events: {len(errors)} errors')
     for error in errors: print(error,file=sys.stderr)
     sys.exit(bool(errors))
+

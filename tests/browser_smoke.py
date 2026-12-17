@@ -28,6 +28,23 @@ def main():
         page.goto(url,wait_until='networkidle');page.wait_for_selector('#items article')
         print('Desktop:',page.title(),page.locator('#resultCount').inner_text(),page.locator('#sourceCount').inner_text(),flush=True)
         assert page.locator('#items article').count()>30
+        # Every current and future card gets a local, loadable photo.
+        page.locator('#allUpcoming').click()
+        all_cards=page.locator('#items article').count()
+        assert page.locator('.card-photo img').count()==all_cards
+        thumbs=page.locator('.card-photo img').evaluate_all(
+            "(imgs) => [...new Set(imgs.map(img => img.getAttribute('src')))]"
+        )
+        assert len(thumbs)>=10,thumbs
+        for thumb in thumbs:
+            assert thumb.startswith('./images/'),thumb
+            assert page.request.get(url+thumb[2:]).ok,thumb
+        page.locator('.card-photo img').evaluate_all("(imgs) => imgs.forEach(img => img.loading='eager')")
+        page.wait_for_function("Array.from(document.querySelectorAll('.card-photo img')).every(img => img.complete && img.naturalWidth > 0)")
+        assert page.locator('.card-photo figcaption').first.inner_text()=='Imaxe ilustrativa · IA'
+        assert page.locator('.card-photo img').first.get_attribute('decoding')=='async'
+        print(f'Activity photos: {all_cards} cards, {len(thumbs)} distinct topics, every image decoded',flush=True)
+        page.locator('#allUpcoming').click()
         assert 'decembro' in page.locator('#calendarTitle').text_content()
         directory=json.loads((ROOT/'directory.json').read_text())['sources']
         page.wait_for_function('document.querySelectorAll(".source-item").length > 0')
@@ -50,8 +67,12 @@ def main():
         mobile.clock.install(time=datetime(2026,12,17,12,0));mobile.goto(url,wait_until='networkidle');mobile.wait_for_selector('.card')
         assert mobile.evaluate('document.documentElement.scrollWidth===document.documentElement.clientWidth')
         if os.getenv('SMOKE_SCREENSHOTS'):mobile.screenshot(path='/tmp/qf-mobile.png',full_page=False)
+        mobile.locator('.card-photo img').first.scroll_into_view_if_needed()
+        mobile.wait_for_function("document.querySelector('.card-photo img').naturalWidth > 0")
+        assert mobile.locator('.card-photo').first.bounding_box()['height']==112
         mobile.locator('#price').select_option('free');assert mobile.locator('.card').count()>0;assert all(i=='De balde' for i in mobile.locator('.card .price').all_inner_texts())
         print('Mobile 390px: no horizontal overflow; free-price filter PASS',flush=True)
         b.close()
     server.shutdown()
 if __name__=='__main__':main()
+

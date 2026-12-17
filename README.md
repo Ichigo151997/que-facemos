@@ -15,6 +15,11 @@ A web non precisa backend nin paquetes JavaScript. O cambio de idioma é local; 
 - `review.json`: candidatos non publicables ata verificación; non confundir co calendario.
 - `import-report.json`: último rexistro de importación, incluíndo fontes e erros.
 
+## Miniaturas das actividades
+Cada ficha ten unha imaxe pequena, optimizada en WebP e cargada de forma diferida. As miniaturas de `images/activities/` son imaxes ilustrativas xeradas con IA; o título e a categoría seleccionan a máis axeitada tamén para as novas importacións. Non son fotografías dos eventos reais e así se indica na ficha.
+
+Cando haxa unha fotografía específica autorizada, gardar unha copia WebP en `images/events/` e engadir ao evento `image_path`, `image_credit` (autoría/licenza ou permiso) e opcionalmente `image_alt` (descrición bilingüe). Non copiar imaxes oficiais sen permiso ou licenza verificable. A compilación comproba a existencia do ficheiro.
+
 ## Importación
 ```sh
 pip install -r requirements.txt
@@ -39,10 +44,11 @@ A proba fixa o reloxo no 17/12/2026 para comprobar os rexistros iniciais en escr
 ```sh
 python scripts/build_site.py
 ```
-Entrega só os sete arquivos públicos de `dist/`, excluíndo a cola de revisión e scripts. En Cloudflare Pages, conectar este repositorio e seleccionar:
+Entrega só os arquivos públicos e as miniaturas de `dist/`, excluíndo a cola de revisión e scripts. En Cloudflare Pages, conectar este repositorio e seleccionar:
 - Production branch: `main`
 - Framework preset: None
 - Build command: `python3 scripts/build_site.py`
 - Build output directory: `dist`
 
 Non se confirmou unha publicación xa existente. Precísase acceso á conta Cloudflare para conectar o proxecto. Documentación: https://developers.cloudflare.com/pages/configuration/git-integration/ .
+
