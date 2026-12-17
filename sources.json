@@ -7,6 +7,21 @@
       "official_listing": "https://www.cultura.gal/gl/rss",
       "status": "pending_feed_validation",
       "reason": "El sitio oficial enlaza el RSS, pero el endpoint no se pudo recuperar para comprobar que devuelve XML."
+    },
+    {
+      "name": "Axenda Cultura Galicia - API pública documentada",
+      "documentation": "https://www.cultura.gal/sites/default/files/servizoweb_v-1.3-gl.pdf",
+      "endpoint": "https://www.cultura.gal/services/abertos",
+      "method": "POST",
+      "status": "documented_pending_integration",
+      "notes": "API oficial JSON con concello, datas, título e lugar; validar acceso e filtrado provincial antes de publicar."
+    },
+    {
+      "name": "Axenda Cultura Galicia - web oficial",
+      "url": "https://www.cultura.gal/gl/axenda",
+      "status": "official_page_verified",
+      "type": "html",
+      "notes": "Páxina con eventos e datas; pendente conector HTML."
     }
   ]
 }
