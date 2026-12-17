@@ -33,6 +33,8 @@ UNED = 'https://extension.uned.es'
 LOCAL = {'Lugo':'Lugo','Aula Foz':'Foz','Aula Viveiro':'Viveiro','Aula Monforte de Lemos':'Monforte de Lemos','Aula Monforte':'Monforte de Lemos','Aula Sarria':'Sarria'}
 MONTHS = dict(zip('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(),range(1,13)))
 GL_MONTHS = dict(zip('xaneiro febreiro marzo abril maio xuño xullo agosto setembro outubro novembro decembro'.split(),range(1,13)))
+CULTURA_TERMS='https://www.cultura.gal/es/aviso-legal'
+CULTURA_IMAGE_ROOT='/sites/default/files/images/evento/'
 def clean(s): return ' '.join(s.split())
 def today_madrid(): return datetime.now(ZoneInfo('Europe/Madrid')).date()
 def write_json(path, data):
@@ -94,6 +96,34 @@ def parse_uned_date(s):
 def base(title,town,venue,start,link,category,audience,modality,today,**kwargs):
     return dict(title={'gl':title,'es':title},town=town,venue=venue,date=start.isoformat(),source_url=link,category=category,audience=audience,modality=modality,price=None,verified=True,verified_on=today.isoformat(),**kwargs)
 
+def cultura_image_url(candidate,source_url):
+    """Only specific event images on the official reusable-content portal."""
+    if not isinstance(candidate,str) or not candidate.strip(): return None
+    image=urljoin(source_url,candidate)
+    if not safe_https(image): return None
+    p=urlparse(image)
+    if p.hostname!='www.cultura.gal' or not p.path.startswith(CULTURA_IMAGE_ROOT): return None
+    if not re.search(r'\.(jpg|jpeg|png|webp)$',p.path,re.I): return None
+    if re.search(r'(^|[/_-])(logo|default|placeholder|sin_imagen|sen_imaxe)([/_.-]|$)',p.path.rsplit('/',1)[-1],re.I): return None
+    return image
+
+def attach_cultura_image(event,candidates):
+    if event.get('image_path') or event.get('image_url'): return event
+    for candidate in candidates:
+        image=cultura_image_url(candidate,event['source_url'])
+        if image:
+            event.update(image_url=image,original_image_url=image,image_credit='Cultura de Galicia · Xunta de Galicia',image_permission_url=CULTURA_TERMS)
+            break
+    return event
+
+def enrich_cultura_image(event,data):
+    """Use event-specific metadata on the matching detail page."""
+    doc=parse_html(data)
+    titles=[clean(x.text_content()) for x in doc.xpath('//h1')]
+    expected=normalized(event['title']['es'])
+    if not any(normalized(t).removeprefix('evento: ')==expected for t in titles): return event
+    return attach_cultura_image(event,doc.xpath('//meta[@property="og:image"]/@content | //*[@itemprop="image"]/@src | //*[@itemprop="image"]/@content'))
+
 def parse_cultura(data,today):
     """RSS info has explicit date/hour + 'venue - municipality - province'.
     pubDate must agree with the visible event day (it is not trusted on its own).
@@ -104,7 +134,8 @@ def parse_cultura(data,today):
     for item in root.findall('./channel/item'):
         title=clean(item.findtext('title') or ''); link=(item.findtext('link') or '').strip()
         try:
-            info=html.fromstring(item.findtext('description') or '<div/>').xpath('//div[@class="info"]')
+            description_doc=html.fromstring(item.findtext('description') or '<div/>')
+            info=description_doc.xpath('//div[@class="info"]')
             if not info: continue
             br=info[0].xpath('./br')
             if not br: continue
@@ -123,6 +154,7 @@ def parse_cultura(data,today):
                 h=''.join(m[3].split()).zfill(5)
                 if h!=pub.strftime('%H:%M'): raise ValueError('date/time disagreement')
                 x['time']=h
+            attach_cultura_image(x,description_doc.xpath('//img/@src')+[el.get('url') for el in item.findall('enclosure') if (el.get('type') or '').startswith('image/')])
             events.append(x)
         except (ValueError,TypeError,IndexError) as e:
             review.append({'title':title,'url':link,'status':'pending_review','reason':str(e)})
@@ -208,9 +240,21 @@ def merge(existing,incoming):
         elif out[idx].get('source_id') and out[idx].get('source_id')==e.get('source_id'):
             # Preserve optional data if the public detail did not include it today.
             old=out[idx]; new={**old,**{k:v for k,v in e.items() if v is not None}}
+            # Keep curated photos and credit/permission together on subsequent imports.
+            if old.get('image_path') or old.get('image_url'):
+                for field in ('image_path','image_url','image_credit','image_permission_url','image_alt','original_image_url'):
+                    if field in old: new[field]=old[field]
+                    else: new.pop(field,None)
+            elif old.get('original_image_url') and 'original_image_url' not in e:
+                new['original_image_url']=old['original_image_url']
             if isinstance(old.get('title'),dict) and old['title'].get('gl')!=old['title'].get('es'): new['title']=old['title']
             if {k:v for k,v in new.items() if k!='verified_on'}!={k:v for k,v in old.items() if k!='verified_on'}:
                 out[idx]=new; updated+=1
+        if not (out[idx].get('image_path') or out[idx].get('image_url')) and e.get('image_url'):
+            fields=('image_url','image_credit','image_permission_url','image_alt','original_image_url')
+            candidate={**out[idx],**{k:e[k] for k in fields if k in e}}
+            if not validate([candidate]):
+                out[idx]=candidate; updated+=1
         if e.get('source_id'):
             if not out[idx].get('source_id'):
                 out[idx]={**out[idx],'source_id':e['source_id']}; updated+=1
@@ -230,6 +274,10 @@ def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=Non
         try:
             if source['type']=='cultura_rss':
                 events,review=parse_cultura(fetch(source['url']),today)
+                for event in events[:12]:
+                    if not event.get('image_url'):
+                        try: enrich_cultura_image(event,fetch(event['source_url']))
+                        except Exception: pass  # lack of a photo must not unpublish a verified event
             elif source['type']=='uned_index':
                 roots=[source['url'],UNED+'/indice/idcentro/41']
                 first=fetch(roots[0]); doc=parse_html(first)
@@ -284,3 +332,4 @@ if __name__=='__main__':
     p.add_argument('--report',type=Path,help='write report even for dry-run')
     args=p.parse_args()
     import_events(args.dry_run,max(0,args.center_limit),report_path=args.report)
+

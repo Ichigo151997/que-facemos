@@ -57,6 +57,11 @@ def validate(records):
             image_path=e.get('image_path')
             if not isinstance(image_path,str) or not re.fullmatch(r'images/events/[a-z0-9][a-z0-9_-]*\.webp',image_path): fail('invalid image path')
             if not isinstance(e.get('image_credit'),str) or not e['image_credit'].strip(): fail('missing image credit')
+        if 'original_image_url' in e and not safe_https(e['original_image_url']): fail('invalid original image URL')
+        if 'image_url' in e:
+            if not safe_https(e['image_url']): fail('invalid image URL')
+            if not safe_https(e.get('image_permission_url')): fail('missing image permission URL')
+            if not isinstance(e.get('image_credit'),str) or not e['image_credit'].strip(): fail('missing image credit')
         if e.get('verified') is not True: fail('not verified')
         if e.get('category') not in CATEGORIES: fail('invalid category')
         if e.get('audience') not in AUDIENCES: fail('invalid audience')

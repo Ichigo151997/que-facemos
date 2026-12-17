@@ -5,6 +5,7 @@
 - Publicación automática con fecha, lugar y fuente verificables; no inventar datos ausentes.
 - Deduplicar conservando la información más completa y actualizar cambios; retirar actividades finalizadas o canceladas del listado público y conservar histórico interno.
 - Interfaz gallego/castellano, filtros, actividades gratuitas y de pago, inscripción externa.
+- Cada actividad tiene una miniatura; si cuenta con foto o cartel propio autorizado, siempre tiene prioridad, sin recortar y sin perderlo al reimportar. Si no hay autorización para insertar, ofrecer enlace a la imagen original.
 - Favoritos locales y acceso público sin registro obligatorio.
 - Formulario de organizadores con una única imagen opcional (cartel o foto), validación, control de spam y duplicados, enlace privado seguro de edición/cancelación.
 - Fase posterior: cuentas gratuitas opcionales, sincronización de favoritos, seguimiento de organizadores y comunidad. No bloquear el MVP por estas funciones.
@@ -16,3 +17,4 @@
 3. Mejorar experiencia móvil y favoritos.
 4. Preparar formulario seguro dentro de límites gratuitos.
 5. Verificar despliegue y documentar bloqueos reales.
+

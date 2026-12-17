@@ -7,7 +7,8 @@
 - Monforte de Lemos e Turismo Lugo: programas oficiais de Nadal. Rexistros editados manualmente a partir de datas/horas publicadas.
 - Empresas privadas e asociacións: directorio de fontes, non eventos confirmados. Os obradoiros con reserva sen día concreto quedan no directorio.
 - Todas as fontes novas precisan comprobar robots.txt, condicións de reutilización, estrutura real e exemplos antes de activar a publicación. Non automatizamos Instagram nin outras redes que requiren autenticación. O directorio FEGAMP cobre os 67 concellos, pero non equivale a comprobar 67 axendas.
-- Os adaptadores publican metadatos breves e enlazan á fonte. Non copian descricións completas nin fotografías das entidades.
+- Os adaptadores publican metadatos breves e enlazan á fonte. Non copian descricións completas nin fotografías sen permiso. As imaxes oficiais específicas de Cultura de Galicia poden enlazarse como miniatura baixo as condicións da fonte; no resto mantense o enlace orixinal cando está localizado e, se non hai permiso, unha miniatura ilustrativa.
 
 - Segunda execución en directo, 17/12/2026, `--dry-run --center-limit 0`: Cultura 4 fichas, UNED 22 fichas comprobadas, 4 pendentes sen matrícula pública; 91 rexistros totais e 0 erros de validación.
 - Descubrimento en directo: 25 candidatos de Xuventude, 1 de Lug Open Factory, 25 de Turismo Lugo; Monforte accesible sen novas ligazóns compatibles co patrón. Candidatos só para revisión.
+

@@ -16,3 +16,5 @@ main{width:min(1120px,90%);margin:auto}.filters{background:white;padding:24px;bo
 .card-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 .card-photo figcaption{position:absolute;right:6px;bottom:6px;max-width:calc(100% - 12px);padding:3px 6px;border-radius:5px;background:#211b24d9;color:#fff;font-size:.67rem;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
 @media(max-width:600px){.card-photo{height:112px}}
+
+.card-photo.original img{object-fit:contain;background:#f3eef1}.buttons a.original-link{background:transparent;border:1px solid var(--line);font-size:.77rem;padding:8px 10px}

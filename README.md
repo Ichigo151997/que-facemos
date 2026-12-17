@@ -16,9 +16,12 @@ A web non precisa backend nin paquetes JavaScript. O cambio de idioma é local; 
 - `import-report.json`: último rexistro de importación, incluíndo fontes e erros.
 
 ## Miniaturas das actividades
-Cada ficha ten unha imaxe pequena, optimizada en WebP e cargada de forma diferida. As miniaturas de `images/activities/` son imaxes ilustrativas xeradas con IA; o título e a categoría seleccionan a máis axeitada tamén para as novas importacións. Non son fotografías dos eventos reais e así se indica na ficha.
+Cada ficha ten unha imaxe pequena e carga diferida. A prioridade é:
+1. Fotografía ou cartel propio autorizado: `image_path` local WebP ou `image_url` HTTPS coa súa `image_credit` e, para a imaxe externa, `image_permission_url` (condicións de reutilización ou permiso verificable). A imaxe móstrase enteira, sen recortar o cartel.
+2. Se a fotografía non está autorizada para inserción, `original_image_url` enlaza cara á imaxe pública ou ficha da fonte que a contén. Non se copia nin se almacena esa fotografía.
+3. Imaxe ilustrativa xerada con IA, escollida por título e categoría entre as 16 miniaturas de `images/activities/`; tamén é a alternativa automática se unha fotografía da fonte deixa de cargar.
 
-Cando haxa unha fotografía específica autorizada, gardar unha copia WebP en `images/events/` e engadir ao evento `image_path`, `image_credit` (autoría/licenza ou permiso) e opcionalmente `image_alt` (descrición bilingüe). Non copiar imaxes oficiais sen permiso ou licenza verificable. A compilación comproba a existencia do ficheiro.
+Os datos de imaxe mantéñense ao actualizar a actividade, incluída a autoría. Pódese engadir `image_alt` (descrición bilingüe). Cultura de Galicia permite reutilización baixo as súas [condicións publicadas](https://www.cultura.gal/es/aviso-legal), salvo indicación contraria; o adaptador só acepta ficheiros específicos de evento do portal. Non se presupón autorización de fontes privadas nin doutros portais; enlázanse ás orixinais mentres non exista permiso. A compilación comproba a existencia da foto local.
 
 ## Importación
 ```sh

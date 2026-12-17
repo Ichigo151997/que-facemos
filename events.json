@@ -310,7 +310,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -389,7 +390,11 @@
     "verified_on": "2026-12-17",
     "organizer": "Cultura de Galicia",
     "source_id": "cultura:157727",
-    "time": "20:00"
+    "time": "20:00",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/11zon_eres_sombra_web.jpg",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/11zon_eres_sombra_web.jpg",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
   },
   {
     "title": {
@@ -407,7 +412,8 @@
     "source_url": "https://vivalugo.es/evento/concerto-solsticio-de-inverno-de-soan/",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Organización da actividade"
+    "organizer": "Organización da actividade",
+    "original_image_url": "https://vivalugo.es/wp-content/uploads/2026/12/solsticio-de-inverno-de-soan.jpg"
   },
   {
     "title": {
@@ -528,7 +534,11 @@
     "verified_on": "2026-12-17",
     "organizer": "Cultura de Galicia",
     "source_id": "cultura:157725",
-    "time": "12:00"
+    "time": "12:00",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/taller_postais_lettering.jpg",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/taller_postais_lettering.jpg",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
   },
   {
     "title": {
@@ -547,7 +557,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -739,7 +750,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -924,7 +936,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -1041,7 +1054,8 @@
     "verified_on": "2026-12-17",
     "modality": "presencial",
     "price": null,
-    "source_id": "cultura:157338"
+    "source_id": "cultura:157338",
+    "original_image_url": "https://www.cultura.gal/gl/evento/128888/13/157338"
   },
   {
     "title": {
@@ -1098,7 +1112,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -1450,7 +1465,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -1468,7 +1484,8 @@
     "source_url": "https://vivalugo.es/evento/ivansan-en-concerto/",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Programación musical de Lugo"
+    "organizer": "Programación musical de Lugo",
+    "original_image_url": "https://vivalugo.es/wp-content/uploads/2026/12/ivansan-en-concierto.jpg"
   },
   {
     "title": {
@@ -1583,7 +1600,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -1701,7 +1719,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -1775,7 +1794,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -1849,7 +1869,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -2001,7 +2022,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -2021,7 +2043,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
-    "source_id": "ataquilla:x3an04yy-alabama-gospel-choir"
+    "source_id": "ataquilla:x3an04yy-alabama-gospel-choir",
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/gospel/827-auditorio-fuxan-os-ventos/x3an04yy-alabama-gospel-choir"
   },
   {
     "title": {
@@ -2142,7 +2165,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -2244,7 +2268,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -2300,7 +2325,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -2338,7 +2364,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
-    "source_id": "ataquilla:x3amm345-galicia-magic-fest-viveiro"
+    "source_id": "ataquilla:x3amm345-galicia-magic-fest-viveiro",
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/festivales_magia/568-teatro-pastor-diaz/x3amm345-galicia-magic-fest-viveiro"
   },
   {
     "title": {
@@ -2393,7 +2420,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -2413,7 +2441,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
-    "source_id": "ataquilla:x3an03cx-johann-strauss"
+    "source_id": "ataquilla:x3an03cx-johann-strauss",
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_clasica/827-auditorio-fuxan-os-ventos/x3an03cx-johann-strauss-gran-concierto-de-ano-nuevo"
   },
   {
     "title": {
@@ -2432,7 +2461,8 @@
     "modality": "presencial",
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
-    "registration_url": "https://xuvenlugo.com/"
+    "registration_url": "https://xuvenlugo.com/",
+    "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
   },
   {
     "title": {
@@ -2452,7 +2482,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
-    "source_id": "ataquilla:x3an0hmt-galicia-magic"
+    "source_id": "ataquilla:x3an0hmt-galicia-magic",
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/infantil_espectaculo-de-magia/827-auditorio-fuxan-os-ventos/x3an0hmt-galicia-magic-fest-lugo"
   },
   {
     "title": {
@@ -2539,7 +2570,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
-    "source_id": "ataquilla:x3an6bgj-retranca"
+    "source_id": "ataquilla:x3an6bgj-retranca",
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/humor_monologos/827-auditorio-fuxan-os-ventos/x3an6bgj-xvii-noites-de-retranca"
   },
   {
     "title": {
@@ -2559,7 +2591,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
-    "source_id": "ataquilla:x3an05eq-lago"
+    "source_id": "ataquilla:x3an05eq-lago",
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/danza/827-auditorio-fuxan-os-ventos/x3an05eq-el-lago-de-los-cisnes"
   },
   {
     "title": {
@@ -2579,7 +2612,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
-    "source_id": "ataquilla:x3amnq15-siglo"
+    "source_id": "ataquilla:x3amnq15-siglo",
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/infantil-familiar_musical-infantil/224-auditorio-municipal-gustavo-freire/x3amnq15-un-siglo-de-magia-"
   },
   {
     "title": {
@@ -2599,7 +2633,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
-    "source_id": "ataquilla:x3amnp8n-donde"
+    "source_id": "ataquilla:x3amnp8n-donde",
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/teatro_musical/224-auditorio-municipal-gustavo-freire/x3amnp8n-donde-estabas-entonces-"
   },
   {
     "title": {
@@ -2619,7 +2654,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
-    "source_id": "ataquilla:x3an08hy-john"
+    "source_id": "ataquilla:x3an08hy-john",
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_clasica/827-auditorio-fuxan-os-ventos/x3an08hy-john-williams-26-hans-zimmer"
   },
   {
     "title": {
@@ -2639,7 +2675,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
-    "source_id": "ataquilla:x3an07kj-carmina"
+    "source_id": "ataquilla:x3an07kj-carmina",
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_opera/827-auditorio-fuxan-os-ventos/x3an07kj-carmina-burana2c-orff-26-concierto-de-aranjuez2c-rodrigo"
   },
   {
     "title": {
@@ -2705,7 +2742,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
-    "source_id": "ataquilla:x3am7dcn-zigarros"
+    "source_id": "ataquilla:x3am7dcn-zigarros",
+    "original_image_url": "https://entradas.ataquilla.com/en/ventaentradas/conciertos_rock/548-sala-tebras/x3am7dcn-los-zigarros-concierto-lugo"
   },
   {
     "title": {

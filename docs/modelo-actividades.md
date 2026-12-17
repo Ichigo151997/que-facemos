@@ -26,7 +26,7 @@ Este documento fija el contrato de datos inicial para la agenda bilingüe de la 
 4. Para cursos con varias sesiones, utilizar la fecha de la última sesión como referencia de caducidad.
 5. No publicar automáticamente cancelaciones: marcarlas como `cancelled` y excluirlas del listado público.
 6. Los organizadores podrán enviar actividades gratuitamente sin cuenta; los envíos se validarán y moderarán si generan dudas.
-7. Solo una imagen por actividad, con compresión y formatos JPG, PNG o WebP; máximo de subida previsto: 5 MB.
+7. Una única imagen visual por actividad. Priorizar su foto/cartel autorizado (WebP local, o URL HTTPS con permiso y crédito); conservarla al reimportar. Si no está autorizado insertar la original, enlazarla en la fuente y mostrar miniatura ilustrativa. El formulario futuro admitirá un máximo de 5 MB.
 8. La agenda se consulta sin registro. Las cuentas gratuitas opcionales y las funciones sociales quedan para una fase posterior.
 9. Usar únicamente servicios gratuitos, sin contratar servicios ni generar costes.
 
@@ -37,3 +37,4 @@ Este documento fija el contrato de datos inicial para la agenda bilingüe de la 
 - Cursos de extensión de UNED Lugo.
 
 Cada conector deberá comprobar permisos y formato de la fuente, validar fechas y conservar el enlace original antes de publicar.
+

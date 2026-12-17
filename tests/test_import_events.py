@@ -41,6 +41,33 @@ class ImportTests(unittest.TestCase):
         feed='<rss><channel>'+tpl.format('Obradoiro',5,'19 de decembro, 12:00','Lugo','Lugo')+tpl.format('Other',6,'19 de decembro, 12:00','Vigo','Pontevedra')+tpl.format('Bad',7,'18 de decembro, 12:00','Lugo','Lugo')+'</channel></rss>'
         events,review=imp.parse_cultura(feed.encode(),TODAY)
         self.assertEqual(len(events),1);self.assertEqual(len(review),1);self.assertEqual(events[0]['time'],'12:00')
+    def test_cultura_original_image_validation_and_priority(self):
+        e=sample('Exemplo')
+        e['source_url']='https://www.cultura.gal/gl/evento/1/2/3'
+        e['source_id']='cultura:3'
+        jpg='https://www.cultura.gal/sites/default/files/images/evento/cartel.jpg'
+        imp.attach_cultura_image(e,['https://other.example/a.jpg','/sites/default/files/images/evento/logo.jpg',jpg])
+        self.assertEqual(e['image_url'],jpg)
+        self.assertFalse(validate([e]))
+        self.assertTrue(validate([{**e,'image_permission_url':'http://example.org'}]))
+        other={**e,'image_url':'https://www.cultura.gal/sites/default/files/images/evento/novo.jpg','image_credit':'Novo','original_image_url':'https://www.cultura.gal/sites/default/files/images/evento/novo.jpg'}
+        rows,_,_=imp.merge([e],[other])
+        self.assertEqual(rows[0]['image_url'],jpg)
+        self.assertEqual(rows[0]['image_credit'],e['image_credit'])
+        rows,_,_=imp.merge([e],[{k:v for k,v in e.items() if not k.startswith('image_') and k!='original_image_url'}])
+        self.assertEqual(rows[0]['original_image_url'],jpg)
+        approved={**sample('Manual'),'image_path':'images/events/organizador.webp','image_credit':'Organizador'}
+        new={**approved,'image_path':'images/events/incorrecta.webp','image_credit':'Outra foto','source_id':'cultura:5'}
+        rows,_,_=imp.merge([approved],[new])
+        self.assertEqual(rows[0]['image_path'],approved['image_path'])
+    def test_cultura_detail_requires_matching_title_and_event_image(self):
+        e=sample()
+        e['source_url']='https://www.cultura.gal/gl/evento/1/2/3'
+        meta='<meta property="og:image" content="/sites/default/files/images/evento/cartel.jpg">'
+        imp.enrich_cultura_image(e,f'<html><head>{meta}</head><body><h1>Outro evento</h1></body></html>')
+        self.assertNotIn('image_url',e)
+        imp.enrich_cultura_image(e,f'<html><head>{meta}</head><body><h1>Evento: Exemplo</h1></body></html>')
+        self.assertTrue(e['image_url'].endswith('/cartel.jpg'))
     def test_uned_geo_and_modalities(self):
         card='<div class="contenidoActividad"><div class="tituloActividad">Curso {}</div><a href="/actividad/idactividad/{}">Ficha</a><div class="fechaActividad">del 11 al 14 de enero de 2027</div><div class="nombreTipologia">Extensión Universitaria</div><div class="etiquetaCentroActividad">{}</div><div class="modalidadActividad">{}</div></div>'
         page=('<div>'+card.format('Lugo',1,'Lugo','Presencial')+card.format('Otro',2,'Madrid','Presencial')+card.format('Remoto',3,'Madrid','Online o presencial')+'</div>').encode()
@@ -55,3 +82,4 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(actual['price'],35);self.assertEqual(actual['time'],'16:30');self.assertIn('registration_url',actual)
 
 if __name__=='__main__': unittest.main()
+
