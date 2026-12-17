@@ -19,6 +19,26 @@
   ],
   "candidates": [
     {
+      "name": "Auditorio Gustavo Freire — axenda de espectáculos",
+      "url": "https://www.elespanol.com/quincemil/servicios/agenda/lugar/auditorio-municipal-gustavo-freire/22962",
+      "type": "venue_event_listing",
+      "status": "listing_identified",
+      "priority": "high",
+      "integration_strategy": "review_concerts_theatre_comedy_events",
+      "publish_policy": "manual_verification",
+      "notes": "Contrastar cada evento coa programación municipal e ticketing; programación de teatro, danza e espectáculos familiares."
+    },
+    {
+      "name": "Auditorio Fuxan os Ventos — cartelera Ataquilla",
+      "url": "https://entradas.ataquilla.com/es/ventaentradas/recintos/827-auditorio-fuxan-os-ventos",
+      "type": "venue_ticket_listing",
+      "status": "official_ticket_listing_identified",
+      "priority": "high",
+      "integration_strategy": "review_concerts_theatre_comedy_events",
+      "publish_policy": "manual_verification",
+      "notes": "Segundo auditorio de Lugo. Revisar cartelera e contrastar con Concello e promotor; detectar cancelacións e cambios antes de publicar."
+    },
+    {
       "name": "Axenda cultural municipal Lugo — concertos, teatro e humor",
       "url": "https://concellodelugo.gal/gl/turismo/axenda-en-curso",
       "type": "municipal_agenda",
