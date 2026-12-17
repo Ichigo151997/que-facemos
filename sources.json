@@ -19,6 +19,16 @@
   ],
   "candidates": [
     {
+      "name": "Viva Lugo — axenda cultural e ocio",
+      "url": "https://vivalugo.es/agenda/",
+      "type": "aggregator_calendar",
+      "status": "official_site_reviewed",
+      "priority": "high",
+      "integration_strategy": "discover_then_verify_primary_source_and_deduplicate",
+      "publish_policy": "manual_verification_until_parser_tested",
+      "notes": "Axenda secundaria de concertos, teatro, exposicións, obradoiros e ocio. Antes de incorporar: buscar fonte organizadora, comparar título normalizado + concello + data + hora, comprobar sesións e non duplicar eventos existentes."
+    },
+    {
       "name": "Auditorio Gustavo Freire — axenda de espectáculos",
       "url": "https://www.elespanol.com/quincemil/servicios/agenda/lugar/auditorio-municipal-gustavo-freire/22962",
       "type": "venue_event_listing",
@@ -330,6 +340,6 @@
       "venue",
       "source_url"
     ],
-    "notes": "Instagram é prioritario para descubrir eventos; non implica acceso automático nin permiso de extracción. Non publicar anuncios sen data e lugar comprobados. Priorizar tamén concertos, teatro, monólogos, comedia e espectáculos en toda a provincia; verificar datas, recinto e venda de entradas."
+    "notes": "Instagram é prioritario para descubrir eventos; non implica acceso automático nin permiso de extracción. Non publicar anuncios sen data e lugar comprobados. Priorizar tamén concertos, teatro, monólogos, comedia e espectáculos en toda a provincia; verificar datas, recinto e venda de entradas. Viva Lugo é fonte de descubrimento secundaria; contrastar coa entidade organizadora e evitar duplicados por título, concello, data e hora."
   }
 }
