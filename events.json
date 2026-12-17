@@ -1,6 +1,63 @@
 [
   {
     "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2026-12-18",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2026-12-19",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
       "gl": "Na cerna do son",
       "es": "Na cerna do son"
     },
@@ -13,5 +70,282 @@
     "source_url": "https://www.cultura.gal/gl/evento/128888/13/157338",
     "verified": true,
     "verified_on": "2026-12-17"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2026-12-22",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2026-12-23",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2026-12-26",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2026-12-27",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2026-12-28",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2026-12-29",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2026-12-30",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2027-01-01",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2027-01-02",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2027-01-03",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2027-01-04",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2027-01-06",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Xuvenlugo",
+      "es": "Xuvenlugo"
+    },
+    "town": "Lugo",
+    "date": "2027-01-07",
+    "category": "Familia",
+    "audience": "family",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "16:30",
+    "end_time": "20:30",
+    "venue": "Pazo de Feiras e Congresos",
+    "modality": "presencial",
+    "price": 9,
+    "source_url": "https://pfclugo.com/event/xuvenlugo/",
+    "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro de acompañamento educativo inclusivo e afectivo",
+      "es": "Taller de acompañamiento educativo inclusivo y afectivo"
+    },
+    "town": "Lugo",
+    "date": "2027-01-11",
+    "category": "Talleres",
+    "audience": "adult",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "end_date": "2027-01-14",
+    "modality": "online",
+    "source_url": "https://www.uned.es/universidad/centros/lugo/extension-universitaria/extension-uned.html"
+  },
+  {
+    "title": {
+      "gl": "Mediación civil, familiar e comunitaria (8ª edición)",
+      "es": "Mediación civil, familiar y comunitaria (8ª edición)"
+    },
+    "town": "Lugo",
+    "date": "2027-01-11",
+    "category": "Talleres",
+    "audience": "adult",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "end_date": "2027-03-09",
+    "modality": "online",
+    "source_url": "https://www.uned.es/universidad/centros/lugo/extension-universitaria/extension-uned.html"
   }
 ]
