@@ -1,0 +1,31 @@
+name: Preparar web descargable
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construír web estática
+        run: python3 scripts/build_site.py
+      - name: Comprobar páxina e recursos
+        run: |
+          test -s dist/index.html
+          test -s dist/style.css
+          test -s dist/app.js
+          test -s dist/events.json
+          test -s dist/directory.json
+      - name: Gardar web para descargar
+        uses: actions/upload-artifact@v4
+        with:
+          name: que-facemos-web
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
