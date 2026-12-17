@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "region": "Provincia de Lugo",
+  "discovery_methods": [
+    {
+      "id": "official_agendas",
+      "method": "Consultar axendas de concellos, Deputación, Xunta, UNED e USC",
+      "frequency": "daily",
+      "requires": "adaptadores por fonte"
+    },
+    {
+      "id": "association_calendars",
+      "method": "Identificar asociacións veciñais, culturais, musicais, deportivas, GDR, bibliotecas e museos e localizar os seus calendarios públicos",
+      "frequency": "weekly",
+      "requires": "inventario de fontes"
+    },
+    {
+      "id": "targeted_queries",
+      "method": "Buscar por actividade + concello/parroquia + mes, incluíndo obradoiro, curso, roteiro, danza, música, deporte, natureza, artesanía",
+      "frequency": "weekly",
+      "requires": "motor de busca ou revisión manual"
+    },
+    {
+      "id": "recurring",
+      "method": "Revalidar cursos e actividades periódicas",
+      "frequency": "every_30_days",
+      "requires": "confirmación de vixencia e prazas"
+    },
+    {
+      "id": "community_submissions",
+      "method": "Formulario para que entidades propoñan eventos con URL oficial",
+      "frequency": "continuous",
+      "requires": "moderación antes de publicar"
+    }
+  ],
+  "verification_required": [
+    "organizer",
+    "event_date_or_recurrence",
+    "municipality",
+    "venue_or_meeting_point",
+    "source_url",
+    "audience"
+  ],
+  "publication_policy": "manual_or_verified_review_only",
+  "note": "Plan de descubrimento, non automatización xa activa."
+}
