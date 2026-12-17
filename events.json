@@ -909,6 +909,24 @@
   },
   {
     "title": {
+      "gl": "A toda cor: A tropa do Nadal",
+      "es": "A toda cor: A tropa do Nadal"
+    },
+    "town": "Lugo",
+    "venue": "O Vello Cárcere",
+    "date": "2026-12-23",
+    "time": "17:30",
+    "category": "Artesania",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://mapas.lugo.gal/gl/nadal-2026/resource/obradoiros-e-contos-de-nadal-no-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
       "gl": "Cine-concerto Caspervek",
       "es": "Cine-concierto Caspervek"
     },
@@ -949,24 +967,6 @@
     "end_time": "21:30",
     "registration_url": "https://formulario.xuventudelugo.gal/",
     "organizer": "Xuventude Lugo"
-  },
-  {
-    "title": {
-      "gl": "A toda cor: A tropa do Nadal",
-      "es": "A toda cor: A tropa do Nadal"
-    },
-    "town": "Lugo",
-    "venue": "O Vello Cárcere",
-    "date": "2026-12-23",
-    "time": "17:30",
-    "category": "Artesania",
-    "audience": "kids",
-    "modality": "presencial",
-    "price": 0,
-    "source_url": "https://mapas.lugo.gal/gl/nadal-2026/resource/obradoiros-e-contos-de-nadal-no-vello-carcere",
-    "verified": true,
-    "verified_on": "2026-12-17",
-    "organizer": "O Vello Cárcere"
   },
   {
     "title": {
@@ -1460,6 +1460,26 @@
   },
   {
     "title": {
+      "gl": "Alabama Gospel Choir",
+      "es": "Alabama Gospel Choir"
+    },
+    "town": "Lugo",
+    "venue": "Auditorio Fuxan os Ventos",
+    "date": "2027-01-01",
+    "time": "19:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 38.5,
+    "source_url": "https://entradas.ataquilla.com/es/ventaentradas/gospel/827-auditorio-fuxan-os-ventos/x3an04yy-alabama-gospel-choir",
+    "registration_url": "https://entradas.ataquilla.com/es/ventaentradas/gospel/827-auditorio-fuxan-os-ventos/x3an04yy-alabama-gospel-choir",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación en Ataquilla",
+    "source_id": "ataquilla:x3an04yy-alabama-gospel-choir"
+  },
+  {
+    "title": {
       "gl": "Escape room de Nadal",
       "es": "Escape room de Navidad"
     },
@@ -1681,6 +1701,26 @@
   },
   {
     "title": {
+      "gl": "Galicia Magic Fest Viveiro",
+      "es": "Galicia Magic Fest Viveiro"
+    },
+    "town": "Viveiro",
+    "venue": "Teatro Pastor Díaz",
+    "date": "2027-01-04",
+    "time": "20:00",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": 22,
+    "source_url": "https://entradas.ataquilla.com/es/ventaentradas/festivales_magia/568-teatro-pastor-diaz/x3amm345-galicia-magic-fest-viveiro",
+    "registration_url": "https://entradas.ataquilla.com/es/ventaentradas/festivales_magia/568-teatro-pastor-diaz/x3amm345-galicia-magic-fest-viveiro",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación en Ataquilla",
+    "source_id": "ataquilla:x3amm345-galicia-magic-fest-viveiro"
+  },
+  {
+    "title": {
       "gl": "Escape room de Nadal",
       "es": "Escape room de Navidad"
     },
@@ -1718,6 +1758,26 @@
   },
   {
     "title": {
+      "gl": "Johann Strauss – Gran concerto de Aninovo",
+      "es": "Johann Strauss – Gran concierto de Año Nuevo"
+    },
+    "town": "Lugo",
+    "venue": "Auditorio Fuxan os Ventos",
+    "date": "2027-01-06",
+    "time": "19:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 38.5,
+    "source_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_clasica/827-auditorio-fuxan-os-ventos/x3an03cx-johann-strauss-gran-concierto-de-ano-nuevo",
+    "registration_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_clasica/827-auditorio-fuxan-os-ventos/x3an03cx-johann-strauss-gran-concierto-de-ano-nuevo",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación en Ataquilla",
+    "source_id": "ataquilla:x3an03cx-johann-strauss"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -1734,6 +1794,26 @@
     "price": 9,
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
     "registration_url": "https://xuvenlugo.com/"
+  },
+  {
+    "title": {
+      "gl": "Galicia Magic Fest Lugo",
+      "es": "Galicia Magic Fest Lugo"
+    },
+    "town": "Lugo",
+    "venue": "Auditorio Fuxan os Ventos",
+    "date": "2027-01-07",
+    "time": "20:00",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": 22,
+    "source_url": "https://entradas.ataquilla.com/es/ventaentradas/infantil_espectaculo-de-magia/827-auditorio-fuxan-os-ventos/x3an0hmt-galicia-magic-fest-lugo",
+    "registration_url": "https://entradas.ataquilla.com/es/ventaentradas/infantil_espectaculo-de-magia/827-auditorio-fuxan-os-ventos/x3an0hmt-galicia-magic-fest-lugo",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación en Ataquilla",
+    "source_id": "ataquilla:x3an0hmt-galicia-magic"
   },
   {
     "title": {
@@ -1804,6 +1884,126 @@
   },
   {
     "title": {
+      "gl": "XVII Noites de Retranca",
+      "es": "XVII Noites de Retranca"
+    },
+    "town": "Lugo",
+    "venue": "Auditorio Fuxan os Ventos",
+    "date": "2027-01-23",
+    "time": "20:30",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": 19.8,
+    "source_url": "https://entradas.ataquilla.com/es/ventaentradas/humor_monologos/827-auditorio-fuxan-os-ventos/x3an6bgj-xvii-noites-de-retranca",
+    "registration_url": "https://entradas.ataquilla.com/es/ventaentradas/humor_monologos/827-auditorio-fuxan-os-ventos/x3an6bgj-xvii-noites-de-retranca",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación en Ataquilla",
+    "source_id": "ataquilla:x3an6bgj-retranca"
+  },
+  {
+    "title": {
+      "gl": "O lago dos cisnes",
+      "es": "El lago de los cisnes"
+    },
+    "town": "Lugo",
+    "venue": "Auditorio Fuxan os Ventos",
+    "date": "2027-01-27",
+    "time": "20:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 38.5,
+    "source_url": "https://entradas.ataquilla.com/es/ventaentradas/danza/827-auditorio-fuxan-os-ventos/x3an05eq-el-lago-de-los-cisnes",
+    "registration_url": "https://entradas.ataquilla.com/es/ventaentradas/danza/827-auditorio-fuxan-os-ventos/x3an05eq-el-lago-de-los-cisnes",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación en Ataquilla",
+    "source_id": "ataquilla:x3an05eq-lago"
+  },
+  {
+    "title": {
+      "gl": "Un século de maxia",
+      "es": "Un siglo de magia"
+    },
+    "town": "Lugo",
+    "venue": "Auditorio Municipal Gustavo Freire",
+    "date": "2027-01-30",
+    "time": "17:00",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": 22,
+    "source_url": "https://entradas.ataquilla.com/es/ventaentradas/infantil-familiar_musical-infantil/224-auditorio-municipal-gustavo-freire/x3amnq15-un-siglo-de-magia-",
+    "registration_url": "https://entradas.ataquilla.com/es/ventaentradas/infantil-familiar_musical-infantil/224-auditorio-municipal-gustavo-freire/x3amnq15-un-siglo-de-magia-",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación en Ataquilla",
+    "source_id": "ataquilla:x3amnq15-siglo"
+  },
+  {
+    "title": {
+      "gl": "Onde estabas daquela?",
+      "es": "Dónde estabas entonces"
+    },
+    "town": "Lugo",
+    "venue": "Auditorio Municipal Gustavo Freire",
+    "date": "2027-01-30",
+    "time": "20:30",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 22,
+    "source_url": "https://entradas.ataquilla.com/es/ventaentradas/teatro_musical/224-auditorio-municipal-gustavo-freire/x3amnp8n-donde-estabas-entonces-",
+    "registration_url": "https://entradas.ataquilla.com/es/ventaentradas/teatro_musical/224-auditorio-municipal-gustavo-freire/x3amnp8n-donde-estabas-entonces-",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación en Ataquilla",
+    "source_id": "ataquilla:x3amnp8n-donde"
+  },
+  {
+    "title": {
+      "gl": "John Williams & Hans Zimmer",
+      "es": "John Williams & Hans Zimmer"
+    },
+    "town": "Lugo",
+    "venue": "Auditorio Fuxan os Ventos",
+    "date": "2027-02-03",
+    "time": "20:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 40.7,
+    "source_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_clasica/827-auditorio-fuxan-os-ventos/x3an08hy-john-williams-26-hans-zimmer",
+    "registration_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_clasica/827-auditorio-fuxan-os-ventos/x3an08hy-john-williams-26-hans-zimmer",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación en Ataquilla",
+    "source_id": "ataquilla:x3an08hy-john"
+  },
+  {
+    "title": {
+      "gl": "Carmina Burana e Concerto de Aranjuez",
+      "es": "Carmina Burana y Concierto de Aranjuez"
+    },
+    "town": "Lugo",
+    "venue": "Auditorio Fuxan os Ventos",
+    "date": "2027-02-11",
+    "time": "20:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 40.7,
+    "source_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_opera/827-auditorio-fuxan-os-ventos/x3an07kj-carmina-burana2c-orff-26-concierto-de-aranjuez2c-rodrigo",
+    "registration_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_opera/827-auditorio-fuxan-os-ventos/x3an07kj-carmina-burana2c-orff-26-concierto-de-aranjuez2c-rodrigo",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación en Ataquilla",
+    "source_id": "ataquilla:x3an07kj-carmina"
+  },
+  {
+    "title": {
       "gl": "Síndrome del cuidador",
       "es": "Síndrome del cuidador"
     },
@@ -1847,6 +2047,26 @@
     "time": "17:00",
     "end_time": "19:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/56091"
+  },
+  {
+    "title": {
+      "gl": "Los Zigarros en concerto",
+      "es": "Los Zigarros en concierto"
+    },
+    "town": "Lugo",
+    "venue": "Sala Tebras",
+    "date": "2027-02-19",
+    "time": "21:00",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": 27.5,
+    "source_url": "https://entradas.ataquilla.com/en/ventaentradas/conciertos_rock/548-sala-tebras/x3am7dcn-los-zigarros-concierto-lugo",
+    "registration_url": "https://entradas.ataquilla.com/en/ventaentradas/conciertos_rock/548-sala-tebras/x3am7dcn-los-zigarros-concierto-lugo",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación en Ataquilla",
+    "source_id": "ataquilla:x3am7dcn-zigarros"
   },
   {
     "title": {
