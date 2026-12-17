@@ -180,7 +180,9 @@
       "status": "candidate_pending_validation",
       "integration_strategy": "discover_events_by_center_and_location",
       "publish_policy": "manual_verification_until_parser_tested",
-      "notes": "Cobertura de actividades de extensión de UNED; filtrar eventos presenciales en provincia de Lugo y actividades online pertinentes."
+      "notes": "Fuente prioritaria: buscar cursos de extensión universitaria de cualquier centro UNED; mostrar ubicación, modalidad presencial/online y fechas. Para la agenda provincial, distinguir actividades en Lugo de cursos online accesibles desde Lugo.",
+      "priority": "high",
+      "scope": "Cursos y actividades de Extensión Universitaria de la UNED, no solo UNED Lugo"
     },
     {
       "name": "UNED Lugo — centro asociado",
