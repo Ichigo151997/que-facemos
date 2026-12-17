@@ -1454,6 +1454,24 @@
   },
   {
     "title": {
+      "gl": "Concerto de Ivansan",
+      "es": "Concierto de Ivansan"
+    },
+    "date": "2026-12-26",
+    "time": "18:30",
+    "town": "Lugo",
+    "venue": "Club Clavicémbalo",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/evento/ivansan-en-concerto/",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación musical de Lugo"
+  },
+  {
+    "title": {
       "gl": "Cool Flanders",
       "es": "Cool Flanders"
     },
@@ -1469,6 +1487,24 @@
     "verified_on": "2026-12-17",
     "time": "20:30",
     "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Concerto de Xabier Díaz & Adufeiras de Salitre",
+      "es": "Concierto de Xabier Díaz & Adufeiras de Salitre"
+    },
+    "date": "2026-12-26",
+    "time": "20:30",
+    "town": "Lugo",
+    "venue": "Auditorio Fuxan os Ventos",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/evento/xabier-diaz-adufeiras-de-salitre-en-concerto/",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Programación musical de Lugo"
   },
   {
     "title": {
