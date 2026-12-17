@@ -16,6 +16,8 @@ jobs:
           python-version: '3.12'
       - name: Importar só fontes validadas
         run: python scripts/import_events.py
+      - name: Validar eventos antes de publicar
+        run: python scripts/validate_events.py
       - name: Gardar novos eventos
         run: |
           if ! git diff --quiet -- events.json; then
