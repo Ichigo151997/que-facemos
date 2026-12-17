@@ -9,7 +9,7 @@ python -m http.server 8000
 A web non precisa backend nin paquetes JavaScript. O cambio de idioma é local; nos cursos importados consérvase o título oficial se non hai tradución revisada.
 
 ## Datos
-- `events.json`: só eventos comprobados, con datas ISO e fonte. Un evento de varias sesións usa unha ficha por sesión confirmada; un curso con datas de inicio e fin usa un rango, non sesións diarias inventadas.
+- `events.json`: só eventos comprobados, con datas ISO e fonte. As actividades con varias datas indican os días e horarios confirmados na ficha, e o calendario márcaos individualmente. As repeticións dunha mesma actividade enlázanse na ficha sen modificar os rexistros; un curso con só inicio e fin mostra o período e avisa de consultar o programa, non inventa sesións. Os cursos con programa verificado admiten `sessions` (lista de obxectos con `date`, `time` e `end_time` opcionais).
 - `directory.json`: directorio de entidades públicas, privadas, asociacións e todos os 67 concellos; selección de fontes e enlaces de directorio. Non é unha lista de eventos confirmados.
 - `sources.json`: adaptadores activos e fontes candidatas.
 - `review.json`: candidatos non publicables ata verificación; non confundir co calendario.
@@ -32,7 +32,7 @@ python scripts/import_events.py
 python scripts/validate_events.py
 python collect.py
 ```
-O RSS de Cultura filtra a provincia e contrasta pubDate coa data visible. UNED consulta o índice nacional e Lugo e rota por centros (8 por día), valida título, data e modalidade na ficha individual e require ligazón de matrícula. O límite de 35 fichas por execución evita sobrecarga; as demais quedan anotadas. Non elimina datos preexistentes se unha web falla. Os horarios e prezos que non constan non se inventan. A web oculta datas rematadas; a dispoñibilidade debe confirmarse coa entidade. Ver `docs/source-validation.md`.
+O RSS de Cultura filtra a provincia e contrasta pubDate coa data visible. UNED consulta o índice nacional e Lugo e rota por centros (8 por día), valida título, data e modalidade na ficha individual e require ligazón de matrícula. O programa oficial UNED permite extraer datas e franxas exactas de cada sesión, contrastándoas co período. O límite de 35 fichas por execución evita sobrecarga; as demais quedan anotadas. Non elimina datos preexistentes se unha web falla. Os horarios e prezos que non constan non se inventan. A web oculta datas rematadas; a dispoñibilidade debe confirmarse coa entidade. Ver `docs/source-validation.md`.
 
 ## Probas de navegador
 ```sh

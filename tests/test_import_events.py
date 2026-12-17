@@ -68,6 +68,25 @@ class ImportTests(unittest.TestCase):
         self.assertNotIn('image_url',e)
         imp.enrich_cultura_image(e,f'<html><head>{meta}</head><body><h1>Evento: Exemplo</h1></body></html>')
         self.assertTrue(e['image_url'].endswith('/cartel.jpg'))
+    def test_uned_program_exact_nonconsecutive_and_split_sessions(self):
+        doc=imp.parse_html("""<ul id="programa">
+          <li><span class="fechas_programa">lunes, 11 de enero</span><ul><li><span class="h">10:00-11:00 h.</span></li><li><span class="h">15:00-17:00 h.</span></li></ul></li>
+          <li><span class="fechas_programa">jueves, 14 de enero</span><ul><li><span class="h">16:30-19:30 h.</span></li></ul></li>
+        </ul>""")
+        expected=[{'date':'2027-01-11','time':'10:00','end_time':'11:00'},{'date':'2027-01-11','time':'15:00','end_time':'17:00'},{'date':'2027-01-14','time':'16:30','end_time':'19:30'}]
+        self.assertEqual(imp.parse_uned_program(doc,date(2027,1,11),date(2027,1,14)),expected)
+        self.assertEqual(imp.parse_uned_program(doc,date(2027,1,12),date(2027,1,14)),[])
+        e={**sample(),'date':'2027-01-11','end_date':'2027-01-14','sessions':expected}
+        self.assertFalse(validate([e]))
+        self.assertTrue(validate([{**e,'sessions':[{'date':'2027-01-15'}]}]))
+        self.assertTrue(validate([{**e,'sessions':[expected[0],expected[0]]}]))
+        self.assertTrue(validate([{**e,'sessions':[{'date':'2027-01-11','time':'17:00','end_time':'16:00'}]}]))
+        e['source_id']='uned:1'
+        fresh={k:v for k,v in e.items() if k!='sessions'}
+        rows,_,_=imp.merge([e],[fresh])
+        self.assertEqual(rows[0]['sessions'],expected)
+        rows,_,_=imp.merge([e],[{**fresh,'date':'2027-01-20','end_date':'2027-01-21'}])
+        self.assertNotIn('sessions',rows[0])
     def test_uned_geo_and_modalities(self):
         card='<div class="contenidoActividad"><div class="tituloActividad">Curso {}</div><a href="/actividad/idactividad/{}">Ficha</a><div class="fechaActividad">del 11 al 14 de enero de 2027</div><div class="nombreTipologia">Extensión Universitaria</div><div class="etiquetaCentroActividad">{}</div><div class="modalidadActividad">{}</div></div>'
         page=('<div>'+card.format('Lugo',1,'Lugo','Presencial')+card.format('Otro',2,'Madrid','Presencial')+card.format('Remoto',3,'Madrid','Online o presencial')+'</div>').encode()

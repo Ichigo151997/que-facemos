@@ -18,3 +18,14 @@ main{width:min(1120px,90%);margin:auto}.filters{background:white;padding:24px;bo
 @media(max-width:600px){.card-photo{height:112px}}
 
 .card-photo.original img{object-fit:contain;background:#f3eef1}.buttons a.original-link{background:transparent;border:1px solid var(--line);font-size:.77rem;padding:8px 10px}
+
+/* Confirmed multi-day activity schedule, fully readable on mobile. */
+.activity-schedule{padding:10px 11px;margin:2px 0 1px;border-radius:10px;border:1px solid #e8dce9;background:#fbf6fb;min-width:0}
+.schedule-title,.session-details summary{font-weight:750;color:var(--plum,#59335c);font-size:.82rem;line-height:1.35}
+.session-details summary{cursor:pointer;min-height:32px;align-content:center}
+.session-list{display:grid;gap:4px;padding:0;margin:6px 0 0;list-style:none}
+.session-list li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 9px;border-top:1px solid #eee4ed;padding:5px 0 1px;font-size:.78rem;line-height:1.35}
+.session-date{font-weight:650;color:#443249}
+.session-time{color:#66576c;overflow-wrap:anywhere}
+.session-selected{background:#f3e5f1;border-radius:5px;padding-inline:5px!important}
+.schedule-note{font-size:.79rem;line-height:1.35;margin:5px 0 0}

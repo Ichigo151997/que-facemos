@@ -49,6 +49,28 @@ def validate(records):
             start=parse_day(e.get('date'))
             if e.get('end_date') and parse_day(e['end_date'])<start: fail('end_date before date')
         except ValueError: fail('invalid ISO date')
+        if 'sessions' in e:
+            sessions=e['sessions']
+            if not isinstance(sessions,list) or not sessions: fail('invalid sessions')
+            else:
+                session_keys=set()
+                for session in sessions:
+                    if not isinstance(session,dict): fail('invalid session'); continue
+                    try:
+                        day=parse_day(session.get('date'))
+                        if not parse_day(e.get('date'))<=day<=parse_day(e.get('end_date') or e.get('date')): fail('session outside event period')
+                    except ValueError: fail('invalid session date')
+                    for field in ('time','end_time'):
+                        value=session.get(field)
+                        if value is not None and (not isinstance(value,str) or not re.fullmatch(r'(?:[01]\d|2[0-3]):[0-5]\d',value)): fail('invalid session '+field)
+                    if session.get('end_time') and not session.get('time'): fail('session end without start')
+                    if isinstance(session.get('time'),str) and isinstance(session.get('end_time'),str) and session['end_time']<session['time']: fail('reversed session time')
+                    key=tuple(str(session.get(k,'')) for k in ('date','time','end_time'))
+                    if key in session_keys: fail('duplicate session')
+                    session_keys.add(key)
+        if 'schedule_note' in e:
+            note=e['schedule_note']
+            if not isinstance(note,dict) or not all(isinstance(note.get(k),str) and note[k].strip() for k in ('gl','es')): fail('invalid schedule note')
         try: parse_day(e.get('verified_on'))
         except ValueError: fail('invalid verification date')
         if not safe_https(e.get('source_url')): fail('invalid source URL')

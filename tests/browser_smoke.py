@@ -60,6 +60,27 @@ def main():
         print(f'Activity photos: {all_cards} cards, {len(thumbs)} distinct topics, every image decoded',flush=True)
         page.locator('#allUpcoming').click()
         assert 'decembro' in page.locator('#calendarTitle').text_content()
+        # A nonconsecutive course exposes all scheduled days and no invented session.
+        page.locator('#q').fill('Bienestar Físico y Emocional')
+        page.locator('#nextMonth').click()
+        schedule=page.locator('.card .activity-schedule').first
+        assert '4 días confirmados' in schedule.inner_text()
+        assert '11 de xaneiro de 2027' in schedule.inner_text() and '15 de xaneiro de 2027' in schedule.inner_text()
+        assert '13 de xaneiro de 2027' not in schedule.inner_text()
+        page.get_by_role('button',name='13 de xaneiro de 2027: 0 actividades',exact=True).click()
+        assert page.locator('#items article').count()==0
+        page.get_by_role('button',name='14 de xaneiro de 2027: 1 actividades',exact=True).click()
+        assert page.locator('#items article').count()==1
+        page.locator('#prevMonth').click()
+        page.locator('#reset').click()
+        page.locator('#q').fill('Xuvenlugo')
+        all_dates=page.locator('.card .session-details').first
+        assert '16 días confirmados' in all_dates.locator('summary').inner_text()
+        all_dates.locator('summary').click()
+        assert all_dates.locator('.session-list li').count()==16
+        assert '21 de decembro' not in all_dates.inner_text()
+        page.locator('#reset').click()
+        print('Multi-day cards and calendar: published dates and exact gaps PASS',flush=True)
         directory=json.loads((ROOT/'directory.json').read_text())['sources']
         page.wait_for_function('document.querySelectorAll(".source-item").length > 0')
         assert page.locator('.source-item').count()==len(directory)

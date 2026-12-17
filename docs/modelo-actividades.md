@@ -23,7 +23,7 @@ Este documento fija el contrato de datos inicial para la agenda bilingüe de la 
 1. Publicar solo actividades de Lugo con fecha, lugar y fuente suficientemente verificables; en caso contrario, revisión pendiente.
 2. Detectar duplicados comparando título normalizado, fecha, municipio, lugar y enlaces oficiales; actualizar el registro existente en vez de crear uno nuevo.
 3. Retirar del listado público actividades terminadas; conservar el histórico para evitar duplicados y detectar recurrencias.
-4. Para cursos con varias sesiones, utilizar la fecha de la última sesión como referencia de caducidad.
+4. Para cursos con varias sesiones, indicar los días y franjas horarias del programa oficial en `sessions` (objetos `date`, `time`, `end_time`), marcarlos individualmente en el calendario y usar la fecha final oficial como referencia de caducidad. Si solo consta el periodo, no inventar sesiones.
 5. No publicar automáticamente cancelaciones: marcarlas como `cancelled` y excluirlas del listado público.
 6. Los organizadores podrán enviar actividades gratuitamente sin cuenta; los envíos se validarán y moderarán si generan dudas.
 7. Una única imagen visual por actividad. Priorizar su foto/cartel autorizado (WebP local, o URL HTTPS con permiso y crédito); conservarla al reimportar. Si no está autorizado insertar la original, enlazarla en la fuente y mostrar miniatura ilustrativa. El formulario futuro admitirá un máximo de 5 MB.

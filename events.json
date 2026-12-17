@@ -56,7 +56,24 @@
     "source_id": "uned:56813",
     "end_date": "2026-12-18",
     "date_type": "range",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56813"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56813",
+    "sessions": [
+      {
+        "date": "2026-12-17",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "10:00",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "16:00",
+        "end_time": "19:00"
+      }
+    ]
   },
   {
     "title": {
@@ -79,7 +96,11 @@
     "date_type": "range",
     "time": "10:00",
     "end_time": "14:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/53859"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/53859",
+    "schedule_note": {
+      "es": "Los jueves, de 10:00 a 14:00, según el programa oficial.",
+      "gl": "Os xoves, de 10:00 a 14:00, segundo o programa oficial."
+    }
   },
   {
     "title": {
@@ -190,7 +211,54 @@
     "source_id": "uned:57311",
     "end_date": "2026-12-19",
     "date_type": "range",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57311"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57311",
+    "sessions": [
+      {
+        "date": "2026-12-18",
+        "time": "16:00",
+        "end_time": "17:00"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "17:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "18:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "19:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "20:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "09:00",
+        "end_time": "10:30"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "10:30",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "12:30",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "16:00",
+        "end_time": "21:00"
+      }
+    ]
   },
   {
     "title": {
@@ -211,7 +279,29 @@
     "source_id": "uned:56585",
     "end_date": "2026-12-19",
     "date_type": "range",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56585"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56585",
+    "sessions": [
+      {
+        "date": "2026-12-18",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "18:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "09:30",
+        "end_time": "11:30"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "12:00",
+        "end_time": "14:00"
+      }
+    ]
   },
   {
     "title": {
@@ -2504,7 +2594,209 @@
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/54233",
     "organizer": "UNED Lugo",
     "date_type": "range",
-    "source_id": "uned:54233"
+    "source_id": "uned:54233",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-12",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-15",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-19",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-01-21",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-22",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-25",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-26",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-27",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-28",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-29",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-01",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-02",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-02-03",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-04",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-08",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-10",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-11",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-12",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-16",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-17",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-18",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-19",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-23",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-25",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-26",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-02",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-03",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-04",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-05",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-08",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-03-09",
+        "time": "16:00",
+        "end_time": "20:00"
+      }
+    ]
   },
   {
     "title": {
@@ -2527,7 +2819,29 @@
     "date_type": "range",
     "time": "16:30",
     "end_time": "19:30",
-    "source_id": "uned:52573"
+    "source_id": "uned:52573",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "16:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-01-12",
+        "time": "16:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "16:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "16:30",
+        "end_time": "19:30"
+      }
+    ]
   },
   {
     "title": {
@@ -2550,7 +2864,29 @@
     "date_type": "range",
     "time": "17:00",
     "end_time": "19:30",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56707"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56707",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "17:00",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-01-12",
+        "time": "17:00",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "17:00",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-01-15",
+        "time": "17:00",
+        "end_time": "19:30"
+      }
+    ]
   },
   {
     "title": {
@@ -2699,7 +3035,29 @@
     "date_type": "range",
     "time": "18:00",
     "end_time": "20:30",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55369"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55369",
+    "sessions": [
+      {
+        "date": "2027-02-15",
+        "time": "18:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-02-17",
+        "time": "18:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "18:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "18:00",
+        "end_time": "20:30"
+      }
+    ]
   },
   {
     "title": {
@@ -2722,7 +3080,34 @@
     "date_type": "range",
     "time": "17:00",
     "end_time": "19:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56091"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56091",
+    "sessions": [
+      {
+        "date": "2027-02-19",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-02-26",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-03-04",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-03-11",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-03-18",
+        "time": "17:00",
+        "end_time": "19:00"
+      }
+    ]
   },
   {
     "title": {
@@ -2766,7 +3151,29 @@
     "date_type": "range",
     "time": "17:00",
     "end_time": "19:30",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55413"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55413",
+    "sessions": [
+      {
+        "date": "2027-03-03",
+        "time": "17:00",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-10",
+        "time": "17:00",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-15",
+        "time": "17:00",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-17",
+        "time": "17:00",
+        "end_time": "19:30"
+      }
+    ]
   },
   {
     "title": {
@@ -2789,6 +3196,28 @@
     "date_type": "range",
     "time": "15:30",
     "end_time": "20:30",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56171"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56171",
+    "sessions": [
+      {
+        "date": "2027-03-08",
+        "time": "15:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-03-09",
+        "time": "15:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-03-10",
+        "time": "15:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-03-11",
+        "time": "15:30",
+        "end_time": "20:30"
+      }
+    ]
   }
 ]

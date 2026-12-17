@@ -1,8 +1,8 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const tr={
- gl:{subtitle:'Descubre plans, obradoiros e experiencias por toda a provincia.',sources:'Fontes',language:'Idioma',filterTitle:'Atopa o teu próximo plan',search:'Buscar',searchPlaceholder:'Busca por título, lugar ou entidade',town:'Concello',category:'Categoría',age:'Idade',mode:'Modalidade',price:'Prezo',allTowns:'Todos os concellos',allCategories:'Todas as categorías',allAges:'Todas as idades',allModes:'Todas as modalidades',allPrices:'Todos os prezos',clear:'Limpar filtros',agenda:'AXENDA',today:'Hoxe',hint:'Escolle un día para filtrar. Os cursos de varios días aparecen na data de inicio; consulta o seu programa.',allUpcoming:'Todos os próximos plans',thisMonth:'Ver este mes',monthResults:'Plans do mes',dayResults:'Plans do día',upcoming:'Próximos plans',empty:'Non hai plans que coincidan. Proba outra data ou limpa os filtros.',loading:'Cargando a axenda…',error:'Non se puido cargar a axenda. Téntao de novo máis tarde.',sourceHeading:'Directorio de fontes',municipalWebsite:'Web municipal',sourceIntro:'Atopa entidades que organizan actividades. Non todos os enlaces teñen eventos con datas confirmadas.',showSources:'Explorar o directorio',sourceType:'Tipo de entidade',allTypes:'Todas as entidades',footer:'Consulta sempre a fonte oficial: horarios e dispoñibilidade poden cambiar.',free:'De balde',paid:'De pago',unknown:'Consultar prezo',from:'Desde',source:'Fonte oficial',register:'Inscrición',noTime:'Hora por confirmar',period:'Período',ongoing:'En curso',imageIllustrative:'Imaxe ilustrativa · IA',originalImage:'Ver imaxe orixinal',sourceWithPhoto:'Fonte e imaxe orixinal',count:'actividades',directoryCount:'fontes',prev:'Mes anterior',next:'Mes seguinte',sourceError:'Non se puido cargar o directorio.',online:'Online',physical:'Presencial',mixed:'Presencial / online',adult:'Adultos',kids:'Infantil',family:'Familiar',youth:'Xuventude',senior:'Sénior',all:'Todos os públicos',public:'Pública',private:'Empresa privada',association:'Asociación / entidade',municipality:'Concello (directorio)',directory:'Directorio',manual_review:'Revisión manual',candidate:'Por comprobar',import_tested:'Importación probada',Talleres:'Obradoiros',Ceramica:'Cerámica',Artesania:'Artesanía',Terapias:'Terapias e benestar',Cursos:'Cursos',Natureza:'Natureza',Deporte:'Deporte',Cultura:'Cultura',Familia:'Familia',Gastronomia:'Gastronomía',Tecnoloxia:'Tecnoloxía',Outros:'Outros'},
- es:{subtitle:'Descubre planes, talleres y experiencias por toda la provincia.',sources:'Fuentes',language:'Idioma',filterTitle:'Encuentra tu próximo plan',search:'Buscar',searchPlaceholder:'Busca por título, lugar o entidad',town:'Municipio',category:'Categoría',age:'Edad',mode:'Modalidad',price:'Precio',allTowns:'Todos los municipios',allCategories:'Todas las categorías',allAges:'Todas las edades',allModes:'Todas las modalidades',allPrices:'Todos los precios',clear:'Limpiar filtros',agenda:'AGENDA',today:'Hoy',hint:'Elige un día para filtrar. Los cursos de varios días aparecen en la fecha de inicio; consulta su programa.',allUpcoming:'Todos los próximos planes',thisMonth:'Ver este mes',monthResults:'Planes del mes',dayResults:'Planes del día',upcoming:'Próximos planes',empty:'No hay planes que coincidan. Prueba otra fecha o limpia los filtros.',loading:'Cargando la agenda…',error:'No se pudo cargar la agenda. Inténtalo de nuevo más tarde.',sourceHeading:'Directorio de fuentes',municipalWebsite:'Web municipal',sourceIntro:'Encuentra entidades que organizan actividades. No todos los enlaces tienen eventos con fechas confirmadas.',showSources:'Explorar el directorio',sourceType:'Tipo de entidad',allTypes:'Todas las entidades',footer:'Consulta siempre la fuente oficial: horarios y disponibilidad pueden cambiar.',free:'Gratis',paid:'De pago',unknown:'Consultar precio',from:'Desde',source:'Fuente oficial',register:'Inscripción',noTime:'Hora por confirmar',period:'Periodo',ongoing:'En curso',imageIllustrative:'Imagen ilustrativa · IA',originalImage:'Ver imagen original',sourceWithPhoto:'Fuente e imagen original',count:'actividades',directoryCount:'fuentes',prev:'Mes anterior',next:'Mes siguiente',sourceError:'No se pudo cargar el directorio.',online:'Online',physical:'Presencial',mixed:'Presencial / online',adult:'Adultos',kids:'Infantil',family:'Familiar',youth:'Juventud',senior:'Sénior',all:'Todos los públicos',public:'Pública',private:'Empresa privada',association:'Asociación / entidad',municipality:'Municipio (directorio)',directory:'Directorio',manual_review:'Revisión manual',candidate:'Por comprobar',import_tested:'Importación probada',Talleres:'Talleres',Ceramica:'Cerámica',Artesania:'Artesanía',Terapias:'Terapias y bienestar',Cursos:'Cursos',Natureza:'Naturaleza',Deporte:'Deporte',Cultura:'Cultura',Familia:'Familia',Gastronomia:'Gastronomía',Tecnoloxia:'Tecnología',Outros:'Otros'}
+ gl:{subtitle:'Descubre plans, obradoiros e experiencias por toda a provincia.',sources:'Fontes',language:'Idioma',filterTitle:'Atopa o teu próximo plan',search:'Buscar',searchPlaceholder:'Busca por título, lugar ou entidade',town:'Concello',category:'Categoría',age:'Idade',mode:'Modalidade',price:'Prezo',allTowns:'Todos os concellos',allCategories:'Todas as categorías',allAges:'Todas as idades',allModes:'Todas as modalidades',allPrices:'Todos os prezos',clear:'Limpar filtros',agenda:'AXENDA',today:'Hoxe',hint:'Escolle un día para filtrar. As sesións confirmadas aparecen nos seus días; se só se coñece o período, amósase na primeira data dispoñible.',allUpcoming:'Todos os próximos plans',thisMonth:'Ver este mes',monthResults:'Plans do mes',dayResults:'Plans do día',upcoming:'Próximos plans',empty:'Non hai plans que coincidan. Proba outra data ou limpa os filtros.',loading:'Cargando a axenda…',error:'Non se puido cargar a axenda. Téntao de novo máis tarde.',sourceHeading:'Directorio de fontes',municipalWebsite:'Web municipal',sourceIntro:'Atopa entidades que organizan actividades. Non todos os enlaces teñen eventos con datas confirmadas.',showSources:'Explorar o directorio',sourceType:'Tipo de entidade',allTypes:'Todas as entidades',footer:'Consulta sempre a fonte oficial: horarios e dispoñibilidade poden cambiar.',free:'De balde',paid:'De pago',unknown:'Consultar prezo',from:'Desde',source:'Fonte oficial',register:'Inscrición',noTime:'Hora por confirmar',period:'Período',multiDay:'Varios días',confirmedDays:'días confirmados',viewSessions:'Ver datas e horarios',checkSchedule:'Consulta os días e horarios no programa oficial.',ongoing:'En curso',imageIllustrative:'Imaxe ilustrativa · IA',originalImage:'Ver imaxe orixinal',sourceWithPhoto:'Fonte e imaxe orixinal',count:'actividades',directoryCount:'fontes',prev:'Mes anterior',next:'Mes seguinte',sourceError:'Non se puido cargar o directorio.',online:'Online',physical:'Presencial',mixed:'Presencial / online',adult:'Adultos',kids:'Infantil',family:'Familiar',youth:'Xuventude',senior:'Sénior',all:'Todos os públicos',public:'Pública',private:'Empresa privada',association:'Asociación / entidade',municipality:'Concello (directorio)',directory:'Directorio',manual_review:'Revisión manual',candidate:'Por comprobar',import_tested:'Importación probada',Talleres:'Obradoiros',Ceramica:'Cerámica',Artesania:'Artesanía',Terapias:'Terapias e benestar',Cursos:'Cursos',Natureza:'Natureza',Deporte:'Deporte',Cultura:'Cultura',Familia:'Familia',Gastronomia:'Gastronomía',Tecnoloxia:'Tecnoloxía',Outros:'Outros'},
+ es:{subtitle:'Descubre planes, talleres y experiencias por toda la provincia.',sources:'Fuentes',language:'Idioma',filterTitle:'Encuentra tu próximo plan',search:'Buscar',searchPlaceholder:'Busca por título, lugar o entidad',town:'Municipio',category:'Categoría',age:'Edad',mode:'Modalidad',price:'Precio',allTowns:'Todos los municipios',allCategories:'Todas las categorías',allAges:'Todas las edades',allModes:'Todas las modalidades',allPrices:'Todos los precios',clear:'Limpiar filtros',agenda:'AGENDA',today:'Hoy',hint:'Elige un día para filtrar. Las sesiones confirmadas aparecen en sus días; si solo se conoce el periodo, se muestra en la primera fecha disponible.',allUpcoming:'Todos los próximos planes',thisMonth:'Ver este mes',monthResults:'Planes del mes',dayResults:'Planes del día',upcoming:'Próximos planes',empty:'No hay planes que coincidan. Prueba otra fecha o limpia los filtros.',loading:'Cargando la agenda…',error:'No se pudo cargar la agenda. Inténtalo de nuevo más tarde.',sourceHeading:'Directorio de fuentes',municipalWebsite:'Web municipal',sourceIntro:'Encuentra entidades que organizan actividades. No todos los enlaces tienen eventos con fechas confirmadas.',showSources:'Explorar el directorio',sourceType:'Tipo de entidad',allTypes:'Todas las entidades',footer:'Consulta siempre la fuente oficial: horarios y disponibilidad pueden cambiar.',free:'Gratis',paid:'De pago',unknown:'Consultar precio',from:'Desde',source:'Fuente oficial',register:'Inscripción',noTime:'Hora por confirmar',period:'Periodo',multiDay:'Varios días',confirmedDays:'días confirmados',viewSessions:'Ver fechas y horarios',checkSchedule:'Consulta los días y horarios en el programa oficial.',ongoing:'En curso',imageIllustrative:'Imagen ilustrativa · IA',originalImage:'Ver imagen original',sourceWithPhoto:'Fuente e imagen original',count:'actividades',directoryCount:'fuentes',prev:'Mes anterior',next:'Mes siguiente',sourceError:'No se pudo cargar el directorio.',online:'Online',physical:'Presencial',mixed:'Presencial / online',adult:'Adultos',kids:'Infantil',family:'Familiar',youth:'Juventud',senior:'Sénior',all:'Todos los públicos',public:'Pública',private:'Empresa privada',association:'Asociación / entidad',municipality:'Municipio (directorio)',directory:'Directorio',manual_review:'Revisión manual',candidate:'Por comprobar',import_tested:'Importación probada',Talleres:'Talleres',Ceramica:'Cerámica',Artesania:'Artesanía',Terapias:'Terapias y bienestar',Cursos:'Cursos',Natureza:'Naturaleza',Deporte:'Deporte',Cultura:'Cultura',Familia:'Familia',Gastronomia:'Gastronomía',Tecnoloxia:'Tecnología',Outros:'Otros'}
 };
 function readLang(){try{return localStorage.getItem('qf-language')==='es'?'es':'gl'}catch{return 'gl'}}
 let lang=readLang(),events=[],sources=[],monthCursor,selectedDay=null,allMode=false,loading=true,failed=false,sourceFailed=false;
@@ -45,12 +45,62 @@ function anchorDay(e,start,end){
  if(e.date<start&&e.end_date&&e.end_date>=start)return start<todayISO&&todayISO<=end?todayISO:start;
  return null;
 }
+// Exact sessions take precedence over a broad date range.
+function calendarDays(e,start,end){
+ if(Array.isArray(e.sessions)&&e.sessions.length)return [...new Set(e.sessions.map(s=>s.date))].filter(d=>d>=todayISO&&d>=start&&d<=end);
+ const day=anchorDay(e,start,end);return day?[day]:[];
+}
+const seriesKey=e=>[norm(e.title?.es||e.title?.gl||e.title),norm(e.town),norm(e.venue),e.source_url,e.category].join('|');
+function activitySessions(e){
+ if(Array.isArray(e.sessions)&&e.sessions.length)return e.sessions;
+ if(e.end_date&&e.end_date>e.date)return [];
+ const key=seriesKey(e);
+ return events.filter(x=>seriesKey(x)===key&&!x.end_date).map(x=>({date:x.date,time:x.time,end_time:x.end_time}));
+}
+function sessionGroups(sessions){
+ const groups=new Map();
+ for(const session of sessions){if(!groups.has(session.date))groups.set(session.date,[]);groups.get(session.date).push(session)}
+ return [...groups.entries()].sort(([a],[b])=>a.localeCompare(b));
+}
+function sessionTimes(slots){
+ const timed=slots.filter(s=>s.time).sort((a,b)=>a.time.localeCompare(b.time));
+ const ranges=[];
+ for(const slot of timed){
+  const last=ranges[ranges.length-1];
+  if(last?.end_time&&slot.end_time&&slot.time<=last.end_time){if(slot.end_time>last.end_time)last.end_time=slot.end_time}
+  else if(!ranges.some(s=>s.time===slot.time&&s.end_time===slot.end_time))ranges.push({...slot});
+ }
+ return ranges.map(s=>s.time+(s.end_time?'–'+s.end_time:'')).join(' · ');
+}
+function schedulePanel(e){
+ const groups=sessionGroups(activitySessions(e));
+ const ranged=e.end_date&&e.end_date>e.date;
+ if(groups.length<2&&!ranged)return null;
+ const box=el('div','activity-schedule');
+ if(groups.length>=2){
+  const summary=groups.length+' '+t('confirmedDays');
+  const list=el('ul','session-list');
+  for(const [date,slots] of groups){
+   const item=el('li',date===selectedDay?'session-selected':null);
+   item.append(el('span','session-date',dateLabel(date)));
+   const times=sessionTimes(slots);if(times)item.append(el('span','session-time',times));
+   list.append(item);
+  }
+  if(groups.length>5){
+   const details=el('details','session-details');
+   details.append(el('summary',null,summary+' · '+t('viewSessions')),list);box.append(details);
+  }else{box.append(el('div','schedule-title',summary),list)}
+ }else{
+  box.append(el('div','schedule-title',t('multiDay')),el('p','schedule-note',display(e.schedule_note)||t('checkSchedule')));
+ }
+ return box;
+}
 function drawCalendar(rows){
  const y=monthCursor.getFullYear(),m=monthCursor.getMonth(),last=new Date(y,m+1,0).getDate(),offset=(new Date(y,m,1).getDay()+6)%7,start=iso(y,m,1),end=iso(y,m,last);
  $('calendarTitle').textContent=`${months[lang][m]} de ${y}`;
  const root=$('calendar');root.replaceChildren();
  (lang==='gl'?['Lun','Mar','Mér','Xov','Ven','Sáb','Dom']:['Lun','Mar','Mié','Jue','Vie','Sáb','Dom']).forEach(k=>root.append(el('div','weekday',k)));
- const groups={};rows.forEach(e=>{const day=anchorDay(e,start,end);if(day)(groups[day]??=[]).push(e)});
+ const groups={};rows.forEach(e=>calendarDays(e,start,end).forEach(day=>(groups[day]??=[]).push(e)));
  for(let i=0;i<Math.ceil((offset+last)/7)*7;i++){
   const n=i-offset+1;if(n<1||n>last){root.append(el('div','day muted'));continue}
   const day=iso(y,m,n),matches=groups[day]||[],b=el('button','day'+(day===todayISO?' today':'')+(day===selectedDay?' selected':''));
@@ -111,14 +161,17 @@ function card(e){
  const a=el('article','card'),head=el('div','card-head');head.append(el('span','card-category',t(e.category)),el('span','price'+(e.price===0?' free':''),priceLabel(e)));
  a.append(cardPhoto(e),head,el('h3',null,display(e.title)));const meta=el('div','meta');let dates=selectedDay&&!allMode?dateLabel(selectedDay):dateLabel(e.date);if(e.end_date&&e.end_date!==e.date)dates=t('period')+': '+dateLabel(e.date)+' – '+dateLabel(e.end_date);
  if(e.end_date&&e.date<todayISO)dates=t('ongoing')+' · '+dates;
- meta.append(el('div','date-line',dates),el('div',null,e.time?(e.time+(e.end_time?' – '+e.end_time:'')):t('noTime')),el('div',null,[e.town,e.venue].filter(Boolean).join(' · ')),el('div',null,[t(modes[e.modality]||'physical'),t(e.audience),e.age_range].filter(Boolean).join(' · ')));
+ meta.append(el('div','date-line',dates));
+ if(!e.sessions?.length&&!e.schedule_note)meta.append(el('div',null,e.time?(e.time+(e.end_time?' – '+e.end_time:'')):t('noTime')));
+ meta.append(el('div',null,[e.town,e.venue].filter(Boolean).join(' · ')),el('div',null,[t(modes[e.modality]||'physical'),t(e.audience),e.age_range].filter(Boolean).join(' · ')));
+ const schedule=schedulePanel(e);if(schedule)meta.append(schedule);
  if(e.organizer&&e.organizer!==e.venue)meta.append(el('div',null,e.organizer));a.append(meta);if(e.description)a.append(el('p','desc',display(e.description)));
  const actions=el('div','buttons'),src=link(t(e.original_image_url===e.source_url?'sourceWithPhoto':'source'),e.source_url),reg=link(t('register'),e.registration_url,true),original=e.original_image_url!==e.source_url?link(t('originalImage'),e.original_image_url||e.image_url):null;if(src)actions.append(src);if(reg&&e.registration_url!==e.source_url)actions.append(reg);if(original){original.classList.add('original-link');actions.append(original)}a.append(actions);return a;
 }
 function render(){
  document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.cat===$('kind').value)));
  const rows=filtered(),{start,end}=drawCalendar(rows);
- const matches=allMode?rows:rows.filter(e=>selectedDay?e.date===selectedDay||e.end_date&&e.date<=selectedDay&&e.end_date>=selectedDay:anchorDay(e,start,end));
+ const matches=allMode?rows:rows.filter(e=>{const days=calendarDays(e,start,end);return selectedDay?days.includes(selectedDay):days.length>0});
  $('heading').textContent=allMode?t('upcoming'):selectedDay?dateLabel(selectedDay):t('monthResults');
  $('allUpcoming').textContent=allMode?t('thisMonth'):t('allUpcoming');
  $('resultCount').textContent=loading||failed?'':matches.length+' '+t('count');

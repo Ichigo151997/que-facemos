@@ -191,6 +191,35 @@ def parse_uned_listing(data,today):
         except ValueError as ex: review.append({'title':title,'url':link,'status':'pending_review','reason':str(ex)})
     return items,review
 
+SPANISH_WEEKDAYS=['lunes','martes','miércoles','jueves','viernes','sábado','domingo']
+
+def parse_uned_program(doc,start,end):
+    """Verified program rows; dates must be inside the published event period."""
+    sessions=[]
+    for row in doc.xpath('//ul[@id="programa"]/li'):
+        labels=row.xpath('./span[contains(concat(" ",normalize-space(@class)," ")," fechas_programa ")]')
+        if len(labels)!=1: return []
+        label=clean(labels[0].text_content()).casefold()
+        match=re.fullmatch(r'(?:(lunes|martes|miércoles|jueves|viernes|sábado|domingo),? )?(\d{1,2}) de ([a-záéíóú]+)(?: de (\d{4}))?',label)
+        if not match or match[3] not in MONTHS: return []
+        candidates=[]
+        for year in range(start.year,end.year+1):
+            try: day=date(year,MONTHS[match[3]],int(match[2]))
+            except ValueError: continue
+            if start<=day<=end and (not match[4] or year==int(match[4])) and (not match[1] or SPANISH_WEEKDAYS[day.weekday()]==match[1]): candidates.append(day)
+        if len(candidates)!=1: return []
+        day=candidates[0].isoformat()
+        slots=row.xpath('.//span[contains(concat(" ",normalize-space(@class)," ")," h ")]')
+        found=[]
+        for slot in slots:
+            times=re.fullmatch(r'(\d{1,2}:\d{2})\s*[-–]\s*(\d{1,2}:\d{2})(?:\s*h\.?)?',clean(slot.text_content()))
+            if times:
+                a,b=(v.zfill(5) for v in times.groups())
+                if all(re.fullmatch(r'(?:[01]\d|2[0-3]):[0-5]\d',v) for v in (a,b)) and a<=b: found.append({'date':day,'time':a,'end_time':b})
+        sessions.extend(found or [{'date':day}])
+    unique={(v['date'],v.get('time',''),v.get('end_time','')):v for v in sessions}
+    return [unique[key] for key in sorted(unique)] if len({v['date'] for v in sessions})>=2 else []
+
 def enrich_uned(e,data):
     doc=parse_html(data)
     title=doc.xpath('//h2[@itemprop="name"]')
@@ -200,6 +229,9 @@ def enrich_uned(e,data):
     date_line=clean(dt[0].text or '')
     start,end=parse_uned_date(date_line)
     if start.isoformat()!=e['date'] or end.isoformat()!=e.get('end_date',e['date']): raise ValueError('detail date disagrees')
+    if end>start:
+        sessions=parse_uned_program(doc,start,end)
+        if sessions: e['sessions']=sessions
     modality=doc.xpath('//*[@itemprop="description" and starts-with(@content,"Actividad ")]/@content')
     if not modality: raise ValueError('missing detail modality')
     m=normalized(modality[0])
@@ -240,6 +272,10 @@ def merge(existing,incoming):
         elif out[idx].get('source_id') and out[idx].get('source_id')==e.get('source_id'):
             # Preserve optional data if the public detail did not include it today.
             old=out[idx]; new={**old,**{k:v for k,v in e.items() if v is not None}}
+            if (new.get('date'),new.get('end_date'))!=(old.get('date'),old.get('end_date')):
+                for field in ('sessions','schedule_note'):
+                    if field not in e: new.pop(field,None)
+            if e.get('sessions') and 'schedule_note' not in e: new.pop('schedule_note',None)
             # Keep curated photos and credit/permission together on subsequent imports.
             if old.get('image_path') or old.get('image_url'):
                 for field in ('image_path','image_url','image_credit','image_permission_url','image_alt','original_image_url'):
@@ -250,6 +286,11 @@ def merge(existing,incoming):
             if isinstance(old.get('title'),dict) and old['title'].get('gl')!=old['title'].get('es'): new['title']=old['title']
             if {k:v for k,v in new.items() if k!='verified_on'}!={k:v for k,v in old.items() if k!='verified_on'}:
                 out[idx]=new; updated+=1
+        if not out[idx].get('sessions') and e.get('sessions') and (out[idx].get('date'),out[idx].get('end_date'))==(e.get('date'),e.get('end_date')):
+            candidate={**out[idx],'sessions':e['sessions']}
+            candidate.pop('schedule_note',None)
+            if not validate([candidate]):
+                out[idx]=candidate; updated+=1
         if not (out[idx].get('image_path') or out[idx].get('image_url')) and e.get('image_url'):
             fields=('image_url','image_credit','image_permission_url','image_alt','original_image_url')
             candidate={**out[idx],**{k:e[k] for k in fields if k in e}}

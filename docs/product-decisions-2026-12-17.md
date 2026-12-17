@@ -5,6 +5,7 @@
 - Publicación automática con fecha, lugar y fuente verificables; no inventar datos ausentes.
 - Deduplicar conservando la información más completa y actualizar cambios; retirar actividades finalizadas o canceladas del listado público y conservar histórico interno.
 - Interfaz gallego/castellano, filtros, actividades gratuitas y de pago, inscripción externa.
+- Las actividades de varios días detallan las fechas y horas confirmadas en la ficha y en el calendario. Si solo hay un periodo, mostrarlo como tal.
 - Cada actividad tiene una miniatura; si cuenta con foto o cartel propio autorizado, siempre tiene prioridad, sin recortar y sin perderlo al reimportar. Si no hay autorización para insertar, ofrecer enlace a la imagen original.
 - Favoritos locales y acceso público sin registro obligatorio.
 - Formulario de organizadores con una única imagen opcional (cartel o foto), validación, control de spam y duplicados, enlace privado seguro de edición/cancelación.
