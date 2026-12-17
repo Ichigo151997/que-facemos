@@ -1,0 +1,17 @@
+{
+  "name": "Que Facemos?",
+  "region": "Provincia de Lugo",
+  "municipalities": 67,
+  "languages": [
+    "gl",
+    "es"
+  ],
+  "audiences": [
+    "adult",
+    "kids"
+  ],
+  "source_policy": "verified_only",
+  "revalidation_days": 30,
+  "publication": "pending",
+  "email_alerts": "not_configured"
+}
