@@ -118,6 +118,60 @@
       "integration_strategy": "crawl_article_links_extract_event_dates_and_venues",
       "publish_policy": "manual_verification_until_parser_tested",
       "notes": "Páxina accesible; contén noticias de programación, obradoiros, rutas e actividades; filtrar noticias sen eventos, datas pasadas e programas sen sesións concretas."
+    },
+    {
+      "name": "FADAS Lugo — Instagram",
+      "url": "https://www.instagram.com/fadaslugo/",
+      "type": "social",
+      "status": "candidate_pending_validation",
+      "integration_strategy": "review_public_posts_if_accessible",
+      "publish_policy": "manual_verification_until_parser_tested",
+      "notes": "Identificada en directorio o fuente pública; no se ha comprobado extracción automática de publicaciones."
+    },
+    {
+      "name": "Asociación Ludus Gallaeciae — Instagram",
+      "url": "https://www.instagram.com/ludusgallaeciae/",
+      "type": "social",
+      "status": "candidate_pending_validation",
+      "integration_strategy": "review_public_posts_if_accessible",
+      "publish_policy": "manual_verification_until_parser_tested",
+      "notes": "Identificada en directorio o fuente pública; no se ha comprobado extracción automática de publicaciones."
+    },
+    {
+      "name": "Bico de Leite — Instagram",
+      "url": "https://www.instagram.com/bicodeleite/",
+      "type": "social",
+      "status": "candidate_pending_validation",
+      "integration_strategy": "review_public_posts_if_accessible",
+      "publish_policy": "manual_verification_until_parser_tested",
+      "notes": "Identificada en directorio o fuente pública; no se ha comprobado extracción automática de publicaciones."
+    },
+    {
+      "name": "GDR Comarca de Lugo — Instagram",
+      "url": "https://www.instagram.com/gdrcomarcadelugo/",
+      "type": "social",
+      "status": "candidate_pending_validation",
+      "integration_strategy": "review_public_posts_if_accessible",
+      "publish_policy": "manual_verification_until_parser_tested",
+      "notes": "Identificada en directorio o fuente pública; no se ha comprobado extracción automática de publicaciones."
+    },
+    {
+      "name": "Asociaciones sociales Concello de Lugo",
+      "url": "https://concellodelugo.gal/es/general-temas/asociaciones-sociales",
+      "type": "html_news_listing",
+      "status": "candidate_pending_validation",
+      "integration_strategy": "review_public_articles",
+      "publish_policy": "manual_verification_until_parser_tested",
+      "notes": "Identificada en directorio o fuente pública; no se ha comprobado extracción automática de publicaciones."
+    },
+    {
+      "name": "Asociaciones culturales Lugo — directorio",
+      "url": "https://www.paxinasgalegas.es/grupos-y-asociaciones-culturales-lugo-2324ep_122ay.html",
+      "type": "directory",
+      "status": "candidate_pending_validation",
+      "integration_strategy": "discover_organizations_only",
+      "publish_policy": "manual_verification_until_parser_tested",
+      "notes": "Identificada en directorio o fuente pública; no se ha comprobado extracción automática de publicaciones."
     }
   ]
 }
