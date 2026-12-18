@@ -148,18 +148,38 @@ function originalPhoto(e){
  const remote=credited&&safeLink(e.image_permission_url)?safeLink(e.image_url):null;
  return credited?(local||remote):null;
 }
+function openPoster(src,title,trigger){
+ const dialog=document.createElement('dialog');
+ const close=document.createElement('button'), image=document.createElement('img'), zoom=document.createElement('button'), viewport=document.createElement('div');
+ const es=document.documentElement.lang==='es';
+ dialog.setAttribute('aria-label',title|| (es?'Imagen original':'Imaxe orixinal'));
+ dialog.style.cssText='width:min(96vw,1000px);max-width:96vw;max-height:94dvh;padding:12px;border:0;border-radius:12px;background:#202020;color:white;';
+ close.type=zoom.type='button';close.textContent=es?'Cerrar ×':'Pechar ×';zoom.textContent='Zoom +';
+ viewport.style.cssText='overflow:auto;max-height:78dvh;touch-action:pan-x pan-y pinch-zoom;';
+ image.alt=title;image.referrerPolicy='no-referrer';image.style.cssText='display:block;width:auto;height:auto;max-width:100%;max-height:76dvh;margin:auto;object-fit:contain;';
+ image.src=src;let enlarged=false;
+ zoom.onclick=()=>{enlarged=!enlarged;image.style.maxWidth=enlarged?'none':'100%';image.style.maxHeight=enlarged?'none':'76dvh';image.style.width=enlarged?'200%':'auto';zoom.textContent=enlarged?'Zoom −':'Zoom +';};
+ close.onclick=()=>dialog.close();dialog.addEventListener('click',ev=>{if(ev.target===dialog)dialog.close();});
+ dialog.addEventListener('close',()=>{dialog.remove();trigger.focus();},{once:true});
+ viewport.append(image);dialog.append(close,zoom,viewport);document.body.append(dialog);dialog.showModal();close.focus();
+}
 function cardPhoto(e){
  const figure=el('figure','card-photo'),img=el('img'),caption=el('figcaption',null,t('imageIllustrative'));
  const fallback=activityPhoto(e),specific=originalPhoto(e);
  img.alt=specific?(display(e.image_alt)||display(e.title)):'';
  img.loading='lazy';img.decoding='async';img.width=380;img.height=252;
  img.referrerPolicy='no-referrer';
- const useFallback=()=>{figure.classList.remove('original');img.alt='';caption.textContent=t('imageIllustrative');img.src=fallback};
+ const useFallback=()=>{figure.classList.remove('original');const button=figure.querySelector('button');if(button){button.replaceWith(img);}img.alt='';caption.textContent=t('imageIllustrative');img.src=fallback};
  if(specific){
    figure.classList.add('original');caption.textContent=e.image_credit;
    img.addEventListener('error',useFallback,{once:true});img.src=specific;
  }else useFallback();
- figure.append(img,caption);
+ if(specific){
+   const button=el('button');button.type='button';button.style.cssText='display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in;';
+   button.setAttribute('aria-label',(document.documentElement.lang==='es'?'Ampliar imagen original: ':'Ampliar imaxe orixinal: ')+display(e.title));
+   button.addEventListener('click',()=>openPoster(specific,display(e.title),button));
+   button.append(img);figure.append(button,caption);
+ }else figure.append(img,caption);
  return figure;
 }
 function card(e){
