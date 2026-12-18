@@ -548,6 +548,36 @@
   },
   {
     "title": {
+      "gl": "Pasarrúas de Tambukda & Escola",
+      "es": "Pasacalles de Tambukda & Escola"
+    },
+    "town": "Lugo",
+    "venue": "Praza Maior e Praza do Campo Castelo",
+    "date": "2026-12-18",
+    "time": "20:00",
+    "end_time": "21:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "organizer": "Tambukda & Escola",
+    "description": {
+      "gl": "Pasarrúas de percusión na Praza Maior e na Praza do Campo Castelo. Música ao vivo.",
+      "es": "Pasacalles de percusión en la Praza Maior y la Praza do Campo Castelo. Música en directo."
+    },
+    "source_url": "https://github.com/Ichigo151997/que-facemos/blob/main/images/events/pasacalles-tambukda-lugo-2026-12-18.webp",
+    "source_id": "manual:tambukda-pasacalles-lugo-2026-12-18",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "image_path": "images/events/pasacalles-tambukda-lugo-2026-12-18.webp",
+    "image_credit": "Cartel de Tambukda & Escola facilitado á axenda",
+    "image_alt": {
+      "gl": "Cartel do pasarrúas de Tambukda & Escola",
+      "es": "Cartel del pasacalles de Tambukda & Escola"
+    }
+  },
+  {
+    "title": {
       "gl": "Belén de cumio do Pico Tres Bispos",
       "es": "Belén de cumbre del Pico Tres Bispos"
     },
