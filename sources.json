@@ -328,6 +328,15 @@
       "priority": "high",
       "publish_policy": "manual_verification",
       "notes": "Lugo. Instagram https://www.instagram.com/oxeito.xabi/ e Facebook https://www.facebook.com/oxeito/. Revisar baile, canto, percusión, obradoiros e música en familia."
+    },
+    {
+      "name": "Asociación Cultural Chaíño",
+      "url": "https://lugoxa.com/",
+      "type": "local_press",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Castro de Rei. Buscar Asociación Chaíño e Chaiño en LugoXa/TerraChaXa; obradoiros de música, canto, pandeireta, baile e festivais. Convocatoria contrastada: https://lugoxa.com/news/a-asociacion-chaino-de-castro-de-rei-organiza-dous-obradoiros-de-musica-e-baile-tradicional-o-dia-12/142403/"
     }
   ],
   "discovery_strategy": {
