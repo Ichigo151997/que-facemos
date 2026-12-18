@@ -1826,6 +1826,19 @@
         "Familia"
       ],
       "status": "manual_review"
+    },
+    {
+      "name": "Asociación Cultural Chaíño",
+      "url": "https://lugoxa.com/news/a-asociacion-chaino-de-castro-de-rei-organiza-dous-obradoiros-de-musica-e-baile-tradicional-o-dia-12/142403/",
+      "kind": "association",
+      "area": "Castro de Rei",
+      "topics": [
+        "Obradoiros",
+        "Música",
+        "Baile",
+        "Cultura"
+      ],
+      "status": "manual_review"
     }
   ]
 }
