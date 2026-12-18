@@ -34,29 +34,33 @@ def main():
             else: route.fulfill(status=200,content_type='image/webp',body=(ROOT/'dist/images/activities/craft.webp').read_bytes())
         page.route('https://www.cultura.gal/**',route_image)
         page.clock.install(time=datetime(2026,12,17,12,0))
-        page.goto(url,wait_until='networkidle');page.wait_for_selector('#items article')
+        page.goto(url,wait_until='networkidle')
+        page.wait_for_selector('#homeView .home-stat')
+        assert page.locator('#homeStats .home-stat').count()==4
+        page.get_by_role('button',name='Calendario',exact=True).click()
+        page.wait_for_selector('#items article')
         print('Desktop:',page.title(),page.locator('#resultCount').inner_text(),page.locator('#sourceCount').inner_text(),flush=True)
         assert page.locator('#items article').count()>30
         # Every current and future card gets a local, loadable photo.
         page.locator('#allUpcoming').click()
         all_cards=page.locator('#items article').count()
-        assert page.locator('.card-photo img').count()==all_cards
-        thumbs=page.locator('.card-photo img').evaluate_all(
+        assert page.locator('#items .card-photo img').count()==all_cards
+        thumbs=page.locator('#items .card-photo img').evaluate_all(
             "(imgs) => [...new Set(imgs.map(img => img.getAttribute('src')))]"
         )
         assert len(thumbs)>=10,thumbs
         for thumb in thumbs:
             if thumb.startswith('./images/'): assert page.request.get(url+thumb[2:]).ok,thumb
             else: assert thumb in approved_urls,thumb
-        page.locator('.card-photo img').evaluate_all("(imgs) => imgs.forEach(img => img.loading='eager')")
-        page.wait_for_function("Array.from(document.querySelectorAll('.card-photo img')).every(img => img.complete && img.naturalWidth > 0)")
-        assert page.locator('.card-photo figcaption').first.inner_text()=='Imaxe ilustrativa · IA'
-        assert page.locator('.card-photo.original').count()>=1
-        assert page.locator('.card-photo.original figcaption').first.inner_text()=='Cultura de Galicia · Xunta de Galicia'
-        assert page.locator('.card-photo img[src="'+fail_url+'"]').count()==0
-        assert page.locator('a.original-link').count()>=2
+        page.locator('#items .card-photo img').evaluate_all("(imgs) => imgs.forEach(img => img.loading='eager')")
+        page.wait_for_function("Array.from(document.querySelectorAll('#items .card-photo img')).every(img => img.complete && img.naturalWidth > 0)")
+        assert page.locator('#items .card-photo figcaption').first.inner_text()=='Imaxe ilustrativa · IA'
+        assert page.locator('#items .card-photo.original').count()>=1
+        assert page.locator('#items .card-photo.original figcaption').first.inner_text()=='Cultura de Galicia · Xunta de Galicia'
+        assert page.locator('#items .card-photo img[src="'+fail_url+'"]').count()==0
+        assert page.locator('#items a.original-link').count()>=2
         print('Original image priority and automatic fallback: PASS',flush=True)
-        assert page.locator('.card-photo img').first.get_attribute('decoding')=='async'
+        assert page.locator('#items .card-photo img').first.get_attribute('decoding')=='async'
         print(f'Activity photos: {all_cards} cards, {len(thumbs)} distinct topics, every image decoded',flush=True)
         page.locator('#allUpcoming').click()
         assert 'decembro' in page.locator('#calendarTitle').text_content()
@@ -95,18 +99,22 @@ def main():
         page.reload(wait_until='networkidle');assert page.locator('html').get_attribute('lang')=='es'
         page.locator('#nextMonth').click();assert 'enero' in page.locator('#calendarTitle').inner_text().lower(),page.locator('#calendarTitle').inner_text()
         page.locator('#prevMonth').click();page.get_by_role('button',name='19 de diciembre de 2026:',exact=False).click();assert page.locator('#heading').inner_text().startswith('19')
-        page.locator('#sourceDetails summary').click();page.locator('#sourceType').select_option('private');assert page.locator('.source-item').count()==sum(s['kind']=='private' for s in directory)
+        page.get_by_role('button',name='Fuentes',exact=True).click();page.locator('#sourceDetails summary').click();page.locator('#sourceType').select_option('private');assert page.locator('.source-item').count()==sum(s['kind']=='private' for s in directory)
         page.locator('#sourceQuery').fill('ceramica');assert page.locator('.source-item').count()>1
+        page.get_by_role('button',name='Mi cuenta',exact=False).click()
+        assert page.locator('#accountForm').is_visible()
+        assert page.locator('#registerButton').is_visible()
+        page.locator('#closeAccount').click()
         assert not errors,errors
         print('Desktop: search, municipality, modality, calendar day/month, language persistence, source directory PASS',flush=True)
         mobile=b.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,device_scale_factor=1,timezone_id='Europe/Madrid')
         mobile.route('https://www.cultura.gal/**',route_image)
-        mobile.clock.install(time=datetime(2026,12,17,12,0));mobile.goto(url,wait_until='networkidle');mobile.wait_for_selector('.card')
+        mobile.clock.install(time=datetime(2026,12,17,12,0));mobile.goto(url,wait_until='networkidle');mobile.wait_for_selector('#homeView .home-stat');mobile.get_by_role('button',name='Calendario',exact=True).click();mobile.wait_for_selector('.card')
         assert mobile.evaluate('document.documentElement.scrollWidth===document.documentElement.clientWidth')
         if os.getenv('SMOKE_SCREENSHOTS'):mobile.screenshot(path='/tmp/qf-mobile.png',full_page=False)
-        mobile.locator('.card-photo img').first.scroll_into_view_if_needed()
-        mobile.wait_for_function("document.querySelector('.card-photo img').naturalWidth > 0")
-        assert mobile.locator('.card-photo').first.bounding_box()['height']==112
+        mobile.locator('#items .card-photo img').first.scroll_into_view_if_needed()
+        mobile.wait_for_function("document.querySelector('#items .card-photo img').naturalWidth > 0")
+        assert mobile.locator('#items .card-photo').first.bounding_box()['height']==112
         mobile.locator('#price').select_option('free');assert mobile.locator('.card').count()>0;assert all(i=='De balde' for i in mobile.locator('.card .price').all_inner_texts())
         print('Mobile 390px: no horizontal overflow; free-price filter PASS',flush=True)
         b.close()
