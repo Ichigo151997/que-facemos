@@ -309,6 +309,16 @@
       "notes": "La usuaria confirma que esta es la web correcta para Vida Láctea. Web comprobada; no hay aún eventos con fecha verificados ni importador activo.",
       "url": "https://www.lugopenfactory.com/es/home/",
       "priority": "high"
+    },
+    {
+      "name": "A Volta do Agro",
+      "url": "https://www.instagram.com/avoltadoagro/",
+      "type": "association_social_profile",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "integration_strategy": "review_course_announcements_and_one_off_workshops",
+      "publish_policy": "manual_verification",
+      "notes": "Lugo. Revisar cursos e obradoiros de música, baile e cultura tradicional; contrastar datas e matrícula. Facebook: https://www.facebook.com/a-volta-do-agro"
     }
   ],
   "discovery_strategy": {
