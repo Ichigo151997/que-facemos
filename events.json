@@ -990,6 +990,28 @@
     "organizer": "Concello de Lugo"
   },
   {
+    "title": {
+      "gl": "Benvida ao Apalpador",
+      "es": "Bienvenida al Apalpador"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "time": "16:30",
+    "venue": "Capela de Santa María",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://deputacionlugo.gal/gl/node/85394",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "organizer": "A Volta do Agro e outras asociacións culturais de Lugo",
+    "description": {
+      "gl": "Obradoiros infantís, pasarrúas, cantos de Nadal e música tradicional.",
+      "es": "Talleres infantiles, pasacalles, cantos navideños y música tradicional."
+    }
+  },
+  {
     "verified": true,
     "verified_on": "2026-12-18",
     "modality": "presencial",
