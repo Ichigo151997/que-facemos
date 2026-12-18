@@ -481,6 +481,15 @@
       "priority": "high",
       "publish_policy": "manual_verification",
       "notes": "Provincia de Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. Fonte federativa; localizar convocatorias propias."
+    },
+    {
+      "name": "Asociación Barrio de Paradai",
+      "url": "https://www.instagram.com/asociacionbarriodeparadai/",
+      "type": "association_social_profile",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Actividades veciñais e familiares en Lugo."
     }
   ],
   "discovery_strategy": {
