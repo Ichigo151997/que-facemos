@@ -24,8 +24,9 @@ const dateLabel=s=>{const d=parse(s);return `${d.getDate()} de ${months[lang][d.
 function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
 function safeLink(url){try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null}catch{return null}}
 const modes={presencial:'physical',online:'online',mixta:'mixed'};
+tr.gl.Libros='Libros e literatura';tr.es.Libros='Libros y literatura';
 tr.gl.Concertos='Concertos';tr.es.Concertos='Conciertos';
-const cats=['Concertos','Talleres','Ceramica','Artesania','Terapias','Cursos','Cultura','Natureza','Deporte','Familia','Gastronomia','Tecnoloxia','Outros'];
+const cats=['Concertos','Libros','Talleres','Ceramica','Artesania','Terapias','Cursos','Cultura','Natureza','Deporte','Familia','Gastronomia','Tecnoloxia','Outros'];
 const audiences=['adult','kids','family','youth','senior','all'];
 function setOptions(id,opts,empty){const e=$(id),current=e.value;e.replaceChildren(new Option(t(empty),''));opts.forEach(([val,label])=>e.add(new Option(label,val)));if([...e.options].some(o=>o.value===current))e.value=current}
 function setLabels(){
@@ -41,7 +42,7 @@ function filtered(){
  const q=norm($('q').value.trim()),town=$('town').value,cat=$('kind').value,age=$('audience').value,mode=$('modality').value,price=$('price').value,access=$('accessibility').value;
  const ageMatch=e=>!age||e.audience===age||e.audience==='all'||(age==='kids'&&e.audience==='family');
  const modeMatch=e=>!mode||e.modality===mode||e.modality==='mixta'&&['online','presencial'].includes(mode);
- return events.filter(e=>(!access||(access==='unknown'?!confirmedAccess(e).length:confirmedAccess(e).includes(access)))&&(!town||e.town===town)&&(!cat||e.category===cat||cat==='Concertos'&&/concerto|concierto|concert|orquestra|orquesta|gospel/.test(norm(display(e.title)))||cat==='Talleres'&&['Ceramica','Artesania'].includes(e.category))&&ageMatch(e)&&modeMatch(e)&&(!price||price==='free'&&e.price===0||price==='paid'&&typeof e.price==='number'&&e.price>0||price==='unknown'&&e.price==null)&&(!q||norm([e.title?.gl,e.title?.es,display(e.title),e.town,e.venue,e.organizer,display(e.description),t(e.category)].join(' ')).includes(q)));
+ return events.filter(e=>(!access||(access==='unknown'?!confirmedAccess(e).length:confirmedAccess(e).includes(access)))&&(!town||e.town===town)&&(!cat||e.category===cat||cat==='Concertos'&&/concerto|concierto|concert|orquestra|orquesta|gospel/.test(norm(display(e.title)))||cat==='Libros'&&/\b(libros?|lectura|literari[oa]s?|literatura|contacontos|cuentacuentos|escritura creativa|poesia)\b/.test(norm(display(e.title)))||cat==='Talleres'&&['Ceramica','Artesania'].includes(e.category))&&ageMatch(e)&&modeMatch(e)&&(!price||price==='free'&&e.price===0||price==='paid'&&typeof e.price==='number'&&e.price>0||price==='unknown'&&e.price==null)&&(!q||norm([e.title?.gl,e.title?.es,display(e.title),e.town,e.venue,e.organizer,display(e.description),t(e.category)].join(' ')).includes(q)));
 }
 // Ranges are shown once (start or first available day of month), never as invented daily sessions.
 function anchorDay(e,start,end){
@@ -135,7 +136,7 @@ const photoRules=[
  ['sport',/zumba|esgrima|silvestre|deportiv|\bfutbol\b|\bbaloncesto\b|\bcorrer\b/],
  ['craft',/exposicion|arte nas|debux|dibujo|postais|decoracion|recortes|musgo|castineiro|cousinas|tropa do nadal|casa vestida/],
 ];
-const categoryPhoto={Cultura:'theatre',Talleres:'craft',Ceramica:'pottery',Artesania:'craft',Terapias:'wellbeing',Cursos:'course',Natureza:'nature',Deporte:'sport',Familia:'family',Gastronomia:'food',Tecnoloxia:'technology',Outros:'course'};
+const categoryPhoto={Libros:'course',Cultura:'theatre',Talleres:'craft',Ceramica:'pottery',Artesania:'craft',Terapias:'wellbeing',Cursos:'course',Natureza:'nature',Deporte:'sport',Familia:'family',Gastronomia:'food',Tecnoloxia:'technology',Outros:'course'};
 function activityPhoto(e){
  const title=norm(typeof e.title==='object'&&e.title!==null?[e.title.gl,e.title.es].join(' '):e.title);
  const matched=photoRules.find(([,pattern])=>pattern.test(title));
