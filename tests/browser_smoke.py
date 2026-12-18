@@ -56,7 +56,9 @@ def main():
         page.wait_for_function("Array.from(document.querySelectorAll('#items .card-photo img')).every(img => img.complete && img.naturalWidth > 0)")
         assert page.locator('#items .card-photo figcaption').first.inner_text()=='Imaxe ilustrativa · IA'
         assert page.locator('#items .card-photo.original').count()>=1
-        assert page.locator('#items .card-photo.original figcaption').first.inner_text()=='Cultura de Galicia · Xunta de Galicia'
+        credits=[credit.strip() for credit in page.locator('#items .card-photo.original figcaption').all_inner_texts()]
+        assert credits and all(credits),f'Missing official image credits: {credits!r}'
+        assert 'Cultura de Galicia · Xunta de Galicia' in credits,f'Expected Xunta credit absent; actual credits: {credits!r}'
         assert page.locator('#items .card-photo img[src="'+fail_url+'"]').count()==0
         assert page.locator('#items a.original-link').count()>=2
         print('Original image priority and automatic fallback: PASS',flush=True)
