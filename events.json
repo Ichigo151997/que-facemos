@@ -536,7 +536,7 @@
     "category": "Cultura",
     "audience": "all",
     "modality": "presencial",
-    "price": "Gratis",
+    "price": 0,
     "organizer": "Tambukda & Escola",
     "description": {
       "gl": "Pasarrúas de percusión na Praza Maior e na Praza do Campo Castelo. Música ao vivo.",
