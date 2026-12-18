@@ -1,0 +1,24 @@
+name: Aviso de comprobación diaria
+on:
+  workflow_run:
+    workflows: ['Probas de importación e web']
+    types: [completed]
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: daily-check-alert
+jobs:
+  alert:
+    if: ${{ github.event.workflow_run.event == 'schedule' && github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.head_branch == 'main' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const title = 'Comprobación diaria: fallo de Que Facemos?';
+            const {owner, repo} = context.repo;
+            const issues = await github.paginate(github.rest.issues.listForRepo, {owner, repo, state: 'open'});
+            if (!issues.some(i => !i.pull_request && i.title === title)) {
+              await github.rest.issues.create({owner, repo, title, body: 'Revisar '+context.payload.workflow_run.html_url});
+            }
