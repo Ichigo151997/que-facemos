@@ -194,6 +194,23 @@
   },
   {
     "title": {
+      "gl": "Concerto de Nadal da Xove Orquestra Terra Nova",
+      "es": "Concierto de Navidad de la Xove Orquestra Terra Nova"
+    },
+    "town": "Ribadeo",
+    "date": "2026-12-18",
+    "venue": "Igrexa parroquial",
+    "category": "Cultura",
+    "audience": "all",
+    "source_url": "https://www.ribadeo.gal/novas-de-ribadeo/",
+    "price": 0,
+    "organizer": "Concello de Ribadeo",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-18"
+  },
+  {
+    "title": {
       "gl": "Contenidos y prácticas para la Antropología Social en otras aulas",
       "es": "Contenidos y prácticas para la Antropología Social en otras aulas"
     },
@@ -364,6 +381,30 @@
   },
   {
     "title": {
+      "gl": "Mercado de artesanía de Nadal",
+      "es": "Mercado de artesanía de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-18",
+    "venue": "Praza San Marcos",
+    "category": "Cultura",
+    "audience": "all",
+    "source_url": "https://xuventude.xunta.gal/es/node/4660",
+    "price": null,
+    "organizer": "Deputación de Lugo",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "time": "11:00",
+    "end_date": "2027-01-05",
+    "date_type": "range",
+    "schedule_note": {
+      "gl": "11–14 e 17–21 h; 24 e 31 só de mañá; pechado 25/12 e 1/1.",
+      "es": "11–14 y 17–21 h; 24 y 31 solo de mañana; cerrado 25/12 y 1/1."
+    }
+  },
+  {
+    "title": {
       "gl": "Encuentro profesional de escritores y agentes del sector editorial: creación, edición y retos del oficio",
       "es": "Encuentro profesional de escritores y agentes del sector editorial: creación, edición y retos del oficio"
     },
@@ -447,47 +488,6 @@
   },
   {
     "title": {
-      "gl": "Festival do Conservatorio Municipal",
-      "es": "Festival del Conservatorio Municipal"
-    },
-    "town": "Monforte de Lemos",
-    "date": "2026-12-18",
-    "venue": "Edificio Multiusos",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
-    "verified": true,
-    "verified_on": "2026-12-17",
-    "time": "20:00",
-    "organizer": "Concello de Monforte de Lemos"
-  },
-  {
-    "title": {
-      "gl": "Presentación do libro: Eres sombra",
-      "es": "Presentación do libro: Eres sombra"
-    },
-    "town": "Lugo",
-    "venue": "Biblioteca Pública de Lugo",
-    "date": "2026-12-18",
-    "source_url": "https://www.cultura.gal/gl/evento/129417/22/157727",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "verified": true,
-    "verified_on": "2026-12-17",
-    "organizer": "Cultura de Galicia",
-    "source_id": "cultura:157727",
-    "time": "20:00",
-    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/11zon_eres_sombra_web.jpg",
-    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/11zon_eres_sombra_web.jpg",
-    "image_credit": "Cultura de Galicia · Xunta de Galicia",
-    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
-  },
-  {
-    "title": {
       "gl": "Concerto Solsticio de inverno de SOAN",
       "es": "Concierto Solsticio de invierno de SOAN"
     },
@@ -507,44 +507,21 @@
   },
   {
     "title": {
-      "gl": "Concerto de Nadal da Xove Orquestra Terra Nova",
-      "es": "Concierto de Navidad de la Xove Orquestra Terra Nova"
+      "gl": "Festival do Conservatorio Municipal",
+      "es": "Festival del Conservatorio Municipal"
     },
-    "town": "Ribadeo",
+    "town": "Monforte de Lemos",
     "date": "2026-12-18",
-    "venue": "Igrexa parroquial",
+    "venue": "Edificio Multiusos",
     "category": "Cultura",
     "audience": "all",
-    "source_url": "https://www.ribadeo.gal/novas-de-ribadeo/",
-    "price": 0,
-    "organizer": "Concello de Ribadeo",
     "modality": "presencial",
-    "verified": true,
-    "verified_on": "2026-12-18"
-  },
-  {
-    "title": {
-      "gl": "Mercado de artesanía de Nadal",
-      "es": "Mercado de artesanía de Navidad"
-    },
-    "town": "Lugo",
-    "date": "2026-12-18",
-    "venue": "Praza San Marcos",
-    "category": "Cultura",
-    "audience": "all",
-    "source_url": "https://xuventude.xunta.gal/es/node/4660",
     "price": null,
-    "organizer": "Deputación de Lugo",
-    "modality": "presencial",
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
     "verified": true,
-    "verified_on": "2026-12-18",
-    "time": "11:00",
-    "end_date": "2027-01-05",
-    "date_type": "range",
-    "schedule_note": {
-      "gl": "11–14 e 17–21 h; 24 e 31 só de mañá; pechado 25/12 e 1/1.",
-      "es": "11–14 y 17–21 h; 24 y 31 solo de mañana; cerrado 25/12 y 1/1."
-    }
+    "verified_on": "2026-12-17",
+    "time": "20:00",
+    "organizer": "Concello de Monforte de Lemos"
   },
   {
     "title": {
@@ -575,6 +552,29 @@
       "gl": "Cartel do pasarrúas de Tambukda & Escola",
       "es": "Cartel del pasacalles de Tambukda & Escola"
     }
+  },
+  {
+    "title": {
+      "gl": "Presentación do libro: Eres sombra",
+      "es": "Presentación do libro: Eres sombra"
+    },
+    "town": "Lugo",
+    "venue": "Biblioteca Pública de Lugo",
+    "date": "2026-12-18",
+    "source_url": "https://www.cultura.gal/gl/evento/129417/22/157727",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Cultura de Galicia",
+    "source_id": "cultura:157727",
+    "time": "20:00",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/11zon_eres_sombra_web.jpg",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/11zon_eres_sombra_web.jpg",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
   },
   {
     "title": {
@@ -638,6 +638,24 @@
     "time": "11:00",
     "end_time": "13:00",
     "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro contra a desinformación",
+      "es": "Taller contra la desinformación"
+    },
+    "town": "Lugo",
+    "date": "2026-12-19",
+    "venue": "Pazo de San Marcos, salón de actos",
+    "category": "Talleres",
+    "audience": "adult",
+    "source_url": "https://www.deputacionlugo.gal/es/node/85410",
+    "price": 0,
+    "organizer": "Deputación de Lugo e Colexio Profesional de Xornalistas de Galicia",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "time": "11:00"
   },
   {
     "title": {
@@ -855,24 +873,6 @@
   },
   {
     "title": {
-      "gl": "Obradoiro contra a desinformación",
-      "es": "Taller contra la desinformación"
-    },
-    "town": "Lugo",
-    "date": "2026-12-19",
-    "venue": "Pazo de San Marcos, salón de actos",
-    "category": "Talleres",
-    "audience": "adult",
-    "source_url": "https://www.deputacionlugo.gal/es/node/85410",
-    "price": 0,
-    "organizer": "Deputación de Lugo e Colexio Profesional de Xornalistas de Galicia",
-    "modality": "presencial",
-    "verified": true,
-    "verified_on": "2026-12-18",
-    "time": "11:00"
-  },
-  {
-    "title": {
       "gl": "Mercado de Nadal",
       "es": "Mercado de Navidad"
     },
@@ -935,6 +935,28 @@
   },
   {
     "title": {
+      "gl": "Benvida ao Apalpador",
+      "es": "Bienvenida al Apalpador"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "time": "16:30",
+    "venue": "Capela de Santa María",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://deputacionlugo.gal/gl/node/85394",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "organizer": "A Volta do Agro e outras asociacións culturais de Lugo",
+    "description": {
+      "gl": "Obradoiros infantís, pasarrúas, cantos de Nadal e música tradicional.",
+      "es": "Talleres infantiles, pasacalles, cantos navideños y música tradicional."
+    }
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -952,24 +974,6 @@
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
     "registration_url": "https://xuvenlugo.com/",
     "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
-  },
-  {
-    "title": {
-      "gl": "Xove Orquestra Terra Nova",
-      "es": "Xove Orquesta Tierra Nueva"
-    },
-    "town": "Monforte de Lemos",
-    "date": "2026-12-20",
-    "venue": "Edificio Multiusos",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
-    "verified": true,
-    "verified_on": "2026-12-17",
-    "time": "19:30",
-    "organizer": "Concello de Monforte de Lemos"
   },
   {
     "title": {
@@ -991,25 +995,21 @@
   },
   {
     "title": {
-      "gl": "Benvida ao Apalpador",
-      "es": "Bienvenida al Apalpador"
+      "gl": "Xove Orquestra Terra Nova",
+      "es": "Xove Orquesta Tierra Nueva"
     },
-    "town": "Lugo",
+    "town": "Monforte de Lemos",
     "date": "2026-12-20",
-    "time": "16:30",
-    "venue": "Capela de Santa María",
+    "venue": "Edificio Multiusos",
     "category": "Cultura",
     "audience": "all",
     "modality": "presencial",
     "price": null,
-    "source_url": "https://deputacionlugo.gal/gl/node/85394",
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
     "verified": true,
-    "verified_on": "2026-12-18",
-    "organizer": "A Volta do Agro e outras asociacións culturais de Lugo",
-    "description": {
-      "gl": "Obradoiros infantís, pasarrúas, cantos de Nadal e música tradicional.",
-      "es": "Talleres infantiles, pasacalles, cantos navideños y música tradicional."
-    }
+    "verified_on": "2026-12-17",
+    "time": "19:30",
+    "organizer": "Concello de Monforte de Lemos"
   },
   {
     "verified": true,
@@ -1264,6 +1264,24 @@
   },
   {
     "title": {
+      "gl": "Pumuky",
+      "es": "Pumuky"
+    },
+    "town": "Chantada",
+    "date": "2026-12-22",
+    "venue": "Auditorio Municipal",
+    "category": "Familia",
+    "audience": "family",
+    "source_url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
+    "price": null,
+    "organizer": "Concello de Chantada",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "time": "19:00"
+  },
+  {
+    "title": {
       "gl": "Concerto de Nadal: Panxoliñas",
       "es": "Concerto de Nadal: Panxoliñas"
     },
@@ -1276,10 +1294,14 @@
     "modality": "presencial",
     "price": null,
     "verified": true,
-    "verified_on": "2026-12-17",
+    "verified_on": "2026-12-18",
     "organizer": "Cultura de Galicia",
     "source_id": "cultura:157751",
-    "time": "20:00"
+    "time": "20:00",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/cartel_orfeon_lucense_web_1.jpg",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/cartel_orfeon_lucense_web_1.jpg",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
   },
   {
     "title": {
@@ -1291,14 +1313,18 @@
     "time": "20:30",
     "venue": "Auditorio Fuxan os Ventos",
     "category": "Cultura",
-    "audience": "adult",
+    "audience": "all",
     "source_url": "https://www.cultura.gal/gl/evento/128888/13/157338",
     "verified": true,
-    "verified_on": "2026-12-17",
+    "verified_on": "2026-12-18",
     "modality": "presencial",
     "price": null,
     "source_id": "cultura:157338",
-    "original_image_url": "https://www.cultura.gal/gl/evento/128888/13/157338"
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/nacernadoson_2026_600x400.jpg",
+    "organizer": "Cultura de Galicia",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/nacernadoson_2026_600x400.jpg",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
   },
   {
     "title": {
@@ -1317,24 +1343,6 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo"
-  },
-  {
-    "title": {
-      "gl": "Pumuky",
-      "es": "Pumuky"
-    },
-    "town": "Chantada",
-    "date": "2026-12-22",
-    "venue": "Auditorio Municipal",
-    "category": "Familia",
-    "audience": "family",
-    "source_url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
-    "price": null,
-    "organizer": "Concello de Chantada",
-    "modality": "presencial",
-    "verified": true,
-    "verified_on": "2026-12-18",
-    "time": "19:00"
   },
   {
     "title": {
@@ -1447,6 +1455,24 @@
   },
   {
     "title": {
+      "gl": "A toda cor: A tropa do Nadal",
+      "es": "A toda cor: A tropa do Nadal"
+    },
+    "town": "Lugo",
+    "venue": "O Vello Cárcere",
+    "date": "2026-12-23",
+    "time": "17:30",
+    "category": "Artesania",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://mapas.lugo.gal/gl/nadal-2026/resource/obradoiros-e-contos-de-nadal-no-vello-carcere",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "O Vello Cárcere"
+  },
+  {
+    "title": {
       "gl": "A tropa do Nadal",
       "es": "A tropa do Nadal"
     },
@@ -1470,21 +1496,26 @@
   },
   {
     "title": {
-      "gl": "A toda cor: A tropa do Nadal",
-      "es": "A toda cor: A tropa do Nadal"
+      "gl": "Entre bechos anda o conto",
+      "es": "Entre bechos anda o conto"
     },
-    "town": "Lugo",
-    "venue": "O Vello Cárcere",
+    "town": "Sober",
+    "venue": "Centro Sociocultural",
     "date": "2026-12-23",
-    "time": "17:30",
-    "category": "Artesania",
-    "audience": "kids",
+    "source_url": "https://www.cultura.gal/gl/evento/129652/13/157975",
+    "category": "Cultura",
+    "audience": "all",
     "modality": "presencial",
-    "price": 0,
-    "source_url": "https://mapas.lugo.gal/gl/nadal-2026/resource/obradoiros-e-contos-de-nadal-no-vello-carcere",
+    "price": null,
     "verified": true,
-    "verified_on": "2026-12-17",
-    "organizer": "O Vello Cárcere"
+    "verified_on": "2026-12-18",
+    "organizer": "Cultura de Galicia",
+    "source_id": "cultura:157975",
+    "time": "18:00",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/tone-martinez-600x400.png",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/tone-martinez-600x400.png",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
   },
   {
     "title": {
@@ -1627,6 +1658,25 @@
   },
   {
     "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2026-12-26",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
       "gl": "O castiñeiro do Apalpador",
       "es": "O castiñeiro do Apalpador"
     },
@@ -1665,25 +1715,6 @@
     "verified_on": "2026-12-17",
     "time": "11:00",
     "end_time": "13:00",
-    "organizer": "Concello de Lugo"
-  },
-  {
-    "title": {
-      "gl": "Os libros fuxitivos",
-      "es": "Los libros fugitivos"
-    },
-    "date": "2026-12-26",
-    "time": "11:00",
-    "end_time": "14:00",
-    "town": "Lugo",
-    "venue": "Carpa da Horta do Seminario",
-    "category": "Familia",
-    "audience": "kids",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
-    "verified": true,
-    "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo"
   },
   {
@@ -1750,24 +1781,6 @@
   },
   {
     "title": {
-      "gl": "Cool Flanders",
-      "es": "Cool Flanders"
-    },
-    "town": "Monforte de Lemos",
-    "date": "2026-12-26",
-    "venue": "Rúa Cardenal",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
-    "verified": true,
-    "verified_on": "2026-12-17",
-    "time": "20:30",
-    "organizer": "Concello de Monforte de Lemos"
-  },
-  {
-    "title": {
       "gl": "Concerto de Xabier Díaz & Adufeiras de Salitre",
       "es": "Concierto de Xabier Díaz & Adufeiras de Salitre"
     },
@@ -1786,6 +1799,24 @@
   },
   {
     "title": {
+      "gl": "Cool Flanders",
+      "es": "Cool Flanders"
+    },
+    "town": "Monforte de Lemos",
+    "date": "2026-12-26",
+    "venue": "Rúa Cardenal",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.monfortedelemos.es/es/noticias/2026/musica-teatro-magia-y-fantasia-protagonizan-amplio-programa-actividades-organizado-por-ayuntamiento-monforte-para-disfrutar-de-la-navidad",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "time": "20:30",
+    "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
       "gl": "Escape room de Nadal",
       "es": "Escape room de Navidad"
     },
@@ -1801,6 +1832,25 @@
     "verified_on": "2026-12-17",
     "registration_url": "https://xuventudelugo.gal/",
     "organizer": "Xuventude Lugo"
+  },
+  {
+    "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2026-12-27",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
   },
   {
     "title": {
@@ -1824,25 +1874,6 @@
     "time": "11:00",
     "end_time": "12:30",
     "organizer": "O Vello Cárcere"
-  },
-  {
-    "title": {
-      "gl": "Os libros fuxitivos",
-      "es": "Los libros fugitivos"
-    },
-    "date": "2026-12-27",
-    "time": "11:00",
-    "end_time": "14:00",
-    "town": "Lugo",
-    "venue": "Carpa da Horta do Seminario",
-    "category": "Familia",
-    "audience": "kids",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
-    "verified": true,
-    "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
   },
   {
     "title": {
@@ -2118,6 +2149,24 @@
   },
   {
     "title": {
+      "gl": "SantaClaus & Cia",
+      "es": "SantaClaus & Cia"
+    },
+    "town": "Chantada",
+    "date": "2026-12-29",
+    "venue": "Auditorio Municipal",
+    "category": "Familia",
+    "audience": "family",
+    "source_url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
+    "price": null,
+    "organizer": "Concello de Chantada",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "time": "19:00"
+  },
+  {
+    "title": {
       "gl": "Concerto lírico",
       "es": "Concierto lírico"
     },
@@ -2151,24 +2200,6 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo"
-  },
-  {
-    "title": {
-      "gl": "SantaClaus & Cia",
-      "es": "SantaClaus & Cia"
-    },
-    "town": "Chantada",
-    "date": "2026-12-29",
-    "venue": "Auditorio Municipal",
-    "category": "Familia",
-    "audience": "family",
-    "source_url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
-    "price": null,
-    "organizer": "Concello de Chantada",
-    "modality": "presencial",
-    "verified": true,
-    "verified_on": "2026-12-18",
-    "time": "19:00"
   },
   {
     "title": {
@@ -2403,6 +2434,25 @@
   },
   {
     "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2027-01-02",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
       "gl": "Os Bolechas van á cabalgata dos Reis Magos",
       "es": "Os Bolechas van á cabalgata dos Reis Magos"
     },
@@ -2423,25 +2473,6 @@
     "time": "11:00",
     "end_time": "12:30",
     "organizer": "O Vello Cárcere"
-  },
-  {
-    "title": {
-      "gl": "Os libros fuxitivos",
-      "es": "Los libros fugitivos"
-    },
-    "date": "2027-01-02",
-    "time": "11:00",
-    "end_time": "14:00",
-    "town": "Lugo",
-    "venue": "Carpa da Horta do Seminario",
-    "category": "Familia",
-    "audience": "kids",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
-    "verified": true,
-    "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
   },
   {
     "title": {
@@ -2543,6 +2574,25 @@
   },
   {
     "title": {
+      "gl": "Os libros fuxitivos",
+      "es": "Los libros fugitivos"
+    },
+    "date": "2027-01-03",
+    "time": "11:00",
+    "end_time": "14:00",
+    "town": "Lugo",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
+    "verified": true,
+    "verified_on": "2026-12-17",
+    "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
       "gl": "Cousiñas xeitosas: Nadal!",
       "es": "Manualidades: ¡Navidad!"
     },
@@ -2563,25 +2613,6 @@
     "time": "11:00",
     "end_time": "12:30",
     "organizer": "O Vello Cárcere"
-  },
-  {
-    "title": {
-      "gl": "Os libros fuxitivos",
-      "es": "Los libros fugitivos"
-    },
-    "date": "2027-01-03",
-    "time": "11:00",
-    "end_time": "14:00",
-    "town": "Lugo",
-    "venue": "Carpa da Horta do Seminario",
-    "category": "Familia",
-    "audience": "kids",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
-    "verified": true,
-    "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
   },
   {
     "title": {
@@ -3155,6 +3186,46 @@
   },
   {
     "title": {
+      "gl": "Club de Lectura antropológica 2026-2027",
+      "es": "Club de Lectura antropológica 2026-2027"
+    },
+    "town": "Online",
+    "venue": "UNED Cádiz",
+    "date": "2027-01-13",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56157",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 15.0,
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "organizer": "UNED Cádiz",
+    "source_id": "uned:56157",
+    "end_date": "2027-04-21",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-13",
+        "time": "18:45",
+        "end_time": "20:15"
+      },
+      {
+        "date": "2027-03-03",
+        "time": "18:45",
+        "end_time": "20:15"
+      },
+      {
+        "date": "2027-04-21",
+        "time": "18:45",
+        "end_time": "20:15"
+      }
+    ],
+    "time": "18:45",
+    "end_time": "20:15",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56157"
+  },
+  {
+    "title": {
       "gl": "XVII Noites de Retranca",
       "es": "XVII Noites de Retranca"
     },
@@ -3281,6 +3352,81 @@
   },
   {
     "title": {
+      "gl": "Dialogando con los filósofos del Medievo y del Renacimiento. Lecturas filosóficas escogidas. II Parte. ( 3.ª edición)",
+      "es": "Dialogando con los filósofos del Medievo y del Renacimiento. Lecturas filosóficas escogidas. II Parte. ( 3.ª edición)"
+    },
+    "town": "Online",
+    "venue": "UNED Cantabria",
+    "date": "2027-02-15",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56395",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "organizer": "UNED Cantabria",
+    "source_id": "uned:56395",
+    "end_date": "2027-04-26",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-15",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-03-08",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-03-15",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-03-22",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-04-05",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-04-12",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-04-19",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-04-26",
+        "time": "10:00",
+        "end_time": "12:00"
+      }
+    ],
+    "time": "10:00",
+    "end_time": "12:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56395"
+  },
+  {
+    "title": {
       "gl": "Síndrome del cuidador",
       "es": "Síndrome del cuidador"
     },
@@ -3397,6 +3543,271 @@
   },
   {
     "title": {
+      "gl": "Educación financiera: herramientas prácticas para la vida real",
+      "es": "Educación financiera: herramientas prácticas para la vida real"
+    },
+    "town": "Online",
+    "venue": "UNED Calatayud",
+    "date": "2027-02-25",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55237",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "organizer": "UNED Calatayud",
+    "source_id": "uned:55237",
+    "end_date": "2027-02-26",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-25",
+        "time": "16:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-26",
+        "time": "16:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "16:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55237"
+  },
+  {
+    "title": {
+      "gl": "Historia del Arte Antiguo",
+      "es": "Historia del Arte Antiguo"
+    },
+    "town": "Online",
+    "venue": "UNED Cantabria",
+    "date": "2027-03-02",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54843",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "organizer": "UNED Cantabria",
+    "source_id": "uned:54843",
+    "end_date": "2027-04-20",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-03-02",
+        "time": "09:30",
+        "end_time": "11:00"
+      },
+      {
+        "date": "2027-03-04",
+        "time": "09:30",
+        "end_time": "11:00"
+      },
+      {
+        "date": "2027-03-09",
+        "time": "09:30",
+        "end_time": "11:00"
+      },
+      {
+        "date": "2027-03-11",
+        "time": "09:30",
+        "end_time": "11:00"
+      },
+      {
+        "date": "2027-03-16",
+        "time": "09:30",
+        "end_time": "11:00"
+      },
+      {
+        "date": "2027-03-18",
+        "time": "09:30",
+        "end_time": "11:00"
+      },
+      {
+        "date": "2027-03-23",
+        "time": "09:30",
+        "end_time": "11:00"
+      },
+      {
+        "date": "2027-04-06",
+        "time": "09:30",
+        "end_time": "11:00"
+      },
+      {
+        "date": "2027-04-08",
+        "time": "09:30",
+        "end_time": "11:00"
+      },
+      {
+        "date": "2027-04-13",
+        "time": "09:30",
+        "end_time": "11:00"
+      },
+      {
+        "date": "2027-04-15",
+        "time": "09:30",
+        "end_time": "11:00"
+      },
+      {
+        "date": "2027-04-20",
+        "time": "09:30",
+        "end_time": "11:00"
+      }
+    ],
+    "time": "09:30",
+    "end_time": "11:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54843"
+  },
+  {
+    "title": {
+      "gl": "Mitología Grecorromana",
+      "es": "Mitología Grecorromana"
+    },
+    "town": "Online",
+    "venue": "UNED Cantabria",
+    "date": "2027-03-02",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54801",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "organizer": "UNED Cantabria",
+    "source_id": "uned:54801",
+    "end_date": "2027-04-20",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-03-02",
+        "time": "12:00",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-03-04",
+        "time": "12:00",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-03-09",
+        "time": "12:00",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-03-11",
+        "time": "12:00",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-03-16",
+        "time": "12:00",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-03-18",
+        "time": "12:00",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-03-23",
+        "time": "12:00",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-04-06",
+        "time": "12:00",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-04-08",
+        "time": "12:00",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-04-13",
+        "time": "12:00",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-04-15",
+        "time": "12:00",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-04-20",
+        "time": "12:00",
+        "end_time": "13:30"
+      }
+    ],
+    "time": "12:00",
+    "end_time": "13:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54801"
+  },
+  {
+    "title": {
+      "gl": "Historia y civilización del antiguo Egipto (2ª edición)",
+      "es": "Historia y civilización del antiguo Egipto (2ª edición)"
+    },
+    "town": "Online",
+    "venue": "UNED Cantabria",
+    "date": "2027-03-03",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56381",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 35.0,
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "organizer": "UNED Cantabria",
+    "source_id": "uned:56381",
+    "end_date": "2027-03-17",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-03-03",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-03-05",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-03-08",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-03-10",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-03-12",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-03-15",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-03-17",
+        "time": "10:00",
+        "end_time": "12:00"
+      }
+    ],
+    "time": "10:00",
+    "end_time": "12:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56381"
+  },
+  {
+    "title": {
       "gl": "Cada alumno una respuesta: estrategias y recursos para la respuesta educativa al alumnado con Necesidades Educativas Especiales.",
       "es": "Cada alumno una respuesta: estrategias y recursos para la respuesta educativa al alumnado con Necesidades Educativas Especiales."
     },
@@ -3484,5 +3895,114 @@
         "end_time": "20:30"
       }
     ]
+  },
+  {
+    "title": {
+      "gl": "Presentación del libro “Tres filósofas ante el nazismo. Edith Stein. Simone Weil. Hannah Arendt” (2ª. edición)",
+      "es": "Presentación del libro “Tres filósofas ante el nazismo. Edith Stein. Simone Weil. Hannah Arendt” (2ª. edición)"
+    },
+    "town": "Online",
+    "venue": "UNED Cantabria",
+    "date": "2027-03-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56839",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "organizer": "UNED Cantabria",
+    "source_id": "uned:56839",
+    "time": "19:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56839"
+  },
+  {
+    "title": {
+      "gl": "Activación de la claridad mental para mejorar la atención y la concentración",
+      "es": "Activación de la claridad mental para mejorar la atención y la concentración"
+    },
+    "town": "Online",
+    "venue": "UNED Cantabria",
+    "date": "2027-04-06",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56821",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 30.0,
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "organizer": "UNED Cantabria",
+    "source_id": "uned:56821",
+    "end_date": "2027-04-27",
+    "date_type": "range",
+    "time": "10:00",
+    "end_time": "12:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56821"
+  },
+  {
+    "title": {
+      "gl": "La música clásica a través del tiempo. Desde los orígenes hasta la actualidad",
+      "es": "La música clásica a través del tiempo. Desde los orígenes hasta la actualidad"
+    },
+    "town": "Online",
+    "venue": "UNED Cantabria",
+    "date": "2027-04-12",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56939",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 35.0,
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "organizer": "UNED Cantabria",
+    "source_id": "uned:56939",
+    "end_date": "2027-04-22",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-04-12",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-04-13",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-04-14",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-04-15",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-04-19",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-04-20",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-04-21",
+        "time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-04-22",
+        "time": "10:00",
+        "end_time": "12:00"
+      }
+    ],
+    "time": "10:00",
+    "end_time": "12:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56939"
   }
 ]

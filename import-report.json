@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "results": [
     {
       "name": "Cultura de Galicia — RSS axenda",
       "url": "https://www.cultura.gal/gl/rssaxenda",
       "status": "ok",
-      "verified": 4,
+      "verified": 5,
       "review": 0,
       "review_examples": []
     },
@@ -13,32 +13,26 @@
       "name": "UNED — índice oficial de actividades",
       "url": "https://extension.uned.es/indice",
       "status": "partial",
-      "verified": 22,
-      "review": 3,
+      "verified": 23,
+      "review": 2,
       "review_examples": [
         {
-          "title": "Encuentro de auditores del SGICG-CA- Acciones de transmisión del conocimiento (2026)",
-          "url": "https://extension.uned.es/actividad/idactividad/57365",
+          "title": "Estadística para comprender e interpretar datos",
+          "url": "https://extension.uned.es/actividad/idactividad/56585",
           "status": "pending_review",
           "reason": "public registration link not found; access not confirmed"
         },
         {
-          "title": "Jornadas “Cómo afrontar los Exámenes en UNED Pamplona. Un reto al alcance de todo el alumnado ” (2026-2027) Grados",
-          "url": "https://extension.uned.es/actividad/idactividad/56629",
-          "status": "pending_review",
-          "reason": "public registration link not found; access not confirmed"
-        },
-        {
-          "title": "Jornadas “Cómo afrontar los Exámenes en UNED Pamplona. Un reto al alcance de todo el alumnado” (2026-2027) ACCESO",
-          "url": "https://extension.uned.es/actividad/idactividad/56627",
+          "title": "IV GALA PREMIOS MUNDO EDUSO – UNED PONFERRADA – TASOCTUR 2026",
+          "url": "https://extension.uned.es/actividad/idactividad/55373",
           "status": "pending_review",
           "reason": "public registration link not found; access not confirmed"
         }
       ]
     }
   ],
-  "added": 23,
-  "updated": 3,
-  "total": 91,
+  "added": 10,
+  "updated": 2,
+  "total": 160,
   "validation_errors": []
 }
