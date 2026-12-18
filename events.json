@@ -804,6 +804,27 @@
     "organizer": "Concello de Monforte de Lemos"
   },
   {
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "modality": "presencial",
+    "price": null,
+    "category": "Gastronomia",
+    "title": {
+      "gl": "Obradoiro de doces de xenxibre",
+      "es": "Taller de dulces de jengibre"
+    },
+    "town": "Lugo",
+    "venue": "Barrio da Milagrosa",
+    "date": "2026-12-20",
+    "audience": "all",
+    "organizer": "Asociación de Empresarios e Comerciantes da Milagrosa",
+    "source_url": "https://deputacionlugo.gal/es/node/85373",
+    "description": {
+      "gl": "Actividade interxeracional de repostería. Consultar horario e prazas coa entidade.",
+      "es": "Actividad intergeneracional de repostería. Consultar horario y plazas con la entidad."
+    }
+  },
+  {
     "title": {
       "gl": "Obradoiro: Centros de mesa suspendidos con musgo",
       "es": "Taller: Centros de mesa suspendidos con musgo"
@@ -878,6 +899,27 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo"
+  },
+  {
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "modality": "presencial",
+    "price": null,
+    "category": "Gastronomia",
+    "title": {
+      "gl": "Obradoiro de repostería de Nadal",
+      "es": "Taller de repostería navideña"
+    },
+    "town": "Lugo",
+    "venue": "Barrio da Milagrosa",
+    "date": "2026-12-21",
+    "audience": "all",
+    "organizer": "Asociación de Empresarios e Comerciantes da Milagrosa",
+    "source_url": "https://deputacionlugo.gal/es/node/85373",
+    "description": {
+      "gl": "Elaboración de minipanettones, roscóns e galletas. Consultar horario e prazas.",
+      "es": "Elaboración de minipanettones, roscones y galletas. Consultar horario y plazas."
+    }
   },
   {
     "title": {
@@ -1710,6 +1752,46 @@
     "verified_on": "2026-12-17",
     "time": "18:00",
     "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "modality": "presencial",
+    "price": 0,
+    "category": "Talleres",
+    "title": {
+      "gl": "Xogos e cantos de Nadal",
+      "es": "Juegos y cantos de Navidad"
+    },
+    "town": "Becerreá",
+    "venue": "Centro social de Becerreá",
+    "date": "2026-12-28",
+    "end_date": "2026-12-30",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-28",
+        "time": "10:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "10:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "10:00",
+        "end_time": "14:00"
+      }
+    ],
+    "audience": "kids",
+    "organizer": "Deputación de Lugo",
+    "source_url": "https://deputacionlugo.gal/es/node/85067",
+    "description": {
+      "gl": "Actividade infantil da Reserva da Biosfera Ancares Lucenses. 15 prazas ofertadas; consultar dispoñibilidade no 982 227 813.",
+      "es": "Actividad infantil de la Reserva de la Biosfera Ancares Lucenses. 15 plazas ofertadas; consultar disponibilidad en el 982 227 813."
+    }
   },
   {
     "title": {
