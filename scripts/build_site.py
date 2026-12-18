@@ -5,7 +5,7 @@ import json
 from validate_events import validate
 ROOT=Path(__file__).resolve().parents[1]
 DIST=ROOT/'dist'
-files=['index.html','style.css','app.js','hero.webp','events.json','directory.json','_headers']
+files=['index.html','style.css','app.js','community.js','home.js','hero.webp','events.json','directory.json','_headers']
 records=json.loads((ROOT/'events.json').read_text())
 errors=validate(records)
 if errors: raise SystemExit('\n'.join(errors))
