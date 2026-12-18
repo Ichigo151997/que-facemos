@@ -337,6 +337,150 @@
       "priority": "high",
       "publish_policy": "manual_verification",
       "notes": "Castro de Rei. Buscar Asociación Chaíño e Chaiño en LugoXa/TerraChaXa; obradoiros de música, canto, pandeireta, baile e festivais. Convocatoria contrastada: https://lugoxa.com/news/a-asociacion-chaino-de-castro-de-rei-organiza-dous-obradoiros-de-musica-e-baile-tradicional-o-dia-12/142403/"
+    },
+    {
+      "name": "COGAMI Lugo",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Provincia de Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. Fonte federativa; localizar convocatorias propias."
+    },
+    {
+      "name": "ASPNAIS",
+      "url": "https://aspnais.org/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. "
+    },
+    {
+      "name": "ASPACE Lugo",
+      "url": "https://aspacegalicia.org/aspace-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. "
+    },
+    {
+      "name": "Down Lugo",
+      "url": "https://somosinclusion.gal/down-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. "
+    },
+    {
+      "name": "RAIOLAS",
+      "url": "http://www.raiolas.org/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. "
+    },
+    {
+      "name": "ALUME",
+      "url": "http://alume.org/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. "
+    },
+    {
+      "name": "AGORA",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Provincia de Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. Fonte federativa; localizar convocatorias propias."
+    },
+    {
+      "name": "A Mariña-Cogami",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "A Mariña. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. Fonte federativa; localizar convocatorias propias."
+    },
+    {
+      "name": "Auxilia Monforte",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Monforte de Lemos. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. Fonte federativa; localizar convocatorias propias."
+    },
+    {
+      "name": "ACADAR",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Provincia de Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. Fonte federativa; localizar convocatorias propias."
+    },
+    {
+      "name": "ALUCEM",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. Fonte federativa; localizar convocatorias propias."
+    },
+    {
+      "name": "ALCER Lugo",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. Fonte federativa; localizar convocatorias propias."
+    },
+    {
+      "name": "AGADHEMO Lugo",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. Fonte federativa; localizar convocatorias propias."
+    },
+    {
+      "name": "AGFQ",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Provincia de Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. Fonte federativa; localizar convocatorias propias."
+    },
+    {
+      "name": "ASOTRAME",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Provincia de Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. Fonte federativa; localizar convocatorias propias."
+    },
+    {
+      "name": "AGL",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Provincia de Lugo. Buscar actividades públicas, ocio inclusivo, formación e obradoiros; verificar destinatarios, accesibilidade e inscrición. Fonte federativa; localizar convocatorias propias."
     }
   ],
   "discovery_strategy": {
