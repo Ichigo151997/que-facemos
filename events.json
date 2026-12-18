@@ -507,6 +507,47 @@
   },
   {
     "title": {
+      "gl": "Concerto de Nadal da Xove Orquestra Terra Nova",
+      "es": "Concierto de Navidad de la Xove Orquestra Terra Nova"
+    },
+    "town": "Ribadeo",
+    "date": "2026-12-18",
+    "venue": "Igrexa parroquial",
+    "category": "Cultura",
+    "audience": "all",
+    "source_url": "https://www.ribadeo.gal/novas-de-ribadeo/",
+    "price": 0,
+    "organizer": "Concello de Ribadeo",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-18"
+  },
+  {
+    "title": {
+      "gl": "Mercado de artesanía de Nadal",
+      "es": "Mercado de artesanía de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-18",
+    "venue": "Praza San Marcos",
+    "category": "Cultura",
+    "audience": "all",
+    "source_url": "https://xuventude.xunta.gal/es/node/4660",
+    "price": null,
+    "organizer": "Deputación de Lugo",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "time": "11:00",
+    "end_date": "2027-01-05",
+    "date_type": "range",
+    "schedule_note": {
+      "gl": "11–14 e 17–21 h; 24 e 31 só de mañá; pechado 25/12 e 1/1.",
+      "es": "11–14 y 17–21 h; 24 y 31 solo de mañana; cerrado 25/12 y 1/1."
+    }
+  },
+  {
+    "title": {
       "gl": "Belén de cumio do Pico Tres Bispos",
       "es": "Belén de cumbre del Pico Tres Bispos"
     },
@@ -781,6 +822,24 @@
     "price_type": "from",
     "time": "20:30",
     "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro contra a desinformación",
+      "es": "Taller contra la desinformación"
+    },
+    "town": "Lugo",
+    "date": "2026-12-19",
+    "venue": "Pazo de San Marcos, salón de actos",
+    "category": "Talleres",
+    "audience": "adult",
+    "source_url": "https://www.deputacionlugo.gal/es/node/85410",
+    "price": 0,
+    "organizer": "Deputación de Lugo e Colexio Profesional de Xornalistas de Galicia",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "time": "11:00"
   },
   {
     "title": {
@@ -1206,6 +1265,24 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "Pumuky",
+      "es": "Pumuky"
+    },
+    "town": "Chantada",
+    "date": "2026-12-22",
+    "venue": "Auditorio Municipal",
+    "category": "Familia",
+    "audience": "family",
+    "source_url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
+    "price": null,
+    "organizer": "Concello de Chantada",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "time": "19:00"
   },
   {
     "title": {
@@ -1754,6 +1831,24 @@
     "organizer": "Concello de Monforte de Lemos"
   },
   {
+    "title": {
+      "gl": "SuperKlaus",
+      "es": "SuperKlaus"
+    },
+    "town": "Chantada",
+    "date": "2026-12-27",
+    "venue": "Auditorio Municipal",
+    "category": "Familia",
+    "audience": "family",
+    "source_url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
+    "price": null,
+    "organizer": "Concello de Chantada",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "time": "19:00"
+  },
+  {
     "verified": true,
     "verified_on": "2026-12-18",
     "modality": "presencial",
@@ -2004,6 +2099,24 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo"
+  },
+  {
+    "title": {
+      "gl": "SantaClaus & Cia",
+      "es": "SantaClaus & Cia"
+    },
+    "town": "Chantada",
+    "date": "2026-12-29",
+    "venue": "Auditorio Municipal",
+    "category": "Familia",
+    "audience": "family",
+    "source_url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
+    "price": null,
+    "organizer": "Concello de Chantada",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "time": "19:00"
   },
   {
     "title": {
@@ -2339,6 +2452,24 @@
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
     "registration_url": "https://xuvenlugo.com/",
     "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
+  },
+  {
+    "title": {
+      "gl": "Maxia de Aquí e de Acolá",
+      "es": "Maxia de Aquí e de Acolá"
+    },
+    "town": "Chantada",
+    "date": "2027-01-02",
+    "venue": "Auditorio Municipal",
+    "category": "Familia",
+    "audience": "family",
+    "source_url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
+    "price": null,
+    "organizer": "Concello de Chantada",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "time": "19:00"
   },
   {
     "title": {
