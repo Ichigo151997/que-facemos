@@ -1798,6 +1798,20 @@
       ],
       "channel": "instagram",
       "status": "manual_review"
+    },
+    {
+      "name": "Cántigas e Frores",
+      "url": "http://www.cantigasefrores.com/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Cursos",
+        "Obradoiros",
+        "Música",
+        "Baile",
+        "Cultura"
+      ],
+      "status": "manual_review"
     }
   ]
 }
