@@ -20,7 +20,8 @@ const dateLabel=s=>{const d=parse(s);return `${d.getDate()} de ${months[lang][d.
 function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
 function safeLink(url){try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null}catch{return null}}
 const modes={presencial:'physical',online:'online',mixta:'mixed'};
-const cats=['Talleres','Ceramica','Artesania','Terapias','Cursos','Cultura','Natureza','Deporte','Familia','Gastronomia','Tecnoloxia','Outros'];
+tr.gl.Concertos='Concertos';tr.es.Concertos='Conciertos';
+const cats=['Concertos','Talleres','Ceramica','Artesania','Terapias','Cursos','Cultura','Natureza','Deporte','Familia','Gastronomia','Tecnoloxia','Outros'];
 const audiences=['adult','kids','family','youth','senior','all'];
 function setOptions(id,opts,empty){const e=$(id),current=e.value;e.replaceChildren(new Option(t(empty),''));opts.forEach(([val,label])=>e.add(new Option(label,val)));if([...e.options].some(o=>o.value===current))e.value=current}
 function setLabels(){
@@ -36,7 +37,7 @@ function filtered(){
  const q=norm($('q').value.trim()),town=$('town').value,cat=$('kind').value,age=$('audience').value,mode=$('modality').value,price=$('price').value;
  const ageMatch=e=>!age||e.audience===age||e.audience==='all'||(age==='kids'&&e.audience==='family');
  const modeMatch=e=>!mode||e.modality===mode||e.modality==='mixta'&&['online','presencial'].includes(mode);
- return events.filter(e=>(!town||e.town===town)&&(!cat||e.category===cat)&&ageMatch(e)&&modeMatch(e)&&(!price||price==='free'&&e.price===0||price==='paid'&&typeof e.price==='number'&&e.price>0||price==='unknown'&&e.price==null)&&(!q||norm([e.title?.gl,e.title?.es,display(e.title),e.town,e.venue,e.organizer,display(e.description),t(e.category)].join(' ')).includes(q)));
+ return events.filter(e=>(!town||e.town===town)&&(!cat||e.category===cat||cat==='Concertos'&&/concerto|concierto|concert|orquestra|orquesta|gospel/.test(norm(display(e.title)))||cat==='Talleres'&&['Ceramica','Artesania'].includes(e.category))&&ageMatch(e)&&modeMatch(e)&&(!price||price==='free'&&e.price===0||price==='paid'&&typeof e.price==='number'&&e.price>0||price==='unknown'&&e.price==null)&&(!q||norm([e.title?.gl,e.title?.es,display(e.title),e.town,e.venue,e.organizer,display(e.description),t(e.category)].join(' ')).includes(q)));
 }
 // Ranges are shown once (start or first available day of month), never as invented daily sessions.
 function anchorDay(e,start,end){
