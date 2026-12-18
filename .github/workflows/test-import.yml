@@ -34,3 +34,20 @@ jobs:
           name: que-facemos-static-site
           path: dist/
 
+  avisar:
+    if: ${{ always() && github.event_name == 'schedule' && needs.test.result == 'failure' }}
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      contents: read
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const title = 'Comprobación diaria: fallo de Que Facemos?';
+            const {owner, repo} = context.repo;
+            const issues = await github.paginate(github.rest.issues.listForRepo, {owner, repo, state: 'open'});
+            if (!issues.some(i => !i.pull_request && i.title === title)) {
+              await github.rest.issues.create({owner, repo, title, body: 'Revisar https://github.com/'+owner+'/'+repo+'/actions/runs/'+context.runId});
+            }
