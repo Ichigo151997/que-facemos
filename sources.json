@@ -319,6 +319,15 @@
       "integration_strategy": "review_course_announcements_and_one_off_workshops",
       "publish_policy": "manual_verification",
       "notes": "Lugo. Revisar cursos e obradoiros de música, baile e cultura tradicional; contrastar datas e matrícula. Facebook: https://www.facebook.com/a-volta-do-agro"
+    },
+    {
+      "name": "Oxeito – Escola do Tradi",
+      "url": "https://oxeito.es/",
+      "type": "association_website",
+      "status": "candidate_pending_event_validation",
+      "priority": "high",
+      "publish_policy": "manual_verification",
+      "notes": "Lugo. Instagram https://www.instagram.com/oxeito.xabi/ e Facebook https://www.facebook.com/oxeito/. Revisar baile, canto, percusión, obradoiros e música en familia."
     }
   ],
   "discovery_strategy": {
