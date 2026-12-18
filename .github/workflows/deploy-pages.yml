@@ -15,7 +15,12 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  verificar:
+    uses: ./.github/workflows/test-import.yml
+    permissions:
+      contents: read
   publicar:
+    needs: verificar
     runs-on: ubuntu-latest
     environment:
       name: github-pages
