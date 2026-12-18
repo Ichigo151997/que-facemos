@@ -28,8 +28,8 @@
   for(const card of getCards()){
    const url=cardKey(card);if(!url)continue;
    let b=card.querySelector('.favorite-button');
-   if(!b){b=document.createElement('button');b.type='button';b.className='subtle favorite-button';card.querySelector('.buttons')?.append(b);b.addEventListener('click',()=>{const k=cardKey(card);if(!k)return;saved=saved.includes(k)?saved.filter(x=>x!==k):[...saved,k];persist();refresh()})}
-   const active=saved.includes(url);b.textContent=active?label('♥ Gardado','♥ Guardado'):label('♡ Gardar','♡ Guardar');b.setAttribute('aria-pressed',String(active));
+   if(!b){b=document.createElement('button');b.type='button';b.className='subtle favorite-button';b.style.fontSize='1.5rem';b.style.color='#9b397c';b.style.minWidth='44px';b.style.minHeight='44px';card.querySelector('.buttons')?.append(b);b.addEventListener('click',()=>{const k=cardKey(card);if(!k)return;saved=saved.includes(k)?saved.filter(x=>x!==k):[...saved,k];persist();refresh()})}
+   const active=saved.includes(url);b.textContent=active?'♥':'♡';b.setAttribute('aria-label',active?label('Quitar dos favoritos','Quitar de favoritos'):label('Gardar nos favoritos','Guardar en favoritos'));b.title=b.getAttribute('aria-label');b.setAttribute('aria-pressed',String(active));
   }
  }
  document.getElementById('favoritesToggle').addEventListener('click',()=>{show=!show;refresh()});
