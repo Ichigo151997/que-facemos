@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-17",
+  "updated_on": "2026-12-18",
   "description": {
     "gl": "Fontes para descubrir actividades. As ligazóns de directorio e redes son candidatas, non eventos confirmados.",
     "es": "Fuentes para descubrir actividades. Los enlaces de directorio y redes son candidatos, no eventos confirmados."
@@ -1784,6 +1784,20 @@
       "status": "candidate",
       "evidence_url": "https://www.fegamp.gal/entidades/concellos/lugo",
       "website_url": "http://www.xove.es"
+    },
+    {
+      "name": "A Volta do Agro",
+      "url": "https://www.instagram.com/avoltadoagro/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Obradoiros",
+        "Música",
+        "Baile",
+        "Cultura"
+      ],
+      "channel": "instagram",
+      "status": "manual_review"
     }
   ]
 }
