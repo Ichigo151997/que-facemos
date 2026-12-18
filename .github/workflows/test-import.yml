@@ -1,20 +1,12 @@
 name: Probas de importación e web
 on:
   push:
-    paths:
-      - 'scripts/**'
-      - 'tests/**'
-      - 'events.json'
-      - 'directory.json'
-      - 'sources.json'
-      - 'index.html'
-      - 'style.css'
-      - 'app.js'
-      - 'images/**'
-      - 'requirements.txt'
-      - '.github/workflows/test-import.yml'
+    branches: [main]
+  schedule:
+    - cron: '37 6 * * *'
   pull_request:
   workflow_dispatch:
+  workflow_call:
 permissions:
   contents: read
 jobs:
@@ -32,7 +24,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests -v
       - run: python scripts/validate_events.py
-      - run: node --check app.js
+      - run: node --check app.js && node --check community.js && node --check home.js
       - run: python scripts/build_site.py
       - run: pip install playwright
       - run: python -m playwright install --with-deps chromium
