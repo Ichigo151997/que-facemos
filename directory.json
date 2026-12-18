@@ -1812,6 +1812,20 @@
         "Cultura"
       ],
       "status": "manual_review"
+    },
+    {
+      "name": "Oxeito – Escola do Tradi",
+      "url": "https://oxeito.es/",
+      "kind": "private",
+      "area": "Lugo",
+      "topics": [
+        "Cursos",
+        "Obradoiros",
+        "Música",
+        "Baile",
+        "Familia"
+      ],
+      "status": "manual_review"
     }
   ]
 }
