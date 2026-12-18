@@ -1,0 +1,39 @@
+'use strict';
+(() => {
+ const labels={gl:{home:'Inicio',calendar:'Calendario',explore:'Explorar',favorites:'Favoritos',submit:'Publicar actividade',month:'Que facemos en ',weekend:'Plans para esta fin de semana',latest:'Últimas incorporacións',free:'Plans de balde',concert:'Concertos',family:'Plans en familia',all:'Ver toda a axenda',empty:'Non hai actividades confirmadas',directory:'Fontes'},es:{home:'Inicio',calendar:'Calendario',explore:'Explorar',favorites:'Favoritos',submit:'Publicar actividad',month:'¿Qué hacemos en ',weekend:'Planes para este fin de semana',latest:'Últimas incorporaciones',free:'Planes gratis',concert:'Conciertos',family:'Planes en familia',all:'Ver toda la agenda',empty:'No hay actividades confirmadas',directory:'Fuentes'}};
+ const L=k=>labels[lang][k], views=['home','calendar','explore','favorites','submit','directory'];
+ let view='home', special=null;
+ const nav=$('viewNav'), home=$('homeView'), community=$('community');
+ const btn=(label,fn,cls='subtle')=>{const b=el('button',cls,label);b.type='button';b.onclick=fn;return b};
+ function route(v){view=views.includes(v)?v:'home';if(location.hash!=='#'+view)location.hash=view;show();}
+ function show(){
+  home.hidden=view!=='home';document.querySelector('.filters').hidden=!['explore','calendar'].includes(view);
+  $('calendarView').hidden=view!=='calendar';$('activities').hidden=!['calendar','explore'].includes(view);
+  $('sources').hidden=view!=='directory';community.hidden=!['favorites','submit'].includes(view);
+  for(const id of ['communityTitle','communityIntro','favoritesToggle','favoritesInfo','favoritesList']){const node=$(id);if(id!=='favoritesList')node.hidden=view!=='favorites';else node.style.display=view==='favorites'?'':'none'}
+  for(const id of ['submitTitle','submitIntro','submitActivity','submitNote'])$(id).hidden=view!=='submit';
+  nav.replaceChildren();for(const v of views){const b=btn(L(v),()=>{if(v==='explore'||v==='calendar'){special=null;$('reset').click();if(v==='explore'&&!allMode)$('allUpcoming').click()}route(v)},'view-tab');if(v===view)b.setAttribute('aria-current','page');nav.append(b)}
+  if(view==='home')drawHome();
+ }
+ function explore(cat,price,age){special=null;$('reset').click();$('kind').value=cat||'';$('price').value=price||'';$('audience').value=age||'';if(!allMode)$('allUpcoming').click();else render();route('explore')}
+ function drawHome(){
+  const m=parse(todayISO).getMonth(),y=parse(todayISO).getFullYear(),end=iso(y,m,new Date(y,m+1,0).getDate());
+  const rows=events.filter(e=>e.date<=end&&(e.end_date||e.date)>=todayISO);
+  $('homeTitle').textContent=L('month')+months[lang][m]+(lang==='es'?'?':'?');
+  const stats=$('homeStats');stats.replaceChildren();
+  const concert=e=>e.category==='Concertos'||/concerto|concierto|concert|orquestra|orquesta|gospel/.test(norm(display(e.title)));
+  for(const [name,icon,items,action] of [[t('Cursos'),'📚',rows.filter(e=>e.category==='Cursos'),()=>explore('Cursos')],[t('Talleres'),'🎨',rows.filter(e=>['Talleres','Ceramica','Artesania'].includes(e.category)),()=>explore('Talleres')],[L('concert'),'🎶',rows.filter(concert),()=>explore('Concertos')],[L('family'),'🧸',rows.filter(e=>e.audience==='family'),()=>explore('',null,'family')]]){
+   const b=btn('',action,'home-stat');b.append(el('span','stat-icon',icon),el('strong',null,items.length),el('span',null,name));stats.append(b);
+  }
+  const root=$('homeHighlights');root.replaceChildren();
+  const now=parse(todayISO),sat=new Date(now);sat.setDate(now.getDate()+((6-now.getDay()+7)%7));if(now.getDay()===0)sat.setDate(now.getDate()-1);const sun=new Date(sat);sun.setDate(sat.getDate()+1);const fmt=d=>iso(d.getFullYear(),d.getMonth(),d.getDate());
+  const unique=list=>[...new Map(list.map(e=>[seriesKey(e),e])).values()];
+  const groups=[[L('weekend'),rows.filter(e=>calendarDays(e,fmt(sat),fmt(sun)).length)],[L('latest'),rows.slice().sort((a,b)=>(b.verified_on||'').localeCompare(a.verified_on||''))],[L('free'),rows.filter(e=>e.price===0)]];
+  for(const [name,list] of groups){const section=el('section','home-group');section.append(el('h3',null,name));const grid=el('div','home-cards');for(const e of unique(list).slice(0,4)){const a=el('article','home-mini');a.append(cardPhoto(e),el('h4',null,display(e.title)),el('p',null,dateLabel(e.date)+' · '+e.town));const source=link(t('source'),e.source_url);if(source)a.append(source);grid.append(a)}if(!list.length)grid.append(el('p',null,loading?t('loading'):L('empty')));section.append(grid);root.append(section)}
+  root.append(btn(L('all'),()=>explore(''),'home-cta'));
+ }
+ const originalRender=render;render=function(){originalRender();if(view==='home')drawHome()};
+ $('lang').addEventListener('click',()=>show());
+ window.addEventListener('hashchange',()=>{view=location.hash.slice(1);if(!views.includes(view))view='home';show()});
+ view=views.includes(location.hash.slice(1))?location.hash.slice(1):'home';show();
+})();
