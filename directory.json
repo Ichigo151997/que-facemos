@@ -2063,6 +2063,18 @@
         "Ocio"
       ],
       "status": "manual_review"
+    },
+    {
+      "name": "Asociación Barrio de Paradai",
+      "url": "https://www.instagram.com/asociacionbarriodeparadai/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Familia",
+        "Cultura",
+        "Obradoiros"
+      ],
+      "status": "manual_review"
     }
   ]
 }
