@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "results": [
     {
       "name": "Cultura de Galicia — RSS axenda",
@@ -13,26 +13,20 @@
       "name": "UNED — índice oficial de actividades",
       "url": "https://extension.uned.es/indice",
       "status": "partial",
-      "verified": 23,
-      "review": 2,
+      "verified": 20,
+      "review": 1,
       "review_examples": [
         {
-          "title": "Estadística para comprender e interpretar datos",
-          "url": "https://extension.uned.es/actividad/idactividad/56585",
+          "title": "Mujeres de altos vuelos",
+          "url": "https://extension.uned.es/actividad/idactividad/57513",
           "status": "pending_review",
-          "reason": "public registration link not found; access not confirmed"
-        },
-        {
-          "title": "IV GALA PREMIOS MUNDO EDUSO – UNED PONFERRADA – TASOCTUR 2026",
-          "url": "https://extension.uned.es/actividad/idactividad/55373",
-          "status": "pending_review",
-          "reason": "public registration link not found; access not confirmed"
+          "reason": "detail date disagrees"
         }
       ]
     }
   ],
-  "added": 10,
-  "updated": 2,
-  "total": 160,
+  "added": 13,
+  "updated": 0,
+  "total": 180,
   "validation_errors": []
 }

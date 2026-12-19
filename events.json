@@ -601,6 +601,23 @@
   },
   {
     "title": {
+      "gl": "II Feira de Nadal de Parga",
+      "es": "II Feria de Navidad de Parga"
+    },
+    "town": "Guitiriz",
+    "venue": "Parga",
+    "date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "date_type": "range",
+    "category": "Cultura",
+    "audience": "all",
+    "source_url": "https://concellodeguitiriz.com/guitiriz-presenta-unha-variada-programacion-de-nadal-con-mais-dunha-vintena-de-actividades/",
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "modality": "presencial"
+  },
+  {
+    "title": {
       "gl": "Mercado de Nadal",
       "es": "Mercado de Navidad"
     },
@@ -873,23 +890,6 @@
   },
   {
     "title": {
-      "gl": "II Feira de Nadal de Parga",
-      "es": "II Feria de Navidad de Parga"
-    },
-    "town": "Guitiriz",
-    "venue": "Parga",
-    "date": "2026-12-19",
-    "end_date": "2026-12-20",
-    "date_type": "range",
-    "category": "Cultura",
-    "audience": "all",
-    "source_url": "https://concellodeguitiriz.com/guitiriz-presenta-unha-variada-programacion-de-nadal-con-mais-dunha-vintena-de-actividades/",
-    "verified": true,
-    "verified_on": "2026-12-19",
-    "modality": "presencial"
-  },
-  {
-    "title": {
       "gl": "Mercado de Nadal",
       "es": "Mercado de Navidad"
     },
@@ -929,6 +929,50 @@
       "gl": "Actividade interxeracional de repostería. Consultar horario e prazas coa entidade.",
       "es": "Actividad intergeneracional de repostería. Consultar horario y plazas con la entidad."
     }
+  },
+  {
+    "title": {
+      "gl": "III Torneo de Tenis de Mesa",
+      "es": "III Torneo de Tenis de Mesa"
+    },
+    "town": "Guitiriz",
+    "venue": "Nave do SENPA",
+    "date": "2026-12-20",
+    "time": "10:00",
+    "category": "Deporte",
+    "audience": "all",
+    "registration_deadline": "2026-12-17",
+    "description": {
+      "gl": "Quendas ás 10:00 e 16:30. Inscrición pechada.",
+      "es": "Turnos a las 10:00 y 16:30. Inscripción cerrada."
+    },
+    "source_url": "https://deportes.concellodeguitiriz.com/mc-events/tenis-de-mesa-iii-torneo-de-tenis-de-mesa-concello-de-guitiriz/",
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "modality": "presencial"
+  },
+  {
+    "title": {
+      "gl": "Andaina Ruta da Auga: Parga–San Alberte",
+      "es": "Ruta de senderismo del Agua: Parga–San Alberte"
+    },
+    "town": "Guitiriz",
+    "venue": "CIT de Parga",
+    "date": "2026-12-20",
+    "time": "10:00",
+    "end_time": "14:00",
+    "category": "Natureza",
+    "audience": "all",
+    "price": 0,
+    "registration_deadline": "2026-12-18",
+    "description": {
+      "gl": "14 km, dificultade baixa. Prazo de inscrición rematado.",
+      "es": "14 km, dificultad baja. Plazo de inscripción finalizado."
+    },
+    "source_url": "https://concellodeguitiriz.com/o-guitiriz-en-ruta-despedira-a-sua-oitava-edicion-cunha-andaina-entre-parga-e-san-alberte/",
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "modality": "presencial"
   },
   {
     "title": {
@@ -1027,50 +1071,6 @@
     "verified_on": "2026-12-17",
     "time": "19:30",
     "organizer": "Concello de Monforte de Lemos"
-  },
-  {
-    "title": {
-      "gl": "Andaina Ruta da Auga: Parga–San Alberte",
-      "es": "Ruta de senderismo del Agua: Parga–San Alberte"
-    },
-    "town": "Guitiriz",
-    "venue": "CIT de Parga",
-    "date": "2026-12-20",
-    "time": "10:00",
-    "end_time": "14:00",
-    "category": "Natureza",
-    "audience": "all",
-    "price": 0,
-    "registration_deadline": "2026-12-18",
-    "description": {
-      "gl": "14 km, dificultade baixa. Prazo de inscrición rematado.",
-      "es": "14 km, dificultad baja. Plazo de inscripción finalizado."
-    },
-    "source_url": "https://concellodeguitiriz.com/o-guitiriz-en-ruta-despedira-a-sua-oitava-edicion-cunha-andaina-entre-parga-e-san-alberte/",
-    "verified": true,
-    "verified_on": "2026-12-19",
-    "modality": "presencial"
-  },
-  {
-    "title": {
-      "gl": "III Torneo de Tenis de Mesa",
-      "es": "III Torneo de Tenis de Mesa"
-    },
-    "town": "Guitiriz",
-    "venue": "Nave do SENPA",
-    "date": "2026-12-20",
-    "time": "10:00",
-    "category": "Deporte",
-    "audience": "all",
-    "registration_deadline": "2026-12-17",
-    "description": {
-      "gl": "Quendas ás 10:00 e 16:30. Inscrición pechada.",
-      "es": "Turnos a las 10:00 y 16:30. Inscripción cerrada."
-    },
-    "source_url": "https://deportes.concellodeguitiriz.com/mc-events/tenis-de-mesa-iii-torneo-de-tenis-de-mesa-concello-de-guitiriz/",
-    "verified": true,
-    "verified_on": "2026-12-19",
-    "modality": "presencial"
   },
   {
     "verified": true,
@@ -1867,6 +1867,52 @@
   },
   {
     "title": {
+      "gl": "Aielé de Nadal",
+      "es": "Aielé de Nadal"
+    },
+    "town": "Viveiro",
+    "venue": "Teatro Pastor Díaz",
+    "date": "2026-12-26",
+    "source_url": "https://www.cultura.gal/gl/evento/129634/7/157995",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "Cultura de Galicia",
+    "source_id": "cultura:157995",
+    "time": "18:00",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/aiele-de-nadal-600x400.png",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/aiele-de-nadal-600x400.png",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
+  },
+  {
+    "title": {
+      "gl": "O xardín de Rosalía",
+      "es": "O xardín de Rosalía"
+    },
+    "town": "Cospeito",
+    "venue": "Casa da Cultura",
+    "date": "2026-12-26",
+    "source_url": "https://www.cultura.gal/gl/evento/129642/13/157952",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "Cultura de Galicia",
+    "source_id": "cultura:157952",
+    "time": "18:00",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/cris-de-caldas-600x400.png",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/cris-de-caldas-600x400.png",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
+  },
+  {
+    "title": {
       "gl": "Concerto de Ivansan",
       "es": "Concierto de Ivansan"
     },
@@ -2420,6 +2466,21 @@
   },
   {
     "title": {
+      "gl": "San Silvestre de Guitiriz",
+      "es": "San Silvestre de Guitiriz"
+    },
+    "town": "Guitiriz",
+    "venue": "Iberik Gran Balneario de Guitiriz (saída)",
+    "date": "2026-12-31",
+    "category": "Deporte",
+    "audience": "all",
+    "source_url": "https://concellodeguitiriz.com/guitiriz-presenta-unha-variada-programacion-de-nadal-con-mais-dunha-vintena-de-actividades/",
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "modality": "presencial"
+  },
+  {
+    "title": {
       "gl": "San Silvestre · benxamín e alevín",
       "es": "San Silvestre · benjamín y alevín"
     },
@@ -2477,21 +2538,6 @@
     "time": "17:05",
     "registration_url": "https://ccnorte.com/",
     "organizer": "Club Fluvial de Lugo"
-  },
-  {
-    "title": {
-      "gl": "San Silvestre de Guitiriz",
-      "es": "San Silvestre de Guitiriz"
-    },
-    "town": "Guitiriz",
-    "venue": "Iberik Gran Balneario de Guitiriz (saída)",
-    "date": "2026-12-31",
-    "category": "Deporte",
-    "audience": "all",
-    "source_url": "https://concellodeguitiriz.com/guitiriz-presenta-unha-variada-programacion-de-nadal-con-mais-dunha-vintena-de-actividades/",
-    "verified": true,
-    "verified_on": "2026-12-19",
-    "modality": "presencial"
   },
   {
     "title": {
@@ -3447,6 +3493,27 @@
   },
   {
     "title": {
+      "gl": "¡Calcetando, que es gerundio!",
+      "es": "¡Calcetando, que es gerundio!"
+    },
+    "town": "Lugo",
+    "venue": "UNED Lugo",
+    "date": "2027-02-02",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56979",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": 15.0,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "UNED Lugo",
+    "source_id": "uned:56979",
+    "time": "17:00",
+    "end_time": "19:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56979"
+  },
+  {
+    "title": {
       "gl": "John Williams & Hans Zimmer",
       "es": "John Williams & Hans Zimmer"
     },
@@ -3609,6 +3676,144 @@
   },
   {
     "title": {
+      "gl": "Historia del feminismo",
+      "es": "Historia del feminismo"
+    },
+    "town": "Online",
+    "venue": "UNED Aula Alcázar de San Juan",
+    "date": "2027-02-17",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57197",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "UNED Aula Alcázar de San Juan",
+    "source_id": "uned:57197",
+    "end_date": "2027-03-10",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-17",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-03",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-10",
+        "time": "17:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "17:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57197"
+  },
+  {
+    "title": {
+      "gl": "Qué es esa cosa llamada Pseudociencia",
+      "es": "Qué es esa cosa llamada Pseudociencia"
+    },
+    "town": "Online",
+    "venue": "UNED Aula Alcázar de San Juan",
+    "date": "2027-02-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57179",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "UNED Aula Alcázar de San Juan",
+    "source_id": "uned:57179",
+    "end_date": "2027-03-18",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-18",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-02-25",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-03-04",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-03-11",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-03-18",
+        "time": "17:00",
+        "end_time": "19:00"
+      }
+    ],
+    "time": "17:00",
+    "end_time": "19:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57179"
+  },
+  {
+    "title": {
+      "gl": "Excel avanzado (edición 2027)",
+      "es": "Excel avanzado (edición 2027)"
+    },
+    "town": "Online",
+    "venue": "UNED Ciudad Real - Valdepeñas",
+    "date": "2027-02-19",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54239",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 50.0,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "UNED Ciudad Real - Valdepeñas",
+    "source_id": "uned:54239",
+    "end_date": "2027-02-27",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-19",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-20",
+        "time": "09:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-02-26",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-27",
+        "time": "09:00",
+        "end_time": "14:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54239"
+  },
+  {
+    "title": {
       "gl": "Taller de Dibujo a través del recuerdo",
       "es": "Taller de Dibujo a través del recuerdo"
     },
@@ -3680,6 +3885,68 @@
   },
   {
     "title": {
+      "gl": "Ansiedad paso a paso",
+      "es": "Ansiedad paso a paso"
+    },
+    "town": "Online",
+    "venue": "UNED Aula Tomelloso",
+    "date": "2027-02-24",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57447",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 45.0,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "UNED Aula Tomelloso",
+    "source_id": "uned:57447",
+    "end_date": "2027-03-17",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-24",
+        "time": "16:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-03-03",
+        "time": "16:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-03-10",
+        "time": "16:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-03-17",
+        "time": "16:30",
+        "end_time": "19:30"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57447"
+  },
+  {
+    "title": {
+      "gl": "Taller de Qigong y baño de bosque",
+      "es": "Taller de Qigong y baño de bosque"
+    },
+    "town": "Lugo",
+    "venue": "UNED Lugo",
+    "date": "2027-02-25",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57579",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "UNED Lugo",
+    "source_id": "uned:57579",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57579"
+  },
+  {
+    "title": {
       "gl": "Educación financiera: herramientas prácticas para la vida real",
       "es": "Educación financiera: herramientas prácticas para la vida real"
     },
@@ -3712,6 +3979,51 @@
     "time": "16:00",
     "end_time": "20:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/55237"
+  },
+  {
+    "title": {
+      "gl": "Juegos y aprendizaje. Importancia de las funciones ejecutivas",
+      "es": "Juegos y aprendizaje. Importancia de las funciones ejecutivas"
+    },
+    "town": "Online",
+    "venue": "UNED Ciudad Real - Valdepeñas",
+    "date": "2027-02-25",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57455",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "UNED Ciudad Real - Valdepeñas",
+    "source_id": "uned:57455",
+    "end_date": "2027-03-18",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-25",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-04",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-11",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-18",
+        "time": "17:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "17:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57455"
   },
   {
     "title": {
@@ -4035,6 +4347,49 @@
   },
   {
     "title": {
+      "gl": "CHEMSEX y SLAMSEX. Un riesgo emergente para la salud pública.",
+      "es": "CHEMSEX y SLAMSEX. Un riesgo emergente para la salud pública."
+    },
+    "town": "Online",
+    "venue": "UNED Aula Tomelloso",
+    "date": "2027-03-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57451",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "UNED Aula Tomelloso",
+    "source_id": "uned:57451",
+    "end_date": "2027-03-18",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-03-11",
+        "time": "16:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-15",
+        "time": "16:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-18",
+        "time": "16:30",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-03-18",
+        "time": "18:30",
+        "end_time": "20:30"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57451"
+  },
+  {
+    "title": {
       "gl": "Presentación del libro “Tres filósofas ante el nazismo. Edith Stein. Simone Weil. Hannah Arendt” (2ª. edición)",
       "es": "Presentación del libro “Tres filósofas ante el nazismo. Edith Stein. Simone Weil. Hannah Arendt” (2ª. edición)"
     },
@@ -4141,5 +4496,115 @@
     "time": "10:00",
     "end_time": "12:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/56939"
+  },
+  {
+    "title": {
+      "gl": "Introducción al Análisis Estadístico de Datos (edición 2027)",
+      "es": "Introducción al Análisis Estadístico de Datos (edición 2027)"
+    },
+    "town": "Online",
+    "venue": "UNED Ciudad Real - Valdepeñas",
+    "date": "2027-04-14",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55685",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "UNED Ciudad Real - Valdepeñas",
+    "source_id": "uned:55685",
+    "end_date": "2027-04-28",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-04-14",
+        "time": "16:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-04-21",
+        "time": "16:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-04-28",
+        "time": "16:30",
+        "end_time": "20:30"
+      }
+    ],
+    "time": "16:30",
+    "end_time": "20:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55685"
+  },
+  {
+    "title": {
+      "gl": "Bitcoin, criptomonedas y contratos inteligentes: el futuro de las finanzas (edición 2027)",
+      "es": "Bitcoin, criptomonedas y contratos inteligentes: el futuro de las finanzas (edición 2027)"
+    },
+    "town": "Online",
+    "venue": "UNED Ciudad Real - Valdepeñas",
+    "date": "2027-04-22",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55043",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "UNED Ciudad Real - Valdepeñas",
+    "source_id": "uned:55043",
+    "end_date": "2027-04-23",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-04-22",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-04-23",
+        "time": "16:00",
+        "end_time": "21:00"
+      }
+    ],
+    "time": "16:00",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55043"
+  },
+  {
+    "title": {
+      "gl": "Mercados financieros: productos, análisis y herramientas para invertir con criterio",
+      "es": "Mercados financieros: productos, análisis y herramientas para invertir con criterio"
+    },
+    "town": "Online",
+    "venue": "UNED Ciudad Real - Valdepeñas",
+    "date": "2027-05-06",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57543",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "organizer": "UNED Ciudad Real - Valdepeñas",
+    "source_id": "uned:57543",
+    "end_date": "2027-05-07",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-05-06",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-05-07",
+        "time": "16:00",
+        "end_time": "21:00"
+      }
+    ],
+    "time": "16:00",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57543"
   }
 ]
