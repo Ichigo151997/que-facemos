@@ -873,6 +873,23 @@
   },
   {
     "title": {
+      "gl": "II Feira de Nadal de Parga",
+      "es": "II Feria de Navidad de Parga"
+    },
+    "town": "Guitiriz",
+    "venue": "Parga",
+    "date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "date_type": "range",
+    "category": "Cultura",
+    "audience": "all",
+    "source_url": "https://concellodeguitiriz.com/guitiriz-presenta-unha-variada-programacion-de-nadal-con-mais-dunha-vintena-de-actividades/",
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "modality": "presencial"
+  },
+  {
+    "title": {
       "gl": "Mercado de Nadal",
       "es": "Mercado de Navidad"
     },
@@ -1010,6 +1027,50 @@
     "verified_on": "2026-12-17",
     "time": "19:30",
     "organizer": "Concello de Monforte de Lemos"
+  },
+  {
+    "title": {
+      "gl": "Andaina Ruta da Auga: Parga–San Alberte",
+      "es": "Ruta de senderismo del Agua: Parga–San Alberte"
+    },
+    "town": "Guitiriz",
+    "venue": "CIT de Parga",
+    "date": "2026-12-20",
+    "time": "10:00",
+    "end_time": "14:00",
+    "category": "Natureza",
+    "audience": "all",
+    "price": 0,
+    "registration_deadline": "2026-12-18",
+    "description": {
+      "gl": "14 km, dificultade baixa. Prazo de inscrición rematado.",
+      "es": "14 km, dificultad baja. Plazo de inscripción finalizado."
+    },
+    "source_url": "https://concellodeguitiriz.com/o-guitiriz-en-ruta-despedira-a-sua-oitava-edicion-cunha-andaina-entre-parga-e-san-alberte/",
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "modality": "presencial"
+  },
+  {
+    "title": {
+      "gl": "III Torneo de Tenis de Mesa",
+      "es": "III Torneo de Tenis de Mesa"
+    },
+    "town": "Guitiriz",
+    "venue": "Nave do SENPA",
+    "date": "2026-12-20",
+    "time": "10:00",
+    "category": "Deporte",
+    "audience": "all",
+    "registration_deadline": "2026-12-17",
+    "description": {
+      "gl": "Quendas ás 10:00 e 16:30. Inscrición pechada.",
+      "es": "Turnos a las 10:00 y 16:30. Inscripción cerrada."
+    },
+    "source_url": "https://deportes.concellodeguitiriz.com/mc-events/tenis-de-mesa-iii-torneo-de-tenis-de-mesa-concello-de-guitiriz/",
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "modality": "presencial"
   },
   {
     "verified": true,
@@ -2419,6 +2480,21 @@
   },
   {
     "title": {
+      "gl": "San Silvestre de Guitiriz",
+      "es": "San Silvestre de Guitiriz"
+    },
+    "town": "Guitiriz",
+    "venue": "Iberik Gran Balneario de Guitiriz (saída)",
+    "date": "2026-12-31",
+    "category": "Deporte",
+    "audience": "all",
+    "source_url": "https://concellodeguitiriz.com/guitiriz-presenta-unha-variada-programacion-de-nadal-con-mais-dunha-vintena-de-actividades/",
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "modality": "presencial"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -3267,6 +3343,23 @@
     "time": "18:45",
     "end_time": "20:15",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/56157"
+  },
+  {
+    "title": {
+      "gl": "Coa palabra na boca — María da Pontragha",
+      "es": "Coa palabra na boca — María da Pontragha"
+    },
+    "town": "Lugo",
+    "venue": "Biblioteca Pública Provincial de Lugo, salón de actos",
+    "date": "2027-01-13",
+    "time": "20:00",
+    "category": "Cultura",
+    "audience": "adult",
+    "price": 0,
+    "source_url": "https://www.cultura.gal/gl/nova/129281",
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "modality": "presencial"
   },
   {
     "title": {
