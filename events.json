@@ -1102,6 +1102,28 @@
   },
   {
     "title": {
+      "gl": "Obradoiro: O libro de Nadal conxelado",
+      "es": "Taller: El libro de Navidad congelado"
+    },
+    "town": "Ribadeo",
+    "venue": "Biblioteca municipal",
+    "date": "2026-12-22",
+    "time": "10:30",
+    "end_time": "13:00",
+    "source_url": "https://laguiadelaria.es/nadal-en-ribadeo-2026-2027/",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-19",
+    "description": {
+      "gl": "Obradoiro infantil de Nadal na biblioteca.",
+      "es": "Taller infantil de Navidad en la biblioteca."
+    }
+  },
+  {
+    "title": {
       "gl": "Obradoiro de animación stop motion con Fernando Cortizo",
       "es": "Taller de animación stop motion con Fernando Cortizo"
     },
@@ -1496,6 +1518,28 @@
   },
   {
     "title": {
+      "gl": "Festa de Papá Noel no barrio de Paradai",
+      "es": "Fiesta de Papá Noel en el barrio de Paradai"
+    },
+    "town": "Lugo",
+    "date": "2026-12-23",
+    "time": "17:30",
+    "venue": "Asociación Barrio de Paradai, rúa Río Narla 38, baixo",
+    "category": "Cultura",
+    "audience": "family",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://www.instagram.com/asociacionbarriodeparadai/",
+    "verified": true,
+    "verified_on": "2026-12-18",
+    "organizer": "Asociación Barrio de Paradai",
+    "description": {
+      "gl": "Chocolate con churros de balde, recollida de cartas, música, baile e panxoliñas.",
+      "es": "Chocolate con churros gratis, recogida de cartas, música, baile y villancicos."
+    }
+  },
+  {
+    "title": {
       "gl": "Entre bechos anda o conto",
       "es": "Entre bechos anda o conto"
     },
@@ -1577,28 +1621,6 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo"
-  },
-  {
-    "title": {
-      "gl": "Festa de Papá Noel no barrio de Paradai",
-      "es": "Fiesta de Papá Noel en el barrio de Paradai"
-    },
-    "town": "Lugo",
-    "date": "2026-12-23",
-    "time": "17:30",
-    "venue": "Asociación Barrio de Paradai, rúa Río Narla 38, baixo",
-    "category": "Cultura",
-    "audience": "family",
-    "modality": "presencial",
-    "price": 0,
-    "source_url": "https://www.instagram.com/asociacionbarriodeparadai/",
-    "verified": true,
-    "verified_on": "2026-12-18",
-    "organizer": "Asociación Barrio de Paradai",
-    "description": {
-      "gl": "Chocolate con churros de balde, recollida de cartas, música, baile e panxoliñas.",
-      "es": "Chocolate con churros gratis, recogida de cartas, música, baile y villancicos."
-    }
   },
   {
     "title": {
