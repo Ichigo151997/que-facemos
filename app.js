@@ -277,6 +277,13 @@ function originalPhoto(e){
  const remote=credited&&safeLink(e.image_permission_url)?safeLink(e.image_url):null;
  return credited?(local||remote):null;
 }
+// Official club marks are an event-specific fallback, never AI-generated.
+function clubLogo(e){
+ if(e.category!=='Deporte'&&!e.tags?.includes('Competicions'))return null;
+ if(typeof e.club_logo_credit!=='string'||!e.club_logo_credit.trim()||!safeLink(e.club_logo_permission_url))return null;
+ const local=typeof e.club_logo_path==='string'&&/^images\/clubs\/[a-z0-9][a-z0-9_-]*\.webp$/.test(e.club_logo_path)?'./'+e.club_logo_path:null;
+ return local||safeLink(e.club_logo_url);
+}
 function openPoster(src,title,trigger){
  const dialog=document.createElement('dialog');
  const close=document.createElement('button'), image=document.createElement('img'), zoom=document.createElement('button'), viewport=document.createElement('div');
@@ -294,11 +301,12 @@ function openPoster(src,title,trigger){
 }
 function cardPhoto(e){
  const figure=el('figure','card-photo'),img=el('img'),caption=el('figcaption',null,t('imageIllustrative'));
- const fallback=activityPhoto(e),generic=activityPhoto(e,false),specific=originalPhoto(e);
+ const fallback=activityPhoto(e),generic=activityPhoto(e,false),specific=originalPhoto(e),logo=clubLogo(e);
  img.alt=specific?(display(e.image_alt)||display(e.title)):'';
  img.loading='lazy';img.decoding='async';img.width=380;img.height=252;
  img.referrerPolicy='no-referrer';
- const useFallback=()=>{figure.classList.remove('original');const button=figure.querySelector('button');if(button){button.replaceWith(img);}img.alt='';caption.textContent=t('imageIllustrative');if(fallback!==generic)img.addEventListener('error',()=>{img.src=generic},{once:true});img.src=fallback};
+ const useIllustration=()=>{img.style.objectFit='';img.style.background='';img.style.padding='';img.alt='';caption.textContent=t('imageIllustrative');if(fallback!==generic)img.addEventListener('error',()=>{img.src=generic},{once:true});img.src=fallback};
+ const useFallback=()=>{figure.classList.remove('original');const button=figure.querySelector('button');if(button)button.replaceWith(img);if(logo){img.alt=(lang==='es'?'Escudo oficial: ':'Escudo oficial: ')+display(e.title);caption.textContent=e.club_logo_credit;img.style.objectFit='contain';img.style.background='#fff';img.style.padding='12px';img.addEventListener('error',useIllustration,{once:true});img.src=logo;}else useIllustration();};
  if(specific){
    figure.classList.add('original');caption.textContent=e.image_credit;
    img.addEventListener('error',useFallback,{once:true});img.src=specific;

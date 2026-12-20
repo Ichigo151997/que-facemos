@@ -84,6 +84,12 @@ def validate(records):
             if not safe_https(e['image_url']): fail('invalid image URL')
             if not safe_https(e.get('image_permission_url')): fail('missing image permission URL')
             if not isinstance(e.get('image_credit'),str) or not e['image_credit'].strip(): fail('missing image credit')
+        if 'club_logo_path' in e or 'club_logo_url' in e:
+            if e.get('category') != 'Deporte' and 'Competicions' not in e.get('tags', []): fail('club logos limited to sporting events')
+            if not isinstance(e.get('club_logo_credit'),str) or not e['club_logo_credit'].strip(): fail('missing club logo credit')
+            if not safe_https(e.get('club_logo_permission_url')): fail('missing club logo permission URL')
+            if 'club_logo_path' in e and (not isinstance(e['club_logo_path'],str) or not re.fullmatch(r'images/clubs/[a-z0-9][a-z0-9_-]*\.webp',e['club_logo_path'])): fail('invalid club logo path')
+            if 'club_logo_url' in e and not safe_https(e['club_logo_url']): fail('invalid club logo URL')
         if e.get('verified') is not True: fail('not verified')
         if e.get('category') not in CATEGORIES: fail('invalid category')
         if e.get('audience') not in AUDIENCES: fail('invalid audience')

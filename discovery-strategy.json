@@ -46,6 +46,7 @@
   "editorial_rules": {
     "cinema": "Só cinema independente e de autor, cineclubes, filmotecas e ciclos de cinema independente verificados. Excluír as carteleiras comerciais semanais (Yelmo, Cristal etc.). Etiqueta Cine unicamente tras verificar o criterio; manter as proxeccións dubidosas en revisión.",
     "sport": "Priorizar probas gratuítas, iniciación, portas abertas, rutas, carreiras populares e torneos abertos. Incluír copas, finais, campionatos e competicións singulares de calquera deporte en Lugo, así como os partidos na casa de equipos lucenses das máximas categorías nacionais sénior femininas e masculinas (primeira e, cando corresponda, segunda división nacional de alto nivel). Excluír adestramentos habituais e xornadas ordinarias de ligas inferiores salvo cita excepcional. Etiquetar Competicions nos eventos deportivos dirixidos a espectadores.",
-    "sport_price": "Prioridade gratuíta para probar e participar; as citas deportivas especiais poden ser de pago."
+    "sport_price": "Prioridade gratuíta para probar e participar; as citas deportivas especiais poden ser de pago.",
+    "sport_images": "Imaxes deportivas con equipo: primeiro cartel oficial do partido, se está autorizado; se non o hai, escudo/logotipo oficial do club local (con crédito e permiso de uso: club_logo_credit, club_logo_permission_url, club_logo_path ou club_logo_url). Non xerar escudos con IA nin presentalos como carteis. Para rutas, carreiras e iniciación sen club, usar imaxe pertinente da actividade."
   }
 }
