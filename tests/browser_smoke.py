@@ -37,7 +37,12 @@ def main():
         page.goto(url,wait_until='networkidle')
         page.wait_for_selector('#homeView .home-stat')
         assert page.locator('#homeStats .home-stat').count()==4
+        assert page.locator('#viewNav button').all_inner_texts()[:3]==['Inicio','Para ti','Explorar']
+        page.get_by_role('button',name='Para ti',exact=True).click()
+        assert page.locator('#favoritesToggle').is_visible()
+        page.get_by_role('button',name='Explorar',exact=True).click()
         page.get_by_role('button',name='Calendario',exact=True).click()
+        assert page.locator('#calendarView').is_visible()
         page.wait_for_selector('#items article')
         print('Desktop:',page.title(),page.locator('#resultCount').inner_text(),page.locator('#sourceCount').inner_text(),flush=True)
         assert page.locator('#items article').count()>30
@@ -99,6 +104,7 @@ def main():
         page.locator('#reset').click();page.locator('#lang').click();assert page.locator('html').get_attribute('lang')=='es';assert page.locator('#filterTitle').inner_text()=='Encuentra tu próximo plan'
         assert page.locator('#kind option[value=Talleres]').inner_text()=='Talleres'
         page.reload(wait_until='networkidle');assert page.locator('html').get_attribute('lang')=='es'
+        if not page.locator('#calendarView').is_visible():page.get_by_role('button',name='Calendario',exact=True).click()
         page.locator('#nextMonth').click();assert 'enero' in page.locator('#calendarTitle').inner_text().lower(),page.locator('#calendarTitle').inner_text()
         page.locator('#prevMonth').click();page.get_by_role('button',name='19 de diciembre de 2026:',exact=False).click();assert page.locator('#heading').inner_text().startswith('19')
         page.get_by_role('button',name='Fuentes',exact=True).click();page.locator('#sourceDetails summary').click();page.locator('#sourceType').select_option('private');assert page.locator('.source-item').count()==sum(s['kind']=='private' for s in directory)
@@ -111,7 +117,7 @@ def main():
         print('Desktop: search, municipality, modality, calendar day/month, language persistence, source directory PASS',flush=True)
         mobile=b.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,device_scale_factor=1,timezone_id='Europe/Madrid')
         mobile.route('https://www.cultura.gal/**',route_image)
-        mobile.clock.install(time=datetime(2026,12,17,12,0));mobile.goto(url,wait_until='networkidle');mobile.wait_for_selector('#homeView .home-stat');mobile.get_by_role('button',name='Calendario',exact=True).click();mobile.wait_for_selector('.card')
+        mobile.clock.install(time=datetime(2026,12,17,12,0));mobile.goto(url,wait_until='networkidle');mobile.wait_for_selector('#homeView .home-stat');mobile.get_by_role('button',name='Explorar',exact=True).click();mobile.get_by_role('button',name='Calendario',exact=True).click();mobile.wait_for_selector('.card')
         assert mobile.evaluate('document.documentElement.scrollWidth===document.documentElement.clientWidth')
         if os.getenv('SMOKE_SCREENSHOTS'):mobile.screenshot(path='/tmp/qf-mobile.png',full_page=False)
         mobile.locator('#items .card-photo img').first.scroll_into_view_if_needed()
