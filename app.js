@@ -150,6 +150,16 @@ const categoryPhoto={Libros:'course',Cultura:'theatre',Talleres:'craft',Ceramica
 // Editorial, AI-generated activity-specific thumbnails for the December–January agenda.
 // Official event photographs remain the first choice in cardPhoto().
 const detailedPhotos = {
+ "Concierto de Juan Emilio Padrón": "acoustic-guitar",
+ "Carrusel de Navidad: Praza do Ferrol": "family-fair",
+ "Carrusel de Navidad: Praza da Milagrosa": "family-fair",
+ "Tren recreativo de Navidad": "christmas-market",
+ "Ruta L-U-G-O de Navidad": "historic-walk",
+ "Belén de Playmobil": "paper-toys",
+ "Exposición: Universo peripatético, de Alberte Pereira": "collage",
+ "Exposición: Wallace y el origen de las especies": "anthropology-books",
+ "Exposición: Historias de calle, del Colectivo Ruando": "mobile-photography",
+ "Dancing Machine: tributo a Michael Jackson": "stage-magic",
  "Fiesta de San Esteban: verbena con Los Satélites": "community-concert",
  "Visita del Apalpador": "apalpador",
  "Visita de Papá Noel": "santa-street",
@@ -302,6 +312,8 @@ const detailedPhotos = {
 function activityPhoto(e, detailed=true){
  const key=typeof e.title==='object'&&e.title!==null?(e.title.es||e.title.gl):e.title;
  if(detailed&&e.date<='2027-01-31'&&(e.end_date||e.date)>='2026-12-01'&&Object.prototype.hasOwnProperty.call(detailedPhotos,key))return './images/activities/specific/'+detailedPhotos[key]+'.webp';
+ if(detailed&&key==='Atlántica Wrestling Esmorga')return './images/activities/sport.webp';
+ if(detailed&&key==='Armonías a ciegas: gran cata antes de Nochebuena')return './images/activities/food.webp';
  const title=norm(typeof e.title==='object'&&e.title!==null?[e.title.gl,e.title.es].join(' '):e.title);
  const matched=photoRules.find(([,pattern])=>pattern.test(title));
  return './images/activities/'+(matched?.[0]||categoryPhoto[e.category]||'course')+'.webp';
