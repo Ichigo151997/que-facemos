@@ -2,19 +2,20 @@
 (() => {
  const labels={gl:{home:'Inicio',calendar:'Calendario',explore:'Explorar',favorites:'Favoritos',submit:'Publicar actividade',month:'Que facemos en ',weekend:'Plans para esta fin de semana',latest:'Últimas incorporacións',free:'Plans de balde',concert:'Concertos',family:'Plans en familia',all:'Ver toda a axenda',empty:'Non hai actividades confirmadas',directory:'Fontes'},es:{home:'Inicio',calendar:'Calendario',explore:'Explorar',favorites:'Favoritos',submit:'Publicar actividad',month:'¿Qué hacemos en ',weekend:'Planes para este fin de semana',latest:'Últimas incorporaciones',free:'Planes gratis',concert:'Conciertos',family:'Planes en familia',all:'Ver toda la agenda',empty:'No hay actividades confirmadas',directory:'Fuentes'}};
  labels.gl.personal='Para ti';labels.es.personal='Para ti';
- const L=k=>labels[lang][k], views=['home','calendar','explore','personal','favorites','submit','directory'];
- let view='home', special=null;
+ const L=k=>labels[lang][k], views=['home','personal','explore','submit','directory'];
+ let view='home', special=null, calendarMode=false;
  const nav=$('viewNav'), home=$('homeView'), community=$('community');
  const btn=(label,fn,cls='subtle')=>{const b=el('button',cls,label);b.type='button';b.onclick=fn;return b};
- function route(v){view=views.includes(v)?v:'home';if(location.hash!=='#'+view)location.hash=view;show();}
+ function route(v){if(v==='calendar')v='explore';if(v==='favorites')v='personal';view=views.includes(v)?v:'home';if(location.hash!=='#'+view)location.hash=view;show();}
  function show(){
   home.hidden=!['home','personal'].includes(view);document.querySelector('.filters').hidden=!['explore','calendar'].includes(view);
-  $('calendarView').hidden=view!=='calendar';$('activities').hidden=!['calendar','explore'].includes(view);
-  $('sources').hidden=view!=='directory';community.hidden=!['favorites','submit'].includes(view);
-  for(const id of ['communityTitle','communityIntro','favoritesToggle','favoritesInfo','favoritesList']){const node=$(id);if(id!=='favoritesList')node.hidden=view!=='favorites';else node.style.display=view==='favorites'?'':'none'}
+  $('calendarView').hidden=view!=='explore'||!calendarMode;$('activities').hidden=!['calendar','explore'].includes(view);
+  $('sources').hidden=view!=='directory';community.hidden=!['personal','submit'].includes(view);
+  for(const id of ['communityTitle','communityIntro','favoritesToggle','favoritesInfo','favoritesList']){const node=$(id);if(id!=='favoritesList')node.hidden=view!=='personal';else node.style.display=view==='personal'?'':'none'}
   for(const id of ['submitTitle','submitIntro','submitActivity','submitNote'])$(id).hidden=view!=='submit';
   nav.replaceChildren();for(const v of views){const b=btn(L(v),()=>{if(v==='explore'||v==='calendar'){special=null;$('reset').click();if(v==='explore'&&!allMode)$('allUpcoming').click()}route(v)},'view-tab');if(v===view)b.setAttribute('aria-current','page');nav.append(b)}
   if(view==='home')drawHome();else if(view==='personal')drawPersonal();
+  if(view==='explore'){const toggle=btn(calendarMode?L('explore'):L('calendar'),()=>{calendarMode=!calendarMode;show()},'view-tab');nav.append(toggle)}
  }
  function explore(cat,price,age){special=null;$('reset').click();if(cat)chosenCategories.add(cat);$('price').value=price||'';$('audience').value=age||'';if(!allMode)$('allUpcoming').click();else render();route('explore')}
  let interests=new Set();try{const saved=JSON.parse(localStorage.getItem('qf-interests')||'[]');if(Array.isArray(saved))interests=new Set(saved.filter(c=>cats.includes(c)))}catch{}
@@ -43,6 +44,6 @@
  }
  const originalRender=render;render=function(){originalRender();if(view==='home')drawHome();else if(view==='personal')drawPersonal()};
  $('lang').addEventListener('click',()=>show());
- window.addEventListener('hashchange',()=>{view=location.hash.slice(1);if(!views.includes(view))view='home';show()});
- view=views.includes(location.hash.slice(1))?location.hash.slice(1):'home';show();
+ window.addEventListener('hashchange',()=>{view=location.hash.slice(1);if(view==='favorites')view='personal';if(view==='calendar'){view='explore';calendarMode=true}if(!views.includes(view))view='home';show()});
+ view=location.hash==='#favorites'?'personal':location.hash==='#calendar'?'explore':views.includes(location.hash.slice(1))?location.hash.slice(1):'home';calendarMode=location.hash==='#calendar';show();
 })();
