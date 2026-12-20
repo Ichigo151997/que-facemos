@@ -1638,7 +1638,10 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "time": "20:15",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "tags": [
+      "Concertos"
+    ]
   },
   {
     "title": {
@@ -2065,24 +2068,6 @@
     "organizer": "Concello de Monforte de Lemos"
   },
   {
-    "title": {
-      "gl": "SuperKlaus",
-      "es": "SuperKlaus"
-    },
-    "town": "Chantada",
-    "date": "2026-12-27",
-    "venue": "Auditorio Municipal",
-    "category": "Familia",
-    "audience": "family",
-    "source_url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
-    "price": null,
-    "organizer": "Concello de Chantada",
-    "modality": "presencial",
-    "verified": true,
-    "verified_on": "2026-12-18",
-    "time": "19:00"
-  },
-  {
     "verified": true,
     "verified_on": "2026-12-18",
     "modality": "presencial",
@@ -2297,24 +2282,6 @@
     "source_url": "https://pfclugo.com/event/xuvenlugo/",
     "registration_url": "https://xuvenlugo.com/",
     "original_image_url": "https://pfclugo.com/wp-content/uploads/2018/06/Xuvenlugo-870x550.jpg"
-  },
-  {
-    "title": {
-      "gl": "SantaClaus & Cia",
-      "es": "SantaClaus & Cia"
-    },
-    "town": "Chantada",
-    "date": "2026-12-29",
-    "venue": "Auditorio Municipal",
-    "category": "Familia",
-    "audience": "family",
-    "source_url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
-    "price": null,
-    "organizer": "Concello de Chantada",
-    "modality": "presencial",
-    "verified": true,
-    "verified_on": "2026-12-18",
-    "time": "19:00"
   },
   {
     "title": {
@@ -4886,7 +4853,9 @@
     "verified": true,
     "verified_on": "2026-12-20",
     "organizer": "Sala Tebras",
-    "tags": [],
+    "tags": [
+      "Competicions"
+    ],
     "description": {
       "gl": "Loita libre en directo. Apertura ás 20:30.",
       "es": "Lucha libre en directo. Apertura a las 20:30."

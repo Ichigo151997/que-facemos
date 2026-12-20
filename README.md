@@ -55,3 +55,10 @@ Entrega só os arquivos públicos e as miniaturas de `dist/`, excluíndo a cola 
 
 Non se confirmou unha publicación xa existente. Precísase acceso á conta Cloudflare para conectar o proxecto. Documentación: https://developers.cloudflare.com/pages/configuration/git-integration/ .
 
+
+
+### Criterios editoriais: cinema e deporte
+
+- Só cinema independente e de autor, cineclubes, filmotecas e ciclos de cinema independente verificados. Excluír as carteleiras comerciais semanais (Yelmo, Cristal etc.). Etiqueta Cine unicamente tras verificar o criterio; manter as proxeccións dubidosas en revisión.
+- Priorizar probas gratuítas, iniciación, portas abertas, rutas, carreiras populares e torneos abertos. Incluír copas, finais, campionatos e competicións singulares de calquera deporte en Lugo, así como os partidos na casa de equipos lucenses das máximas categorías nacionais sénior femininas e masculinas (primeira e, cando corresponda, segunda división nacional de alto nivel). Excluír adestramentos habituais e xornadas ordinarias de ligas inferiores salvo cita excepcional. Etiquetar Competicions nos eventos deportivos dirixidos a espectadores.
+- Prioridade gratuíta para probar e participar; as citas deportivas especiais poden ser de pago.

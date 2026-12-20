@@ -145,6 +145,19 @@
       ],
       "collection_status": "manual_review",
       "publish_automatically": false
+    },
+    {
+      "name": "Club Cultural Valle-Inclán",
+      "url": "https://clubvalleinclan.org/",
+      "type": "official_website",
+      "location": "Lugo",
+      "topics": [
+        "Cinema independente",
+        "Cineclub",
+        "Filmoteca"
+      ],
+      "collection_status": "manual_review",
+      "publish_automatically": false
     }
   ],
   "note": "Catalog histórico. O directorio ampliado e mantido está en directory.json; os adaptadores activos están en sources.json.",

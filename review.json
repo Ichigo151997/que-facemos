@@ -756,5 +756,55 @@
     "source": "Turismo Lugo Nadal",
     "status": "pending_review",
     "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "SuperKlaus",
+    "url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
+    "source": "Concello de Chantada",
+    "status": "pending_review",
+    "reason": "Proxección infantil confirmada polo Concello; non se acreditou que encaixe no criterio de cinema independente. Non publicar ata comprobalo.",
+    "event": {
+      "title": {
+        "gl": "SuperKlaus",
+        "es": "SuperKlaus"
+      },
+      "town": "Chantada",
+      "date": "2026-12-27",
+      "venue": "Auditorio Municipal",
+      "category": "Familia",
+      "audience": "family",
+      "source_url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
+      "price": null,
+      "organizer": "Concello de Chantada",
+      "modality": "presencial",
+      "verified": true,
+      "verified_on": "2026-12-18",
+      "time": "19:00"
+    }
+  },
+  {
+    "title": "SantaClaus & Cia",
+    "url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
+    "source": "Concello de Chantada",
+    "status": "pending_review",
+    "reason": "Proxección infantil confirmada polo Concello; non se acreditou que encaixe no criterio de cinema independente. Non publicar ata comprobalo.",
+    "event": {
+      "title": {
+        "gl": "SantaClaus & Cia",
+        "es": "SantaClaus & Cia"
+      },
+      "town": "Chantada",
+      "date": "2026-12-29",
+      "venue": "Auditorio Municipal",
+      "category": "Familia",
+      "audience": "family",
+      "source_url": "https://www.concellodechantada.org/2026/12/01/a-iluminacion-e-o-poboado-de-nadal-de-chantada-inauguranse-este-4-de-decembro-as-2030/",
+      "price": null,
+      "organizer": "Concello de Chantada",
+      "modality": "presencial",
+      "verified": true,
+      "verified_on": "2026-12-18",
+      "time": "19:00"
+    }
   }
 ]

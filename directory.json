@@ -2115,6 +2115,19 @@
       ],
       "channel": "secondary",
       "status": "manual_review"
+    },
+    {
+      "name": "Club Cultural Valle-Inclán",
+      "url": "https://clubvalleinclan.org/",
+      "kind": "association",
+      "area": "Lugo",
+      "topics": [
+        "Cinema independente",
+        "Cineclub",
+        "Filmoteca"
+      ],
+      "channel": "official",
+      "status": "manual_review"
     }
   ]
 }
