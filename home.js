@@ -15,7 +15,7 @@
   for(const id of ['submitTitle','submitIntro','submitActivity','submitNote'])$(id).hidden=view!=='submit';
   nav.replaceChildren();for(const v of views){const b=btn(L(v),()=>{if(v==='explore'||v==='calendar'){special=null;$('reset').click();if(v==='explore'&&!allMode)$('allUpcoming').click()}route(v)},'view-tab');if(v===view)b.setAttribute('aria-current','page');nav.append(b)}
   if(view==='home')drawHome();else if(view==='personal')drawPersonal();
-  if(view==='explore'){const toggle=btn(calendarMode?L('explore'):L('calendar'),()=>{calendarMode=!calendarMode;show()},'view-tab');nav.append(toggle)}
+  if(view==='explore'){let modes=$('exploreModes');if(!modes){modes=el('div','chips');modes.id='exploreModes';document.querySelector('.filters').before(modes)}modes.hidden=false;modes.replaceChildren();for(const [label,mode] of [[lang==='es'?'Lista':'Lista',false],[L('calendar'),true]]){const b=btn(label,()=>{calendarMode=mode;selectedDay=null;if(mode&&allMode)$('allUpcoming').click();else render();show()});b.setAttribute('aria-pressed',String(calendarMode===mode));modes.append(b)}}else if($('exploreModes'))$('exploreModes').hidden=true;
  }
  function explore(cat,price,age){special=null;$('reset').click();if(cat)chosenCategories.add(cat);$('price').value=price||'';$('audience').value=age||'';if(!allMode)$('allUpcoming').click();else render();route('explore')}
  let interests=new Set();try{const saved=JSON.parse(localStorage.getItem('qf-interests')||'[]');if(Array.isArray(saved))interests=new Set(saved.filter(c=>cats.includes(c)))}catch{}
