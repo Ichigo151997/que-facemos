@@ -137,7 +137,118 @@ const photoRules=[
  ['craft',/exposicion|arte nas|debux|dibujo|postais|decoracion|recortes|musgo|castineiro|cousinas|tropa do nadal|casa vestida/],
 ];
 const categoryPhoto={Libros:'course',Cultura:'theatre',Talleres:'craft',Ceramica:'pottery',Artesania:'craft',Terapias:'wellbeing',Cursos:'course',Natureza:'nature',Deporte:'sport',Familia:'family',Gastronomia:'food',Tecnoloxia:'technology',Outros:'course'};
-function activityPhoto(e){
+// Editorial, AI-generated activity-specific thumbnails for the December–January agenda.
+// Official event photographs remain the first choice in cardPhoto().
+const detailedPhotos = {
+ "Exposición: Os ritmos na cerna": "percussion-exhibit",
+ "Convierte tu voz en ventas: autoconfianza y estrategias para vender con naturalidad": "voice-workshop",
+ "Escritura creativa: Remitente, Polo Norte": "santa-letters",
+ "Habla con seguridad, pisa con fuerza": "voice-workshop",
+ "Concierto de Navidad de la Xove Orquestra Terra Nova": "youth-orchestra",
+ "Contenidos y prácticas para la Antropología Social en otras aulas": "anthropology-books",
+ "Mercado de artesanía de Navidad": "craft-market",
+ "Encuentro profesional de escritores y agentes del sector editorial: creación, edición y retos del oficio": "literary-panel",
+ "Xuvenlugo": "family-fair",
+ "Concierto Solsticio de invierno de SOAN": "rock-band",
+ "Festival del Conservatorio Municipal": "youth-orchestra",
+ "II Feria de Navidad de Parga": "village-fair",
+ "Mercado de Navidad": "christmas-market",
+ "Paseo Novo Norte: Arte en las calles": "modern-heritage",
+ "Taller de animación stop motion con Fernando Cortizo": "stop-motion",
+ "La Domus del Mitreo a través del tiempo": "roman-ruins",
+ "Taller: Decoración y estilismo de la mesa festiva": "festive-house",
+ "Jano Costas: circo y malabares": "puppet-theatre",
+ "Concierto coral de Navidad": "christmas-singing",
+ "Menú olvidado: sesión especial de Navidad": "festive-baking",
+ "Deloreans": "rock-band",
+ "Ismael Serrano: guitarra y voz": "acoustic-guitar",
+ "Taller de dulces de jengibre": "gingerbread",
+ "Ruta de senderismo del Agua: Parga–San Alberte": "river-hike",
+ "Taller: Centros de mesa suspendidos con musgo": "hanging-moss",
+ "Bienvenida al Apalpador": "apalpador",
+ "Concierto de Navidad de la Joven Orquesta de Lugo Terra Nova": "youth-orchestra",
+ "Xove Orquesta Tierra Nueva": "youth-orchestra",
+ "Taller de repostería navideña": "festive-baking",
+ "Fotografía con móvil y cámara": "mobile-photography",
+ "Zumba": "zumba",
+ "Las veladas del Gabinete": "community-concert",
+ "Taller: El libro de Navidad congelado": "ice-book",
+ "Crea+: La casa vestida de Navidad": "festive-house",
+ "Tempo de Nadal: taller intergeneracional": "intergenerational",
+ "Á marxe: El año en recortes": "collage",
+ "Club de lectura: Xa vemos palmeiras, de Ana Cabaleiro": "book-club",
+ "Encuentro 8000 Días con Pedro Piqueras, Benjamín Prado y Carlos Blanco": "literary-panel",
+ "Pumuky": "family-cinema",
+ "Cocina de Navidad": "festive-baking",
+ "Esgrima": "fencing",
+ "Paseo Novo Norte: Patrimonio milenario": "historic-walk",
+ "A toda cor: A tropa do Nadal": "paper-toys",
+ "A tropa do Nadal": "paper-toys",
+ "Fiesta de Papá Noel en el barrio de Paradai": "santa-street",
+ "Cine-concierto Caspervek": "silent-film",
+ "Yoga": "yoga",
+ "Los libros fugitivos": "library-hunt",
+ "Cartas desde el Polo Norte": "santa-letters",
+ "Laboratorio de historias: Cartas desde o Polo Norte": "santa-letters",
+ "Escape room de Navidad": "escape-room",
+ "O castiñeiro do Apalpador": "chestnut-craft",
+ "Concierto de Ivansan": "music-club",
+ "Concierto de Xabier Díaz & Adufeiras de Salitre": "folk-drums",
+ "Cool Flanders": "rock-band",
+ "Manualidades: ¡Navidad!": "christmas-craft",
+ "Flash! · Dani García": "magic-illusion",
+ "SuperKlaus": "family-cinema",
+ "Juegos y cantos de Navidad": "christmas-singing",
+ "Taller de Galletas Navideñas para Niños de 5 a 8 años (Christmas Cookies Workshop)": "kids-cookies",
+ "Taller de Galletas Navideñas para Niños de 9 a 12 años (Christmas Cookies Workshop)": "kids-cookies",
+ "Taller: Cocina de aprovechamiento navideño": "leftover-cooking",
+ "Os Bolechas · O tizón de Nadal": "kids-theatre",
+ "SantaClaus & Cia": "family-cinema",
+ "Concierto lírico": "opera",
+ "Paseo Novo Norte: Patrimonio contemporáneo": "modern-heritage",
+ "Navidad Mágica": "stage-magic",
+ "Concierto de Acordeireta": "accordion",
+ "San Silvestre de Guitiriz": "fun-run",
+ "San Silvestre · benjamín y alevín": "kids-race",
+ "San Silvestre · infantil y cadete": "kids-race",
+ "San Silvestre · absoluta": "adult-race",
+ "Alabama Gospel Choir": "gospel",
+ "Os Bolechas van á cabalgata dos Reis Magos": "three-kings",
+ "Maxia de Aquí e de Acolá": "stage-magic",
+ "Gaela quere ser druída": "forest-theatre",
+ "Dous rombos... Pasa para a cama!": "comedy-theatre",
+ "Galicia Magic Fest Viveiro": "stage-magic",
+ "Johann Strauss – Gran concierto de Año Nuevo": "new-year-orchestra",
+ "Galicia Magic Fest Lugo": "stage-magic",
+ "Mediación civil, familiar y comunitaria (8ª edición)": "mediation",
+ "Taller de acompañamiento educativo inclusivo y afectivo": "inclusive-education",
+ "Bienestar Físico y Emocional": "wellness",
+ "Club de Lectura antropológica 2026-2027": "anthropology-books",
+ "Coa palabra na boca — María da Pontragha": "storytelling",
+ "XVII Noites de Retranca": "standup",
+ "El lago de los cisnes": "ballet",
+ "Un siglo de magia": "stage-magic",
+ "Dónde estabas entonces": "musical-theatre",
+ "Gran fiesta de Fin de Año en A Milagrosa": "new-year-party",
+ "III Torneo de Tenis de Mesa": "table-tennis",
+ "Paseo Novo Norte: Patrimonio natural": "river-hike",
+ "Geopolítica Atlántica: Asimetrías Norte-Sur": "atlantic-geopolitics",
+ "Inglés para viajar por el mundo. Christmas Edition": "english-travel",
+ "La emigración de Postguerra a Ultramar por el puerto de Vigo: o no sólo hubo Buenos Aires": "emigration-history",
+ "CHARLAS PARA TU FUTURO PROFESIONAL. Empleo para todas las personas: programas para un mercado laboral más inclusivo": "inclusive-employment",
+ "Estadística para comprender e interpretar datos": "statistics",
+ "IV GALA PREMIOS MUNDO EDUSO – UNED PONFERRADA – TASOCTUR 2026": "awards-gala",
+ "LO VIVIDO TAMBIÉN ES SABER “El apoyo entre iguales: de la experiencia vivida al reconocimiento profesional”": "peer-support",
+ "Seminario profesional sobre Lectura Fácil": "easy-reading",
+ "De Hispania a España: dos mil años de historia": "roman-history",
+ "Semana Santa Viveirense. Patrimonio, cultura y tradición.": "holy-week",
+ "Belén de cumbre del Pico Tres Bispos": "mountain-nativity",
+ "Taller contra la desinformación": "media-literacy",
+ "Concierto familiar de Mamá Cabra": "family-concert"
+};
+function activityPhoto(e, detailed=true){
+ const key=typeof e.title==='object'&&e.title!==null?(e.title.es||e.title.gl):e.title;
+ if(detailed&&e.date<='2027-01-31'&&(e.end_date||e.date)>='2026-12-01'&&Object.prototype.hasOwnProperty.call(detailedPhotos,key))return './images/activities/specific/'+detailedPhotos[key]+'.webp';
  const title=norm(typeof e.title==='object'&&e.title!==null?[e.title.gl,e.title.es].join(' '):e.title);
  const matched=photoRules.find(([,pattern])=>pattern.test(title));
  return './images/activities/'+(matched?.[0]||categoryPhoto[e.category]||'course')+'.webp';
@@ -166,11 +277,11 @@ function openPoster(src,title,trigger){
 }
 function cardPhoto(e){
  const figure=el('figure','card-photo'),img=el('img'),caption=el('figcaption',null,t('imageIllustrative'));
- const fallback=activityPhoto(e),specific=originalPhoto(e);
+ const fallback=activityPhoto(e),generic=activityPhoto(e,false),specific=originalPhoto(e);
  img.alt=specific?(display(e.image_alt)||display(e.title)):'';
  img.loading='lazy';img.decoding='async';img.width=380;img.height=252;
  img.referrerPolicy='no-referrer';
- const useFallback=()=>{figure.classList.remove('original');const button=figure.querySelector('button');if(button){button.replaceWith(img);}img.alt='';caption.textContent=t('imageIllustrative');img.src=fallback};
+ const useFallback=()=>{figure.classList.remove('original');const button=figure.querySelector('button');if(button){button.replaceWith(img);}img.alt='';caption.textContent=t('imageIllustrative');if(fallback!==generic)img.addEventListener('error',()=>{img.src=generic},{once:true});img.src=fallback};
  if(specific){
    figure.classList.add('original');caption.textContent=e.image_credit;
    img.addEventListener('error',useFallback,{once:true});img.src=specific;
