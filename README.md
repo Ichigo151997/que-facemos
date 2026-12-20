@@ -66,3 +66,8 @@ Non se confirmou unha publicación xa existente. Precísase acceso á conta Clou
 - Imaxes deportivas con equipo: primeiro cartel oficial do partido, se está autorizado; se non o hai, escudo/logotipo oficial do club local (con crédito e permiso de uso: club_logo_credit, club_logo_permission_url, club_logo_path ou club_logo_url). Non xerar escudos con IA nin presentalos como carteis. Para rutas, carreiras e iniciación sen club, usar imaxe pertinente da actividade.
 
 - Incorporar festas patronais, romarías, verbenas, sesións vermú, charangas e actuacións públicas de orquestras e grupos en parroquias e concellos de Lugo. Consultar Orquestas de Galicia, axendas de Panorama, París de Noia, Los Satélites e outras formacións, e contrastar con cartelería ou fontes municipais/comisións. Confirmar data, lugar e acceso público, revisar cancelacións e non inventar prezo nin horarios. Etiqueta Festas; Concertos cando corresponda. Expoñer unha ficha por evento ou sesión confirmada sen duplicar o programa.
+
+
+### Propostas privadas de entidades
+
+O formulario de comunidade envía directamente a Supabase (táboa `activity_submissions`), sen conta. A difusión é gratuíta e sen ánimo de lucro. Os roles públicos só poden inserir campos de proposta; non poden ler, editar ou aprobar. A moderación realízase no panel privado de Supabase, mediante unha conta autorizada; non publicar o correo de contacto. Confirmar fontes e permiso de cartel antes de incorporar a actividade á axenda. Consultar a táboa por `status = 'pending'`. Para administración manual, revisar e actualizar o estado só desde unha conta de administración. Non se gardan os ficheiros de carteis, só ligazóns autorizadas.

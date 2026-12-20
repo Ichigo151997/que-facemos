@@ -8,11 +8,11 @@
  const label=(gl,es)=>lang()==='es'?es:gl;
  const section=document.createElement('section');
  section.id='community';section.className='sources';section.setAttribute('aria-label','Comunidade');
- section.innerHTML='<h2 id="communityTitle"></h2><p id="communityIntro"></p><button type="button" id="favoritesToggle" class="subtle"></button><p id="favoritesInfo" role="status"></p><div id="favoritesList" class="source-items"></div><h3 id="submitTitle"></h3><p id="submitIntro"></p><form id="submitActivity"><label for="submitName" id="submitNameLabel"></label><input id="submitName" required maxlength="120"><label for="submitTown" id="submitTownLabel"></label><input id="submitTown" required maxlength="120"><label for="submitDate" id="submitDateLabel"></label><input id="submitDate" type="date" required><label for="submitUrl" id="submitUrlLabel"></label><input id="submitUrl" type="url" required placeholder="https://"><label for="submitContact" id="submitContactLabel"></label><input id="submitContact" type="email" required><button type="submit" id="submitButton"></button></form><p id="submitNote"></p>';
+ section.innerHTML="<h2 id=\"communityTitle\"></h2><p id=\"communityIntro\"></p><button type=\"button\" id=\"favoritesToggle\" class=\"subtle\"></button><p id=\"favoritesInfo\" role=\"status\"></p><div id=\"favoritesList\" class=\"source-items\"></div><h3 id=\"submitTitle\"></h3><p id=\"submitIntro\"></p><form id=\"submitActivity\" aria-describedby=\"submitNote\" style=\"display:grid;gap:8px;max-width:680px\"><label for=\"submitName\" id=\"submitNameLabel\"></label><input id=\"submitName\" required maxlength=\"120\"><label for=\"submitOrganizer\" id=\"submitOrganizerLabel\"></label><input id=\"submitOrganizer\" required maxlength=\"120\" autocomplete=\"organization\"><label for=\"submitTown\" id=\"submitTownLabel\"></label><input id=\"submitTown\" required maxlength=\"120\"><label for=\"submitVenue\" id=\"submitVenueLabel\"></label><input id=\"submitVenue\" maxlength=\"200\"><label for=\"submitDate\" id=\"submitDateLabel\"></label><input id=\"submitDate\" type=\"date\" required><label for=\"submitEnd\" id=\"submitEndLabel\"></label><input id=\"submitEnd\" type=\"date\"><label for=\"submitTime\" id=\"submitTimeLabel\"></label><input id=\"submitTime\" type=\"time\"><label for=\"submitPrice\" id=\"submitPriceLabel\"></label><input id=\"submitPrice\" maxlength=\"120\"><label for=\"submitUrl\" id=\"submitUrlLabel\"></label><input id=\"submitUrl\" type=\"url\" required maxlength=\"1000\" placeholder=\"https://\"><label for=\"submitDesc\" id=\"submitDescLabel\"></label><textarea id=\"submitDesc\" rows=\"3\" maxlength=\"2000\" style=\"font:inherit;width:100%;padding:10px;border:1px solid #d9c4d2;border-radius:10px\"></textarea><label for=\"submitPoster\" id=\"submitPosterLabel\"></label><input id=\"submitPoster\" type=\"url\" maxlength=\"1000\" placeholder=\"https://\"><label style=\"display:flex;align-items:flex-start;gap:8px\"><input id=\"submitPosterPermission\" type=\"checkbox\" style=\"width:auto;min-height:0;margin-top:3px\"><span id=\"submitPosterPermissionLabel\"></span></label><label for=\"submitContact\" id=\"submitContactLabel\"></label><input id=\"submitContact\" type=\"email\" required maxlength=\"254\" autocomplete=\"email\"><div hidden aria-hidden=\"true\"><label for=\"submitWebsite\">Website</label><input id=\"submitWebsite\" tabindex=\"-1\" autocomplete=\"off\"></div><p id=\"submitNote\" style=\"font-size:.875rem\"></p><button type=\"submit\" id=\"submitButton\"></button><p id=\"submitStatus\" role=\"status\" aria-live=\"polite\"></p></form>";
  document.querySelector('main').append(section);
  let show=false;
  const client=window.supabase?.createClient('https://ordewmewrmlrylnzfqkd.supabase.co','sb_publishable_ReZgtBTT9FYTJoTqPapJCQ_bkiEJNX1');
- let user=null, ready=false, busy=false;
+ let user=null, ready=false, busy=false, submissionBusy=false, submissionState='';
  const account=document.createElement('button');account.type='button';document.querySelector('.top-actions').append(account);
  const dialog=document.createElement('dialog');dialog.style.cssText='width:min(90vw,420px);border:0;border-radius:16px;padding:24px;color:inherit;background:white;color:#48234f';
  dialog.innerHTML='<form id="accountForm" style="display:grid;gap:12px"><h2 id="accountTitle"></h2><label id="emailLabel"></label><input id="accountEmail" type="email" autocomplete="email" required><label id="passwordLabel"></label><input id="accountPassword" type="password" autocomplete="current-password" minlength="8" required><button id="loginButton" type="submit"></button><button id="registerButton" type="button"></button><button id="logoutButton" type="button"></button><button id="closeAccount" type="button"></button><p id="accountStatus" role="status"></p></form>';
@@ -66,8 +66,9 @@
   document.getElementById('favoritesInfo').textContent=show?(user?label('Favoritos sincronizados coa túa conta.','Favoritos sincronizados con tu cuenta.'):label('Os favoritos gárdanse só neste navegador.','Los favoritos se guardan solo en este navegador.')):'';
   document.getElementById('submitTitle').textContent=label('Propón unha actividade','Propón una actividad');
   document.getElementById('submitIntro').textContent=label('Se organizas un obradoiro, curso ou concerto, envíanos unha proposta para revisión.','Si organizas un taller, curso o concierto, envíanos una propuesta para revisión.');
-  [['submitNameLabel','Nome da actividade','Nombre de la actividad'],['submitTownLabel','Concello','Municipio'],['submitDateLabel','Data','Fecha'],['submitUrlLabel','Ligazón oficial','Enlace oficial'],['submitContactLabel','Correo de contacto','Correo de contacto'],['submitButton','Preparar proposta','Preparar propuesta']].forEach(([id,gl,es])=>document.getElementById(id).textContent=label(gl,es));
-  document.getElementById('submitNote').textContent=label('A proposta abrirase en GitHub para que a revises e a envíes. Require unha conta de GitHub; non se publica automaticamente na axenda. O correo de contacto será visible publicamente na proposta.','La propuesta se abrirá en GitHub para que la revises y la envíes. Requiere una cuenta de GitHub; no se publica automáticamente en la agenda. El correo de contacto será visible públicamente en la propuesta.');
+  [["submitNameLabel","Nome da actividade *","Nombre de la actividad *"],["submitOrganizerLabel","Entidade organizadora *","Entidad organizadora *"],["submitTownLabel","Concello *","Municipio *"],["submitVenueLabel","Lugar (opcional)","Lugar (opcional)"],["submitDateLabel","Data de inicio *","Fecha de inicio *"],["submitEndLabel","Data de fin (opcional)","Fecha de fin (opcional)"],["submitTimeLabel","Hora (opcional)","Hora (opcional)"],["submitPriceLabel","Prezo (opcional)","Precio (opcional)"],["submitUrlLabel","Ligazón oficial *","Enlace oficial *"],["submitDescLabel","Descrición (opcional)","Descripción (opcional)"],["submitPosterLabel","Ligazón ao cartel (opcional)","Enlace al cartel (opcional)"],["submitPosterPermissionLabel","Autorizo a difusión do cartel indicado na axenda.","Autorizo la difusión del cartel indicado en la agenda."],["submitContactLabel","Correo de contacto privado *","Correo de contacto privado *"]].forEach(([id,gl,es])=>a(id).textContent=label(gl,es));
+  refreshSubmissionStatus();
+  a('submitNote').textContent=label('O envío é gratuíto, sen rexistro e queda pendente de revisión. O correo só se usa para consultar a proposta e non se publica. Que Facemos? é unha iniciativa de difusión sen ánimo de lucro.','El envío es gratuito, sin registro y queda pendiente de revisión. El correo solo se usa para consultar la propuesta y no se publica. Que Facemos? es una iniciativa de difusión sin ánimo de lucro.');
   const list=document.getElementById('favoritesList');list.replaceChildren();
   list.hidden=!show;
   if(show){for(const url of saved){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=url;list.append(a)}}
@@ -79,11 +80,26 @@
   }
  }
  document.getElementById('favoritesToggle').addEventListener('click',()=>{show=!show;refresh()});
- document.getElementById('submitActivity').addEventListener('submit',e=>{
-  e.preventDefault();const v=id=>document.getElementById(id).value.trim();
-  const title='Proposta: '+v('submitName');
-  const body=['Actividade: '+v('submitName'),'Concello: '+v('submitTown'),'Data: '+v('submitDate'),'Ligazón oficial: '+v('submitUrl'),'Contacto (visible publicamente): '+v('submitContact'),'','Pendente de revisión editorial.'].join('\n');
-  window.open('https://github.com/Ichigo151997/que-facemos/issues/new?'+new URLSearchParams({title,body}),'_blank','noopener,noreferrer');
+ function refreshSubmissionStatus(){
+  const b=a('submitButton');b.disabled=submissionBusy;b.textContent=submissionBusy?label('Enviando…','Enviando…'):label('Enviar proposta','Enviar propuesta');
+  const messages={sent:label('Proposta recibida. Grazas! Revisarémola antes de publicala.','Propuesta recibida. ¡Gracias! La revisaremos antes de publicarla.'),error:label('Non se puido enviar a proposta. Retentao ou revisa os datos.','No se pudo enviar la propuesta. Inténtalo de nuevo o revisa los datos.'),url:label('As ligazóns deben comezar por https://.','Los enlaces deben comenzar por https://.'),dates:label('A data de fin non pode ser anterior á de inicio.','La fecha de fin no puede ser anterior a la de inicio.'),permission:label('Confirma que podemos difundir o cartel ou elimina a súa ligazón.','Confirma que podemos difundir el cartel o elimina su enlace.'),unavailable:label('O servizo non está dispoñible temporalmente. Retentao máis tarde.','El servicio no está disponible temporalmente. Inténtalo más tarde.')};
+  a('submitStatus').textContent=messages[submissionState]||'';
+ }
+ a('submitActivity').addEventListener('submit',async e=>{
+  e.preventDefault();if(submissionBusy)return;
+  const v=id=>a(id).value.trim(),optional=id=>v(id)||null;
+  if(!client){submissionState='unavailable';refreshSubmissionStatus();return;}
+  if(v('submitWebsite'))return;
+  if(!v('submitUrl').startsWith('https://')||(v('submitPoster')&&!v('submitPoster').startsWith('https://'))){submissionState='url';refreshSubmissionStatus();return;}
+  if(v('submitEnd')&&v('submitEnd')<v('submitDate')){submissionState='dates';refreshSubmissionStatus();return;}
+  if(v('submitPoster')&&!a('submitPosterPermission').checked){submissionState='permission';refreshSubmissionStatus();return;}
+  submissionBusy=true;submissionState='';refreshSubmissionStatus();
+  try{
+   const row={title:v('submitName'),organizer:v('submitOrganizer'),town:v('submitTown'),venue:optional('submitVenue'),event_date:v('submitDate'),end_date:optional('submitEnd'),event_time:optional('submitTime'),source_url:v('submitUrl'),contact_email:v('submitContact').toLowerCase(),price_info:optional('submitPrice'),description:optional('submitDesc'),poster_url:optional('submitPoster'),poster_permission:a('submitPosterPermission').checked};
+   const {error}=await client.from('activity_submissions').insert(row);
+   if(error&&error.code!=='23505')throw error;
+   a('submitActivity').reset();submissionState='sent';
+  }catch{submissionState='error';}finally{submissionBusy=false;refreshSubmissionStatus();}
  });
  const cards=document.getElementById('items');
  const observer=new MutationObserver(()=>{observer.disconnect();refresh();observer.observe(cards,{childList:true})});
