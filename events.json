@@ -16,7 +16,21 @@
     "verified_on": "2026-12-17",
     "end_date": "2027-02-12",
     "date_type": "range",
-    "organizer": "UNED Lugo"
+    "organizer": "UNED Lugo",
+    "schedule_note": {
+      "gl": "Peche de Nadal do 21 de decembro ao 4 de xaneiro. Os días 5, 7 e 8 de xaneiro, de 09:00 a 14:00, só se a sala está accesible.",
+      "es": "Cierre de Navidad del 21 de diciembre al 4 de enero. Los días 5, 7 y 8 de enero, de 09:00 a 14:00, solo si la sala está accesible."
+    },
+    "closed_ranges": [
+      {
+        "start": "2026-12-21",
+        "end": "2027-01-04"
+      },
+      {
+        "start": "2027-01-06",
+        "end": "2027-01-06"
+      }
+    ]
   },
   {
     "title": {
@@ -7059,5 +7073,68 @@
       "Concertos"
     ],
     "source_id": "manual:nadal2026:Lugo:dancing-machine-tributo-a-michael-jackson:2026-12-20"
+  },
+  {
+    "title": {
+      "gl": "La Cena Criminal",
+      "es": "La Cena Criminal"
+    },
+    "date": "2027-03-05",
+    "venue": "Taberna Terra",
+    "town": "Lugo",
+    "category": "Gastronomia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.instagram.com/la.cena.criminal/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "La Cena Criminal",
+    "description": {
+      "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
+      "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
+    }
+  },
+  {
+    "title": {
+      "gl": "La Cena Criminal",
+      "es": "La Cena Criminal"
+    },
+    "date": "2027-03-12",
+    "venue": "Casona de Labrada",
+    "town": "A Pontenova",
+    "category": "Gastronomia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.instagram.com/la.cena.criminal/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "La Cena Criminal",
+    "description": {
+      "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
+      "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
+    }
+  },
+  {
+    "title": {
+      "gl": "La Cena Criminal",
+      "es": "La Cena Criminal"
+    },
+    "date": "2027-03-13",
+    "venue": "Casona de Labrada",
+    "town": "A Pontenova",
+    "category": "Gastronomia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.instagram.com/la.cena.criminal/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "La Cena Criminal",
+    "description": {
+      "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
+      "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
+    }
   }
 ]
