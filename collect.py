@@ -10,7 +10,9 @@ FEEDS=[
  ('Xuventude Lugo','https://concellodelugo.gal/gl/general-temas/xuventude','/gl/novas/'),
  ('Lug Open Factory ERTL','https://www.lugopenfactory.com/es/school/','/es/portfolios/'),
  ('Turismo Lugo Nadal','https://mapas.lugo.gal/es/navidad-2026','/resource/'),
- ('Concello de Monforte','https://www.monfortedelemos.es/es/cultura/actualidad','/noticias/')
+ ('Concello de Monforte','https://www.monfortedelemos.es/es/cultura/actualidad','/noticias/'),
+ ('Sala Tebras','https://salatebras.com/agenda/','/eventos/'),
+ ('VivaLugo — artes escénicas e música','https://vivalugo.es/agenda/','/evento/')
 ]
 def discover():
  fetch=Fetcher(); review=json.loads((ROOT/'review.json').read_text()); seen={x.get('url') for x in review}

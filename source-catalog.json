@@ -90,6 +90,61 @@
       ],
       "collection_status": "identify_official_agenda_and_adapter",
       "publish_automatically": false
+    },
+    {
+      "name": "Club Clavicémbalo",
+      "url": "https://www.clavicembalo.gal/",
+      "location": "Lugo",
+      "type": "official_website",
+      "topics": [
+        "concertos",
+        "teatro",
+        "improvisación",
+        "microteatro",
+        "literatura"
+      ],
+      "collection_status": "manual_review",
+      "publish_automatically": false
+    },
+    {
+      "name": "Sala Jagger",
+      "url": "https://salajagger.com/",
+      "location": "Lugo",
+      "type": "official_website",
+      "topics": [
+        "Concertos",
+        "Música en directo"
+      ],
+      "collection_status": "manual_review",
+      "publish_automatically": false
+    },
+    {
+      "name": "Sala Tebras",
+      "url": "https://salatebras.com/agenda/",
+      "location": "Lugo",
+      "type": "official_website",
+      "topics": [
+        "Concertos",
+        "Humor",
+        "Espectáculos"
+      ],
+      "collection_status": "manual_review",
+      "publish_automatically": false
+    },
+    {
+      "name": "VivaLugo — axenda cultural",
+      "url": "https://vivalugo.es/agenda/",
+      "location": "Lugo",
+      "type": "cultural_agenda",
+      "topics": [
+        "Concertos",
+        "Teatro",
+        "Improvisación",
+        "Microteatro",
+        "Libros"
+      ],
+      "collection_status": "manual_review",
+      "publish_automatically": false
     }
   ],
   "note": "Catalog histórico. O directorio ampliado e mantido está en directory.json; os adaptadores activos están en sources.json.",

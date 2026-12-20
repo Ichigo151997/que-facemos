@@ -15,7 +15,7 @@
   nav.replaceChildren();for(const v of views){const b=btn(L(v),()=>{if(v==='explore'||v==='calendar'){special=null;$('reset').click();if(v==='explore'&&!allMode)$('allUpcoming').click()}route(v)},'view-tab');if(v===view)b.setAttribute('aria-current','page');nav.append(b)}
   if(view==='home')drawHome();
  }
- function explore(cat,price,age){special=null;$('reset').click();$('kind').value=cat||'';$('price').value=price||'';$('audience').value=age||'';if(!allMode)$('allUpcoming').click();else render();route('explore')}
+ function explore(cat,price,age){special=null;$('reset').click();if(cat)chosenCategories.add(cat);$('price').value=price||'';$('audience').value=age||'';if(!allMode)$('allUpcoming').click();else render();route('explore')}
  function drawHome(){
   const m=parse(todayISO).getMonth(),y=parse(todayISO).getFullYear(),end=iso(y,m,new Date(y,m+1,0).getDate());
   const rows=events.filter(e=>e.date<=end&&(e.end_date||e.date)>=todayISO);

@@ -7,10 +7,10 @@
   <meta name="description" content="Axenda de actividades, obradoiros e cursos na provincia de Lugo.">
   <title>Que Facemos? · Lugo</title>
   <link rel="stylesheet" href="style.css?v=20261218-home">
-  <script src="app.js?v=20261218-poster" defer></script>
+  <script src="app.js?v=20261220-activity-categories" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
   <script src="community.js?v=20261218-auth" defer></script>
-  <script src="home.js?v=1" defer></script>
+  <script src="home.js?v=20261220" defer></script>
 </head>
 <body>
 <header>
@@ -31,7 +31,7 @@
     <div class="filter-grid">
       <label class="search-field"><span data-i18n="search">Buscar</span><input id="q" type="search" placeholder="Buscar actividades"></label>
       <label><span data-i18n="town">Concello</span><select id="town"></select></label>
-      <label><span data-i18n="category">Categoría</span><select id="kind"></select></label>
+      <label><span data-i18n="category">Categoría</span><select id="kind" aria-describedby="categoryHelp"></select><small id="categoryHelp" data-i18n="categoryHelp">Podes marcar varias categorías.</small></label>
       <label><span data-i18n="age">Idade</span><select id="audience"></select></label>
       <label><span data-i18n="mode">Modalidade</span><select id="modality"></select></label>
       <label><span data-i18n="price">Prezo</span><select id="price"></select></label>

@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-18",
+  "updated_on": "2026-12-20",
   "description": {
     "gl": "Fontes para descubrir actividades. As ligazóns de directorio e redes son candidatas, non eventos confirmados.",
     "es": "Fuentes para descubrir actividades. Los enlaces de directorio y redes son candidatos, no eventos confirmados."
@@ -2074,6 +2074,46 @@
         "Cultura",
         "Obradoiros"
       ],
+      "status": "manual_review"
+    },
+    {
+      "name": "Sala Jagger",
+      "url": "https://salajagger.com/",
+      "kind": "private",
+      "area": "Lugo",
+      "topics": [
+        "Concertos",
+        "Música en directo"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Sala Tebras",
+      "url": "https://salatebras.com/agenda/",
+      "kind": "private",
+      "area": "Lugo",
+      "topics": [
+        "Concertos",
+        "Humor",
+        "Espectáculos"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "VivaLugo — axenda cultural",
+      "url": "https://vivalugo.es/agenda/",
+      "kind": "private",
+      "area": "Lugo",
+      "topics": [
+        "Concertos",
+        "Teatro",
+        "Improvisación",
+        "Microteatro",
+        "Libros"
+      ],
+      "channel": "secondary",
       "status": "manual_review"
     }
   ]

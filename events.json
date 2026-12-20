@@ -4620,6 +4620,277 @@
     "source_url": "https://www.deputacionlugo.gal/es/node/85373",
     "verified": true,
     "verified_on": "2026-12-20",
-    "organizer": "Asociación de Empresarios e Comerciantes da Milagrosa"
+    "organizer": "Asociación de Empresarios e Comerciantes da Milagrosa",
+    "modality": "presencial",
+    "price": null
+  },
+  {
+    "title": {
+      "gl": "BACK TO… · Yaser, Alex G e Borjita",
+      "es": "BACK TO… · Yaser, Alex G y Borjita"
+    },
+    "town": "Lugo",
+    "venue": "Sala Jagger",
+    "date": "2026-12-26",
+    "time": "17:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 15,
+    "source_url": "https://vivalugo.es/evento/vuelve-back-to-a-sala-jagger/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Jagger",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Sesión DJ. Terceiro tramo de venda desde o 15 de decembro.",
+      "es": "Sesión DJ. Tercer tramo de venta desde el 15 de diciembre."
+    }
+  },
+  {
+    "title": {
+      "gl": "Concerto de Muñeca Rusa",
+      "es": "Concierto de Muñeca Rusa"
+    },
+    "town": "Lugo",
+    "venue": "Sala Jagger",
+    "date": "2027-01-08",
+    "time": "22:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 15,
+    "source_url": "https://salajagger.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Jagger",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Rock e indie. Horario anunciado pola sala; confirma a hora do comezo.",
+      "es": "Rock e indie. Horario anunciado por la sala; confirma la hora de comienzo."
+    },
+    "price_type": "from"
+  },
+  {
+    "title": {
+      "gl": "Concerto de Flora + Lu Gambinos",
+      "es": "Concierto de Flora + Lu Gambinos"
+    },
+    "town": "Lugo",
+    "venue": "Sala Jagger",
+    "date": "2027-01-15",
+    "time": "20:30",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://tickety.es/event/concierto-flora-lu-gambinos",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Jagger",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Metal alternativo e hip hop galego.",
+      "es": "Metal alternativo y hip hop gallego."
+    }
+  },
+  {
+    "title": {
+      "gl": "Concerto de Ángel Stanich",
+      "es": "Concierto de Ángel Stanich"
+    },
+    "town": "Lugo",
+    "venue": "Sala Jagger",
+    "date": "2027-01-22",
+    "time": "21:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 24,
+    "source_url": "https://salajagger.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Jagger",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Folk e rock. Entrada anticipada 24 €; billeteira 28 €.",
+      "es": "Folk y rock. Entrada anticipada 24 €; taquilla 28 €."
+    },
+    "price_type": "from"
+  },
+  {
+    "title": {
+      "gl": "Concerto de Levitants",
+      "es": "Concierto de Levitants"
+    },
+    "town": "Lugo",
+    "venue": "Sala Jagger",
+    "date": "2027-01-23",
+    "time": "22:30",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 16,
+    "source_url": "https://salajagger.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Jagger",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Post-punk e rock. Entrada anticipada 16 €; billeteira 20 €.",
+      "es": "Post-punk y rock. Entrada anticipada 16 €; taquilla 20 €."
+    },
+    "price_type": "from"
+  },
+  {
+    "title": {
+      "gl": "Presentación e recital: Galiciaplanismo caníbal",
+      "es": "Presentación y recital: Galiciaplanismo caníbal"
+    },
+    "town": "Lugo",
+    "venue": "Club Clavicémbalo",
+    "date": "2026-12-23",
+    "time": "19:30",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://vivalugo.es/evento/presentacion-do-libro-e-recital-galiciaplanismo-canibal/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Club Clavicémbalo",
+    "tags": [
+      "Libros"
+    ],
+    "description": {
+      "gl": "Con Antón Reixa, Lois Pérez e Nuno Pico.",
+      "es": "Con Antón Reixa, Lois Pérez y Nuno Pico."
+    }
+  },
+  {
+    "title": {
+      "gl": "Festival Morrovisión 2026",
+      "es": "Festival Morrovisión 2026"
+    },
+    "town": "Lugo",
+    "venue": "Club Clavicémbalo",
+    "date": "2026-12-28",
+    "time": "22:30",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/evento/festival-morrovision-2026/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Club Clavicémbalo",
+    "tags": [
+      "Teatro"
+    ]
+  },
+  {
+    "title": {
+      "gl": "Jorobados del Miño en vivo",
+      "es": "Jorobados del Miño en vivo"
+    },
+    "town": "Lugo",
+    "venue": "Club Clavicémbalo",
+    "date": "2027-01-08",
+    "time": "22:30",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/evento/jorobados-del-mino-en-vivo/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Club Clavicémbalo",
+    "tags": [
+      "Concertos"
+    ]
+  },
+  {
+    "title": {
+      "gl": "Festa de Aninovo 2027",
+      "es": "Fiesta de Año Nuevo 2027"
+    },
+    "town": "Lugo",
+    "venue": "Sala Tebras",
+    "date": "2027-01-01",
+    "time": "01:00",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": 10,
+    "source_url": "https://salatebras.com/eventos/fin-de-ano-2027/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Tebras",
+    "tags": [],
+    "description": {
+      "gl": "Sesión DJ para maiores de 18 anos; noite do 31 de decembro ao 1 de xaneiro.",
+      "es": "Sesión DJ para mayores de 18 años; noche del 31 de diciembre al 1 de enero."
+    },
+    "price_type": "from"
+  },
+  {
+    "title": {
+      "gl": "Concerto de Dulce Castigo",
+      "es": "Concierto de Dulce Castigo"
+    },
+    "town": "Lugo",
+    "venue": "Sala Tebras",
+    "date": "2027-01-09",
+    "time": "22:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 18,
+    "source_url": "https://salatebras.com/eventos/dulce-castigo-2027/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Tebras",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Tributo a Los Suaves. Apertura ás 21:00.",
+      "es": "Tributo a Los Suaves. Apertura a las 21:00."
+    },
+    "price_type": "from"
+  },
+  {
+    "title": {
+      "gl": "Atlántica Wrestling Esmorga",
+      "es": "Atlántica Wrestling Esmorga"
+    },
+    "town": "Lugo",
+    "venue": "Sala Tebras",
+    "date": "2027-01-16",
+    "time": "21:00",
+    "category": "Deporte",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 12,
+    "source_url": "https://salatebras.com/eventos/atlantica-wrestling-esmorga-2027/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Tebras",
+    "tags": [],
+    "description": {
+      "gl": "Loita libre en directo. Apertura ás 20:30.",
+      "es": "Lucha libre en directo. Apertura a las 20:30."
+    },
+    "price_type": "from"
   }
 ]
