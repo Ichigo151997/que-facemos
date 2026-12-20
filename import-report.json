@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "results": [
     {
       "name": "Cultura de Galicia — RSS axenda",
@@ -12,21 +12,14 @@
     {
       "name": "UNED — índice oficial de actividades",
       "url": "https://extension.uned.es/indice",
-      "status": "partial",
-      "verified": 20,
-      "review": 1,
-      "review_examples": [
-        {
-          "title": "Mujeres de altos vuelos",
-          "url": "https://extension.uned.es/actividad/idactividad/57513",
-          "status": "pending_review",
-          "reason": "detail date disagrees"
-        }
-      ]
+      "status": "error",
+      "verified": 0,
+      "review": 0,
+      "error": "<urlopen error timed out>"
     }
   ],
   "added": 0,
   "updated": 0,
-  "total": 180,
+  "total": 191,
   "validation_errors": []
 }
