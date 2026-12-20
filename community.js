@@ -15,14 +15,16 @@
  let user=null, ready=false, busy=false, submissionBusy=false, submissionState='';
  const account=document.createElement('button');account.type='button';document.querySelector('.top-actions').append(account);
  const dialog=document.createElement('dialog');dialog.style.cssText='width:min(90vw,420px);border:0;border-radius:16px;padding:24px;color:inherit;background:white;color:#48234f';
- dialog.innerHTML='<form id="accountForm" style="display:grid;gap:12px"><h2 id="accountTitle"></h2><label id="emailLabel"></label><input id="accountEmail" type="email" autocomplete="email" required><label id="passwordLabel"></label><input id="accountPassword" type="password" autocomplete="current-password" minlength="8" required><button id="loginButton" type="submit"></button><button id="registerButton" type="button"></button><button id="logoutButton" type="button"></button><button id="closeAccount" type="button"></button><p id="accountStatus" role="status"></p></form>';
+ dialog.innerHTML='<form id="accountForm" style="display:grid;gap:12px"><h2 id="accountTitle"></h2><label id="emailLabel"></label><input id="accountEmail" type="email" autocomplete="email" required><label id="passwordLabel"></label><input id="accountPassword" type="password" autocomplete="current-password" minlength="8" required><button id="loginButton" type="submit"></button><button id="registerButton" type="button"></button><button id="resendButton" type="button"></button><button id="logoutButton" type="button"></button><button id="closeAccount" type="button"></button><p id="accountStatus" role="status"></p></form>';
  document.body.append(dialog);
  const a=id=>document.getElementById(id);
  const status=s=>a('accountStatus').textContent=s;
+ function authError(e){const code=e?.code||'',msg=e?.message||'';if(code==='email_not_confirmed'||/email not confirmed/i.test(msg))return label('Confirma o teu correo ou solicita un novo enlace.','Confirma tu correo o solicita un nuevo enlace.');if(code==='invalid_credentials'||/invalid login credentials/i.test(msg))return label('Correo ou contrasinal incorrectos.','Correo o contraseña incorrectos.');if(/rate.limit|seconds|too many/i.test(msg)||code.includes('rate_limit'))return label('Agarda uns minutos antes de volver intentalo.','Espera unos minutos antes de volver a intentarlo.');return label('Non se puido completar a operación. Revisa os datos ou inténtao máis tarde.','No se pudo completar la operación. Revisa los datos o inténtalo más tarde.');}
+
  function accountUI(){
  account.textContent=label('👤 A miña conta','👤 Mi cuenta');
- for(const [id,gl,es] of [['accountTitle','A miña conta','Mi cuenta'],['emailLabel','Correo electrónico','Correo electrónico'],['passwordLabel','Contrasinal (mín. 8 caracteres)','Contraseña (mín. 8 caracteres)'],['loginButton','Iniciar sesión','Iniciar sesión'],['registerButton','Crear conta','Crear cuenta'],['logoutButton','Pechar sesión','Cerrar sesión'],['closeAccount','Pechar','Cerrar']])a(id).textContent=label(gl,es);
- for(const id of ['emailLabel','passwordLabel','accountEmail','accountPassword','loginButton','registerButton'])a(id).hidden=!!user;
+ for(const [id,gl,es] of [['accountTitle','A miña conta','Mi cuenta'],['emailLabel','Correo electrónico','Correo electrónico'],['passwordLabel','Contrasinal (mín. 8 caracteres)','Contraseña (mín. 8 caracteres)'],['loginButton','Iniciar sesión','Iniciar sesión'],['registerButton','Crear conta','Crear cuenta'],['resendButton','Reenviar correo de confirmación','Reenviar correo de confirmación'],['logoutButton','Pechar sesión','Cerrar sesión'],['closeAccount','Pechar','Cerrar']])a(id).textContent=label(gl,es);
+ for(const id of ['emailLabel','passwordLabel','accountEmail','accountPassword','loginButton','registerButton','resendButton'])a(id).hidden=!!user;
  a('logoutButton').hidden=!user;
  a('accountEmail').required=!user;a('accountPassword').required=!user;
  }
@@ -34,10 +36,12 @@
  const result=register?await client.auth.signUp({email,password,options:{emailRedirectTo:'https://ichigo151997.github.io/que-facemos/'}}):await client.auth.signInWithPassword({email,password});
  if(result.error)throw result.error;
  a('accountPassword').value='';status(register&&!result.data.session?label('Revisa o correo para confirmar a conta.','Revisa tu correo para confirmar la cuenta.'):label('Sesión iniciada','Sesión iniciada'));
- }catch(e){status(e.message)}finally{busy=false}
+ }catch(e){status(authError(e))}finally{busy=false}
  }
  a('accountForm').onsubmit=e=>{e.preventDefault();authenticate(false)};
  a('registerButton').onclick=()=>authenticate(true);
+ a('resendButton').onclick=async()=>{if(!client||busy||!a('accountEmail').reportValidity())return;busy=true;a('resendButton').disabled=true;try{const {error}=await client.auth.resend({type:'signup',email:a('accountEmail').value.trim(),options:{emailRedirectTo:'https://ichigo151997.github.io/que-facemos/'}});if(error)throw error;status(label('Se a conta está pendente de confirmar, revisa o correo e o spam.','Si la cuenta está pendiente de confirmar, revisa el correo y el spam.'));}catch(e){status(authError(e))}finally{busy=false;a('resendButton').disabled=false}};
+
  a('logoutButton').onclick=async()=>{if(client){const {error}=await client.auth.signOut();status(error?error.message:label('Sesión pechada','Sesión cerrada'))}};
  accountUI();
  if(client)client.auth.onAuthStateChange((_event,session)=>{setTimeout(async()=>{
