@@ -2128,6 +2128,70 @@
       ],
       "channel": "official",
       "status": "manual_review"
+    },
+    {
+      "name": "Orquestas de Galicia — festas e verbenas",
+      "url": "https://www.orquestasdegalicia.es/fiestas",
+      "kind": "private",
+      "area": "Galicia — filtrar Lugo",
+      "topics": [
+        "Festas",
+        "Verbenas",
+        "Orquestras",
+        "Charangas",
+        "Sesión vermú"
+      ],
+      "channel": "secondary",
+      "status": "manual_review"
+    },
+    {
+      "name": "París de Noia — axenda oficial",
+      "url": "https://www.parisdenoia.es/eventos",
+      "kind": "private",
+      "area": "Galicia — filtrar Lugo",
+      "topics": [
+        "Orquestras",
+        "Festas",
+        "Concertos"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Panorama — calendario de actuacións",
+      "url": "https://www.orquestasdegalicia.es/formaciones/orquesta/panorama/fechas",
+      "kind": "private",
+      "area": "Galicia — filtrar Lugo",
+      "topics": [
+        "Orquestras",
+        "Verbenas"
+      ],
+      "channel": "secondary",
+      "status": "manual_review"
+    },
+    {
+      "name": "Los Satélites — web oficial",
+      "url": "https://lossatelites.es/",
+      "kind": "private",
+      "area": "Galicia — filtrar Lugo",
+      "topics": [
+        "Orquestras",
+        "Festas"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Los Satélites — datas de actuación",
+      "url": "https://www.orquestasdegalicia.es/formaciones/orquesta/los-satelites/fechas",
+      "kind": "private",
+      "area": "Galicia — filtrar Lugo",
+      "topics": [
+        "Orquestras",
+        "Verbenas"
+      ],
+      "channel": "secondary",
+      "status": "manual_review"
     }
   ]
 }

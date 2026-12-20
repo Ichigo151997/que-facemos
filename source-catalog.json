@@ -158,6 +158,70 @@
       ],
       "collection_status": "manual_review",
       "publish_automatically": false
+    },
+    {
+      "name": "Orquestas de Galicia — festas e verbenas",
+      "url": "https://www.orquestasdegalicia.es/fiestas",
+      "location": "Galicia — filtrar Lugo",
+      "type": "cultural_agenda",
+      "topics": [
+        "Festas",
+        "Verbenas",
+        "Orquestras",
+        "Charangas",
+        "Sesión vermú"
+      ],
+      "collection_status": "manual_review",
+      "publish_automatically": false
+    },
+    {
+      "name": "París de Noia — axenda oficial",
+      "url": "https://www.parisdenoia.es/eventos",
+      "location": "Galicia — filtrar Lugo",
+      "type": "official_website",
+      "topics": [
+        "Orquestras",
+        "Festas",
+        "Concertos"
+      ],
+      "collection_status": "manual_review",
+      "publish_automatically": false
+    },
+    {
+      "name": "Panorama — calendario de actuacións",
+      "url": "https://www.orquestasdegalicia.es/formaciones/orquesta/panorama/fechas",
+      "location": "Galicia — filtrar Lugo",
+      "type": "cultural_agenda",
+      "topics": [
+        "Orquestras",
+        "Verbenas"
+      ],
+      "collection_status": "manual_review",
+      "publish_automatically": false
+    },
+    {
+      "name": "Los Satélites — web oficial",
+      "url": "https://lossatelites.es/",
+      "location": "Galicia — filtrar Lugo",
+      "type": "official_website",
+      "topics": [
+        "Orquestras",
+        "Festas"
+      ],
+      "collection_status": "manual_review",
+      "publish_automatically": false
+    },
+    {
+      "name": "Los Satélites — datas de actuación",
+      "url": "https://www.orquestasdegalicia.es/formaciones/orquesta/los-satelites/fechas",
+      "location": "Galicia — filtrar Lugo",
+      "type": "cultural_agenda",
+      "topics": [
+        "Orquestras",
+        "Verbenas"
+      ],
+      "collection_status": "manual_review",
+      "publish_automatically": false
     }
   ],
   "note": "Catalog histórico. O directorio ampliado e mantido está en directory.json; os adaptadores activos están en sources.json.",

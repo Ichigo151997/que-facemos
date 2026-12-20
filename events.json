@@ -4589,7 +4589,10 @@
     "verified_on": "2026-12-20",
     "organizer": "Asociación de Empresarios e Comerciantes da Milagrosa",
     "modality": "presencial",
-    "price": null
+    "price": null,
+    "tags": [
+      "Festas"
+    ]
   },
   {
     "title": {
@@ -4861,5 +4864,31 @@
       "es": "Lucha libre en directo. Apertura a las 20:30."
     },
     "price_type": "from"
+  },
+  {
+    "title": {
+      "gl": "Festa de Santo Estevo: verbena con Los Satélites",
+      "es": "Fiesta de San Esteban: verbena con Los Satélites"
+    },
+    "town": "Guitiriz",
+    "venue": "Parga",
+    "date": "2026-12-26",
+    "time": "22:00",
+    "category": "Cultura",
+    "tags": [
+      "Festas",
+      "Concertos"
+    ],
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.orquestasdegalicia.es/fiestas/lugo/parga-guitiriz/26-12-2026-orquesta-los-satelites-209023",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Comisión de Fiestas San Roque de Parga 2026/27",
+    "description": {
+      "gl": "Verbena anunciada no cartel da comisión para a Festa de Santo Estevo. Hai sesión vermú anunciada; a formación e o horario non están confirmados.",
+      "es": "Verbena anunciada en el cartel de la comisión para la Fiesta de San Esteban. Se anuncia sesión vermú; formación y horario sin confirmar."
+    }
   }
 ]
