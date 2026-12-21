@@ -1093,5 +1093,19 @@
     "source": "VivaLugo — artes escénicas e música",
     "status": "pending_review",
     "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "Aplazamiento concierto CAMELA - Tour 2026",
+    "url": "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/aplazamiento-concierto-camela-tour-2026/suceso/1453919187592",
+    "status": "pending_review",
+    "reason": "Cancellation or postponement notice; verify replacement date"
+  },
+  {
+    "title": "Concierto de SERGIO DALMA - TOUR RITORNO A VIA DALMA",
+    "url": "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/concierto-de-sergio-dalma-tour-ritorno-a-via-dalma/suceso/1453930285274",
+    "status": "resolved_duplicate",
+    "reason": "Possible duplicate; manual confirmation required",
+    "date": "2027-01-23",
+    "resolution": "Same artist, tour, venue, date and time; linked to existing Sergio Dalma record without new event."
   }
 ]

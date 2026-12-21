@@ -22,3 +22,6 @@
 - A detección de duplicados compara títulos bilingües e normalizados, concello, recinto, data e hora; as coincidencias ambiguas pasan a revisión. Non se eliminan eventos históricos. Os IDs persistentes manteñen os favoritos.
 - Xeografía: `scope: galicia_major` e provincia separan grandes citas galegas das recomendacións locais. A importación RSS deixa os eventos externos con indicios de gran evento en revisión, non os publica sen confirmación. A Coruña si ten un adaptador probado.
 - O fluxo de saúde rota fontes cada día e conserva o informe como artefacto. A publicación automática despacha explicitamente GitHub Pages cando hai cambios de datos, xa que os pushes de GITHUB_TOKEN non activan o workflow de Pages.
+
+- Segunda execución real completa: UNED 13 fichas, Coruña 11, 16 coincidencias con rexistros existentes, 7 altas e 6 actualizacións de metadatos; unha posible duplicidade confirmada manualmente (Sergio Dalma, dúas fichas municipais) e un aprazamento de Camela en revisión. Cultura de Galicia devolveu HTTP 503 nesta execución; consérvanse os datos anteriores.
+- Incorporáronse tamén a través de fontes primarias musicais de gran formato en Ourense, Vigo e A Coruña, con asentos, horarios e limitacións de idade cando constan. Book of Mormon: idade mínima de 16 anos segundo o vendedor oficial, non todos os públicos.

@@ -1,25 +1,44 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "results": [
     {
       "name": "Cultura de Galicia — RSS axenda",
       "url": "https://www.cultura.gal/gl/rssaxenda",
-      "status": "ok",
-      "verified": 5,
+      "status": "error",
+      "verified": 0,
       "review": 0,
-      "review_examples": []
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "name": "UNED — índice oficial de actividades",
       "url": "https://extension.uned.es/indice",
-      "status": "error",
-      "verified": 0,
+      "status": "ok",
+      "verified": 13,
       "review": 0,
-      "error": "<urlopen error timed out>"
+      "review_examples": []
+    },
+    {
+      "name": "Concello da Coruña — axenda de concertos",
+      "url": "https://www.coruna.gal/cultura/es/agenda/proximos-eventos?argIdioma=es&categoriaID=1416881828804",
+      "status": "partial",
+      "verified": 11,
+      "review": 1,
+      "review_examples": [
+        {
+          "title": "Aplazamiento concierto CAMELA - Tour 2026",
+          "url": "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/aplazamiento-concierto-camela-tour-2026/suceso/1453919187592",
+          "status": "pending_review",
+          "reason": "Cancellation or postponement notice; verify replacement date"
+        }
+      ]
     }
   ],
-  "added": 0,
-  "updated": 0,
-  "total": 191,
+  "added": 7,
+  "updated": 6,
+  "total": 262,
+  "active": 207,
+  "archived": 55,
+  "matched_existing": 16,
+  "possible_duplicates": 1,
   "validation_errors": []
 }

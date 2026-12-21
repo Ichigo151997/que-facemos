@@ -46,7 +46,7 @@ const isLocal=e=>provinceOf(e)==='Lugo';
 const upcomingOrder=(a,b)=>a.date.localeCompare(b.date)||(a.time||'').localeCompare(b.time||'');
 const recommendedOrder=(a,b)=>Number(!isLocal(a))-Number(!isLocal(b))||upcomingOrder(a,b);
 // "All audiences" is an explicit event label; an empty selection applies no age filter.
-function matchesAudience(e,age){return !age||e.audience===age||(age!=='all'&&age!=='unknown'&&e.audience==='all')||(age==='kids'&&e.audience==='family');}
+function matchesAudience(e,age){return !age||e.audience===age||e.audience_groups?.includes(age)||(age!=='all'&&age!=='unknown'&&e.audience==='all')||(age==='kids'&&e.audience==='family');}
 const selectedAges=new Set();
 function activeAges(){const primary=$('audience').value;return new Set([...selectedAges,...(primary?[primary]:[])]);}
 function refreshAgeChips(){const active=activeAges(),root=$('ageChips');if(!root)return;root.replaceChildren();for(const age of audiences){const b=el('button',null,t(age));b.type='button';b.dataset.age=age;b.setAttribute('aria-pressed',String(active.has(age)));b.onclick=()=>{if(active.has(age)){selectedAges.delete(age);if($('audience').value===age)$('audience').value='';}else selectedAges.add(age);selectedDay=null;render()};root.append(b);}}

@@ -346,6 +346,8 @@ def duplicate_match(existing,incoming):
 def merge(existing,incoming,review=None,metrics=None):
     # Prefer individually verified manual records; update automatically managed sources.
     out=list(existing); ids={e.get('source_id'):i for i,e in enumerate(out) if e.get('source_id')}
+    for i,e in enumerate(out):
+        for alias in e.get('source_aliases',[]): ids[alias]=i
     keys={event_key(e):i for i,e in enumerate(out)}
     urlkeys={(e.get('source_url'),e.get('date')):i for i,e in enumerate(out) if 'extension.uned.es/actividad/' in e.get('source_url','') or 'cultura.gal/gl/evento/' in e.get('source_url','')}
     added=updated=0

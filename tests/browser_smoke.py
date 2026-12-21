@@ -80,6 +80,7 @@ def main():
         page.locator('#allUpcoming').click()
         all_cards=page.locator('#items article').count()
         assert page.locator('#items .card-photo img').count()==all_cards
+        assert page.locator('#items .activity-summary').count()==all_cards
         thumbs=page.locator('#items .card-photo img').evaluate_all(
             "(imgs) => [...new Set(imgs.map(img => img.getAttribute('src')))]"
         )
@@ -177,6 +178,12 @@ def main():
         mobile.locator('#items .card-photo img').first.scroll_into_view_if_needed()
         mobile.wait_for_function("document.querySelector('#items .card-photo img').naturalWidth > 0")
         assert mobile.locator('#items .card-photo').first.bounding_box()['height']==112
+        mobile.locator('#items .card-photo.original button').first.tap()
+        assert mobile.locator('dialog[open]').is_visible()
+        mobile.locator('dialog[open]').get_by_role('button',name='Zoom +').tap()
+        assert mobile.locator('dialog[open]').get_by_role('button',name='Zoom −').is_visible()
+        mobile.locator('dialog[open]').get_by_role('button',name='Pechar ×').tap()
+        assert not mobile.locator('dialog[open]').count()
         mobile.locator('#price').select_option('free');assert mobile.locator('#items .card').count()>0;assert all(i=='De balde' for i in mobile.locator('#items .card .price').all_inner_texts())
         print('Mobile 390px: no horizontal overflow; free-price filter PASS',flush=True)
         b.close()

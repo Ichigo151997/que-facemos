@@ -35,6 +35,383 @@
   },
   {
     "title": {
+      "gl": "Belén de Playmobil",
+      "es": "Belén de Playmobil"
+    },
+    "town": "Lugo",
+    "date": "2026-12-04",
+    "venue": "Praza de Abastos",
+    "category": "Familia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-07",
+    "date_type": "range",
+    "description": {
+      "gl": "Luns a venres 08:00–20:00; sábados 08:30–14:30.",
+      "es": "Lunes a viernes 08:00–20:00; sábados 08:30–14:30."
+    },
+    "source_id": "manual:nadal2026:Lugo:belen-de-playmobil:2026-12-04",
+    "id": "qf-3523a2b6a6e4baf16b280903"
+  },
+  {
+    "title": {
+      "gl": "Mercado de Nadal",
+      "es": "Mercado de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-04",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-05",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-04",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-04",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-05",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-05",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-06",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-06",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-07",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-07",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-08",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-08",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-09",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-09",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-10",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-10",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-11",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-11",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-12",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-12",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-13",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-13",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-14",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-14",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-16",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-16",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-17",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-17",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-21",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-21",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-24",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "17:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "17:00",
+        "end_time": "20:30"
+      }
+    ],
+    "description": {
+      "gl": "Casetas, obradoiros e espectáculos. Pechado 25 de decembro e 1 de xaneiro; algunhas casetas poden ampliar o horario.",
+      "es": "Casetas, talleres y espectáculos. Cerrado el 25 de diciembre y el 1 de enero; algunas casetas pueden ampliar el horario."
+    },
+    "source_id": "manual:nadal2026:Lugo:mercado-de-nadal:2026-12-04",
+    "id": "qf-f0053b953489a5dc95b01301"
+  },
+  {
+    "title": {
+      "gl": "Ruta L-U-G-O de Nadal",
+      "es": "Ruta L-U-G-O de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-04",
+    "venue": "Parque da Milagrosa, rúa Menorca, Agro do Rolo e praza do CIS",
+    "category": "Familia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-06",
+    "date_type": "range",
+    "description": {
+      "gl": "Percorrido a pé de 2,25 km con catro escenarios, contos e letras para formar LUGO; dispoñible todo o día.",
+      "es": "Recorrido a pie de 2,25 km con cuatro escenarios, cuentos y letras para formar LUGO; disponible todo el día."
+    },
+    "source_id": "manual:nadal2026:Lugo:ruta-l-u-g-o-de-nadal:2026-12-04",
+    "id": "qf-b3609adb1fb3eb8d678e5639"
+  },
+  {
+    "title": {
       "gl": "Geopolítica Atlántica: Asimetrías Norte-Sur",
       "es": "Geopolítica Atlántica: Asimetrías Norte-Sur"
     },
@@ -216,6 +593,420 @@
   },
   {
     "title": {
+      "gl": "Carrusel de Nadal: Praza da Milagrosa",
+      "es": "Carrusel de Navidad: Praza da Milagrosa"
+    },
+    "town": "Lugo",
+    "date": "2026-12-18",
+    "venue": "Praza da Milagrosa",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-06",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-18",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-21",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-21",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-24",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-24",
+        "time": "16:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "16:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "16:00",
+        "end_time": "21:00"
+      }
+    ],
+    "description": {
+      "gl": "Entradas gratuítas en comercios e hostalaría colaboradores coas compras ou consumicións e no quiosco da Praza Maior. Baixo estímulo de 12 a 13 h os días 21, 23, 26, 28 e 30 de decembro e 2 e 4 de xaneiro. Pecha 25/12 e 1/1.",
+      "es": "Entradas gratuitas en comercios y hostelería colaboradores con compras o consumiciones y en el quiosco de la Plaza Mayor. Baja estimulación de 12 a 13 h los días 21, 23, 26, 28 y 30 de diciembre y 2 y 4 de enero. Cerrado 25/12 y 1/1."
+    },
+    "source_id": "manual:nadal2026:Lugo:carrusel-de-nadal-praza-da-milagrosa:2026-12-18",
+    "id": "qf-f0dd58c6e9cd1ef4a55058a2"
+  },
+  {
+    "title": {
+      "gl": "Carrusel de Nadal: Praza do Ferrol",
+      "es": "Carrusel de Navidad: Praza do Ferrol"
+    },
+    "town": "Lugo",
+    "date": "2026-12-18",
+    "venue": "Praza do Ferrol",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-06",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-18",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-21",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-21",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-24",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-24",
+        "time": "16:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "16:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "16:00",
+        "end_time": "21:00"
+      }
+    ],
+    "description": {
+      "gl": "Entradas gratuítas en comercios e hostalaría colaboradores coas compras ou consumicións e no quiosco da Praza Maior. Baixo estímulo de 12 a 13 h os días 21, 23, 26, 28 e 30 de decembro e 2 e 4 de xaneiro. Pecha 25/12 e 1/1.",
+      "es": "Entradas gratuitas en comercios y hostelería colaboradores con compras o consumiciones y en el quiosco de la Plaza Mayor. Baja estimulación de 12 a 13 h los días 21, 23, 26, 28 y 30 de diciembre y 2 y 4 de enero. Cerrado 25/12 y 1/1."
+    },
+    "source_id": "manual:nadal2026:Lugo:carrusel-de-nadal-praza-do-ferrol:2026-12-18",
+    "id": "qf-694ce7312e3f4cf144f830e8"
+  },
+  {
+    "title": {
       "gl": "Concerto de Nadal da Xove Orquestra Terra Nova",
       "es": "Concierto de Navidad de la Xove Orquestra Terra Nova"
     },
@@ -384,6 +1175,213 @@
     "source_id": "uned:55845",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/55845",
     "id": "qf-87b6950b60a684a7c4a66a13"
+  },
+  {
+    "title": {
+      "gl": "Trenciño recreativo de Nadal",
+      "es": "Tren recreativo de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-18",
+    "venue": "Praza de Augas Férreas",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-06",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-18",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-21",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-21",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-24",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-24",
+        "time": "16:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "16:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "16:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "16:00",
+        "end_time": "21:00"
+      }
+    ],
+    "description": {
+      "gl": "Sen reserva nin tickets; acceso por orde de chegada con dous monitores. Pechado 25/12 e 1/1.",
+      "es": "Sin reserva ni entradas; acceso por orden de llegada con dos monitores. Cerrado 25/12 y 1/1."
+    },
+    "source_id": "manual:nadal2026:Lugo:trencino-recreativo-de-nadal:2026-12-18",
+    "id": "qf-d6c9a44510c90d64b300e9e4"
   },
   {
     "title": {
@@ -640,6 +1638,31 @@
     "registration_url": "https://formulario.xuventudelugo.gal/",
     "organizer": "Xuventude Lugo",
     "id": "qf-9a22a6c0fa9a9f3667fdab75"
+  },
+  {
+    "title": {
+      "gl": "Carpa interxeracional «Conto de Nadal»",
+      "es": "Carpa intergeneracional «Cuento de Navidad»"
+    },
+    "town": "Lugo",
+    "date": "2026-12-19",
+    "venue": "Horta do Seminario",
+    "category": "Familia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-05",
+    "date_type": "range",
+    "description": {
+      "gl": "Programación diaria gratuíta: contacontos, obradoiros, espectáculos familiares e concertos de corais. Consulta o programa para horarios.",
+      "es": "Programación diaria gratuita: cuentacuentos, talleres, espectáculos familiares y conciertos de corales. Consulta el programa para horarios."
+    },
+    "source_id": "manual:nadal2026:Lugo:carpa-interxeracional-conto-de-nadal-:2026-12-19",
+    "id": "qf-3e28cec6f9bb1381e2301c82"
   },
   {
     "title": {
@@ -951,6 +1974,119 @@
   },
   {
     "title": {
+      "gl": "Chocolatada solidaria",
+      "es": "Chocolatada solidaria"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Gastronomia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-05",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-20",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "18:00",
+        "end_time": "20:00"
+      }
+    ],
+    "source_id": "manual:nadal2026:Lugo:chocolatada-solidaria:2026-12-20",
+    "id": "qf-134eb77c95415779540a8f9a"
+  },
+  {
+    "title": {
+      "gl": "Exposición: Historias de rúa, do Colectivo Ruando",
+      "es": "Exposición: Historias de calle, del Colectivo Ruando"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "O Vello Cárcere",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-06",
+    "date_type": "range",
+    "description": {
+      "gl": "11:00–14:00 e 16:00–20:00. Exposición xa en curso; consulta festivos.",
+      "es": "11:00–14:00 y 16:00–20:00. Exposición ya en curso; consulta festivos."
+    },
+    "source_id": "manual:nadal2026:Lugo:exposicion-historias-de-rua-do-colectivo-ruando:2026-12-20",
+    "id": "qf-e93af1a5b17550e036044058"
+  },
+  {
+    "title": {
+      "gl": "Exposición: Universo peripatético, de Alberte Pereira",
+      "es": "Exposición: Universo peripatético, de Alberte Pereira"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "MIHL",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-06",
+    "date_type": "range",
+    "description": {
+      "gl": "10:00–14:00 e 16:30–19:30. Exposición xa en curso; consulta festivos.",
+      "es": "10:00–14:00 y 16:30–19:30. Exposición ya en curso; consulta festivos."
+    },
+    "source_id": "manual:nadal2026:Lugo:exposicion-universo-peripatetico-de-alberte-pereira:2026-12-20",
+    "id": "qf-06d8aa8ef2ae7af4a3b0fd82"
+  },
+  {
+    "title": {
+      "gl": "Exposición: Wallace e a orixe das especies",
+      "es": "Exposición: Wallace y el origen de las especies"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "MIHL",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-31",
+    "date_type": "range",
+    "description": {
+      "gl": "10:00–14:00 e 16:30–19:30. Exposición xa en curso; consulta festivos.",
+      "es": "10:00–14:00 y 16:30–19:30. Exposición ya en curso; consulta festivos."
+    },
+    "source_id": "manual:nadal2026:Lugo:exposicion-wallace-e-a-orixe-das-especies:2026-12-20",
+    "id": "qf-a9e9a397f97a49ba009e6941"
+  },
+  {
+    "title": {
       "gl": "Mercado de Nadal",
       "es": "Mercado de Navidad"
     },
@@ -992,6 +2128,159 @@
       "es": "Actividad intergeneracional de repostería. Consultar horario y plazas con la entidad."
     },
     "id": "qf-79be06236cf1636f7ca58f87"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro: Galletas de Nadal (sen comida)",
+      "es": "Taller: Galletas de Navidad (sin comida)"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2026-12-23",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-20",
+        "time": "17:00"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "12:00"
+      }
+    ],
+    "source_id": "manual:nadal2026:Lugo:obradoiro-galletas-de-nadal-sen-comida-:2026-12-20",
+    "id": "qf-a15e3164d1db5c521d1cb356"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro: Grilanda de flores secas",
+      "es": "Taller: Guirnalda de flores secas"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-03",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-20",
+        "time": "12:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "12:00"
+      }
+    ],
+    "source_id": "manual:nadal2026:Lugo:obradoiro-grilanda-de-flores-secas:2026-12-20",
+    "id": "qf-fd06c2072683eb05dd548790"
+  },
+  {
+    "title": {
+      "gl": "Visita de Papá Noel",
+      "es": "Visita de Papá Noel"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2026-12-24",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-20",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-21",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-24",
+        "time": "12:00",
+        "end_time": "14:00"
+      }
+    ],
+    "source_id": "manual:nadal2026:Lugo:visita-de-papa-noel:2026-12-20",
+    "id": "qf-6efae02fb769e223ded98215"
+  },
+  {
+    "title": {
+      "gl": "Visita do Apalpador",
+      "es": "Visita del Apalpador"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2026-12-23",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-20",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-21",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "12:00",
+        "end_time": "14:00"
+      }
+    ],
+    "source_id": "manual:nadal2026:Lugo:visita-do-apalpador:2026-12-20",
+    "id": "qf-bdfa1c1b24ed017d97b447d4"
   },
   {
     "title": {
@@ -1041,6 +2330,31 @@
   },
   {
     "title": {
+      "gl": "Mercado de Nadal Craft & Tea",
+      "es": "Mercado de Navidad Craft & Tea"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Craft & Tea",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Craft & Tea",
+    "time": "11:00",
+    "end_time": "15:00",
+    "description": {
+      "gl": "Moda vintage, arte e creacións únicas.",
+      "es": "Moda vintage, arte y creaciones únicas."
+    },
+    "source_id": "manual:nadal2026:Lugo:mercado-de-nadal-craft-tea:2026-12-20",
+    "id": "qf-edc5cef4192aeeb7023c99d3"
+  },
+  {
+    "title": {
       "gl": "Obradoiro: Centros de mesa suspendidos con musgo",
       "es": "Taller: Centros de mesa suspendidos con musgo"
     },
@@ -1059,6 +2373,29 @@
     "organizer": "Concello de Lugo",
     "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e",
     "id": "qf-63c11ac6704682495e619a04"
+  },
+  {
+    "title": {
+      "gl": "Presentación e sinatura de libros de Raquel Arbeteta e Cristina Prieto",
+      "es": "Presentación y firma de libros de Raquel Arbeteta y Cristina Prieto"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Libraría Soños de Papel",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Libraría Soños de Papel",
+    "time": "11:30",
+    "tags": [
+      "Libros"
+    ],
+    "source_id": "manual:nadal2026:Lugo:presentacion-e-sinatura-de-libros-de-raquel-arbeteta-e-cristina-prieto:2026-12-20",
+    "id": "qf-356f727cdce06edd0d363795"
   },
   {
     "title": {
@@ -1110,6 +2447,190 @@
   },
   {
     "title": {
+      "gl": "Festa de Nadal das Gándaras",
+      "es": "Fiesta de Navidad de As Gándaras"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Pavillón do colexio das Gándaras",
+    "category": "Familia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "time": "17:00",
+    "source_id": "manual:nadal2026:Lugo:festa-de-nadal-das-gandaras:2026-12-20",
+    "id": "qf-e1fdc94cdebf12bcb15cc830"
+  },
+  {
+    "title": {
+      "gl": "Presentación de «Más allá de un internado» de Samuel Martínez Fandiño",
+      "es": "Presentación de «Más allá de un internado» de Samuel Martínez Fandiño"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "O Vello Cárcere",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "time": "17:00",
+    "tags": [
+      "Libros"
+    ],
+    "source_id": "manual:nadal2026:Lugo:presentacion-de-mas-alla-de-un-internado-de-samuel-martinez-fandino:2026-12-20",
+    "id": "qf-500b4e04c432d1f1f349b370"
+  },
+  {
+    "title": {
+      "gl": "Harmonías ás cegas: gran cata antes da Noiteboa",
+      "es": "Armonías a ciegas: gran cata antes de Nochebuena"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Fábrica da Luz",
+    "category": "Gastronomia",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "time": "18:00",
+    "end_time": "19:15",
+    "description": {
+      "gl": "Cata de viños galegos e petiscos con José Luis Pardo e Isabel Lozano. Maiores de 18 anos, 25 prazas, inscrición previa.",
+      "es": "Cata de vinos gallegos y aperitivos con José Luis Pardo e Isabel Lozano. Mayores de 18 años, 25 plazas, inscripción previa."
+    },
+    "source_id": "manual:nadal2026:Lugo:harmonias-as-cegas-gran-cata-antes-da-noiteboa:2026-12-20",
+    "registration_info": "Inscrición previa a través do programa «Luces de Inverno».",
+    "id": "qf-ccddbf31ad5eca909d2b5f72"
+  },
+  {
+    "title": {
+      "gl": "Concerto de Nadal do Orfeón Lucense",
+      "es": "Concierto de Navidad del Orfeón Lucense"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Catedral de Lugo",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Orfeón Lucense",
+    "time": "18:00",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Xunto ao coro de nenos da Banda Filharmónica.",
+      "es": "Junto al coro infantil de la Banda Filarmónica."
+    },
+    "source_id": "manual:nadal2026:Lugo:concerto-de-nadal-do-orfeon-lucense:2026-12-20",
+    "id": "qf-7b26c8634fc9b50b5a07dc7f"
+  },
+  {
+    "title": {
+      "gl": "Teatro: Didi e o roubo do Nadal",
+      "es": "Teatro: Didi y el robo de la Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Familia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "time": "18:30",
+    "source_id": "manual:nadal2026:Lugo:teatro-didi-e-o-roubo-do-nadal:2026-12-20",
+    "id": "qf-2457dd64cd7d0b220612b754"
+  },
+  {
+    "title": {
+      "gl": "Alma Selene: Cantos de Navidad",
+      "es": "Alma Selene: Cantos de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Convento de Santo Domingo",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Alma Selene",
+    "time": "19:00",
+    "tags": [
+      "Concertos"
+    ],
+    "source_id": "manual:nadal2026:Lugo:alma-selene-cantos-de-navidad:2026-12-20",
+    "id": "qf-4c34855a2689889a3db50fc4"
+  },
+  {
+    "title": {
+      "gl": "Dancing Machine: tributo a Michael Jackson",
+      "es": "Dancing Machine: tributo a Michael Jackson"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Auditorio Municipal Gustavo Freire",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "time": "19:00",
+    "tags": [
+      "Concertos"
+    ],
+    "source_id": "manual:nadal2026:Lugo:dancing-machine-tributo-a-michael-jackson:2026-12-20",
+    "id": "qf-4676978f656b57e6d181990c"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro de animación stop motion con Fernando Cortizo",
+      "es": "Taller de animación stop motion con Fernando Cortizo"
+    },
+    "town": "Lugo",
+    "date": "2026-12-20",
+    "venue": "Carpa da Horta do Seminario",
+    "category": "Talleres",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "time": "19:00",
+    "registration_info": "8–15 anos; 20 prazas por sesión; inscrición: oficinacinenarua@gmail.com",
+    "description": {
+      "gl": "Obradoiro gratuíto de animación con Fernando Cortizo. Inscrición previa por correo.",
+      "es": "Taller gratuito de animación con Fernando Cortizo. Inscripción previa por correo."
+    },
+    "source_id": "manual:nadal2026:Lugo:obradoiro-de-animacion-stop-motion-con-fernando-cortizo:2026-12-20",
+    "id": "qf-05d335af08fffa778d9259b7"
+  },
+  {
+    "title": {
       "gl": "Concerto de Nadal da Xove Orquestra de Lugo Terra Nova",
       "es": "Concierto de Navidad de la Joven Orquesta de Lugo Terra Nova"
     },
@@ -1147,6 +2668,39 @@
     "id": "qf-3cac069364cdb901007b0880"
   },
   {
+    "title": {
+      "gl": "Espazo para asociacións",
+      "es": "Espacio para asociaciones"
+    },
+    "town": "Lugo",
+    "date": "2026-12-21",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2026-12-28",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-21",
+        "time": "16:30",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "16:30",
+        "end_time": "18:30"
+      }
+    ],
+    "source_id": "manual:nadal2026:Lugo:espazo-para-asociacions:2026-12-21",
+    "id": "qf-ba00ce4cf0a5ca1383e66f25"
+  },
+  {
     "verified": true,
     "verified_on": "2026-12-18",
     "modality": "presencial",
@@ -1167,6 +2721,68 @@
       "es": "Elaboración de minipanettones, roscones y galletas. Consultar horario y plazas."
     },
     "id": "qf-3a909fd15c041eb894566373"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro: Árbore de piñas",
+      "es": "Taller: Árbol de piñas"
+    },
+    "town": "Lugo",
+    "date": "2026-12-21",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-04",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-21",
+        "time": "18:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "17:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "12:00"
+      }
+    ],
+    "source_id": "manual:nadal2026:Lugo:obradoiro-arbore-de-pinas:2026-12-21",
+    "id": "qf-00aeb8750af1d45d2f409e06"
+  },
+  {
+    "title": {
+      "gl": "Aulas abertas de Nadal",
+      "es": "Aulas abiertas de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-21",
+    "venue": "Centros de convivencia Lamas de Prado, Maruja Mallo, Milagrosa e Paco Martín",
+    "category": "Familia",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-05",
+    "date_type": "range",
+    "time": "08:30",
+    "end_time": "14:30",
+    "description": {
+      "gl": "Conciliación: 21–23 decembro e 28 decembro–5 xaneiro. 1.ª quenda 3,09 €, 2.ª quenda 5,15 €. Inscrición presencial do 9 ao 11 de decembro.",
+      "es": "Conciliación: 21–23 diciembre y 28 diciembre–5 enero. Primer turno 3,09 €, segundo turno 5,15 €. Inscripción presencial del 9 al 11 de diciembre."
+    },
+    "source_id": "manual:nadal2026:Lugo:aulas-abertas-de-nadal:2026-12-21",
+    "id": "qf-ce2d967a1dbf8db8216a28ba"
   },
   {
     "title": {
@@ -1193,6 +2809,58 @@
     "registration_url": "https://formulario.xuventudelugo.gal/",
     "organizer": "Xuventude Lugo",
     "id": "qf-6aff89c6e758eb5bd0fcf9da"
+  },
+  {
+    "title": {
+      "gl": "Solsticio de inverno na Eira 2026",
+      "es": "Solsticio de invierno en A Eira 2026"
+    },
+    "town": "Agolada",
+    "date": "2026-12-21",
+    "venue": "Ramil (Agolada, Pontevedra)",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://github.com/Ichigo151997/que-facemos/blob/main/images/events/solsticio-eira-2026.webp",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Fundación Eira e ADEGA",
+    "time": "17:00",
+    "image_path": "images/events/solsticio-eira-2026.webp",
+    "image_credit": "Cartel da Fundación Eira e ADEGA facilitado á axenda",
+    "description": {
+      "gl": "Anxo Moure co Apalpador, Os Quinquilláns («Velada Rosaliana»), Bico da Balouta, Os de Armando da Baña e Xílgaros de Andaina, Iolanda Aldrei, Iria Rei, Carmel & Denis, Eladio e Curra e Xosé Mosqueira. Trae algo para compartir na merenda-cea.",
+      "es": "Anxo Moure con el Apalpador, Os Quinquilláns («Velada Rosaliana»), Bico da Balouta, Os de Armando da Baña y Xílgaros de Andaina, Iolanda Aldrei, Iria Rei, Carmel & Denis, Eladio y Curra y Xosé Mosqueira. Lleva algo para compartir en la merienda-cena."
+    },
+    "source_id": "manual:nadal2026:Agolada:solsticio-de-inverno-na-eira-2026:2026-12-21",
+    "id": "qf-d8da234085fcb1b1bc15512b"
+  },
+  {
+    "title": {
+      "gl": "Muller e televisión: conversa con María Lamela",
+      "es": "Mujer y televisión: conversación con María Lamela"
+    },
+    "town": "Lugo",
+    "date": "2026-12-21",
+    "venue": "Salón de actos da Casa do Saber, praza Pío XII",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://github.com/Ichigo151997/que-facemos/blob/main/images/events/muller-television-2026.webp",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Asociación da Prensa de Lugo",
+    "time": "20:00",
+    "image_path": "images/events/muller-television-2026.webp",
+    "image_credit": "Cartel da Asociación da Prensa de Lugo facilitado á axenda",
+    "description": {
+      "gl": "Conversa de Sara Meijide coa xornalista vilalbesa María Lamela.",
+      "es": "Conversación de Sara Meijide con la periodista de Vilalba María Lamela."
+    },
+    "source_id": "manual:nadal2026:Lugo:muller-e-television-conversa-con-maria-lamela:2026-12-21",
+    "id": "qf-9925288b0ad29a9042782e74"
   },
   {
     "title": {
@@ -1238,6 +2906,41 @@
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
     "id": "qf-53c6314e9abd0fd5f7a90281"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro: Adornos de cartón",
+      "es": "Taller: Adornos de cartón"
+    },
+    "town": "Lugo",
+    "date": "2026-12-22",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-05",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-22",
+        "time": "18:00"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "17:00"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "12:00"
+      }
+    ],
+    "source_id": "manual:nadal2026:Lugo:obradoiro-adornos-de-carton:2026-12-22",
+    "id": "qf-b31a57aaf4145eafc92f1ffe"
   },
   {
     "title": {
@@ -1505,6 +3208,28 @@
   },
   {
     "title": {
+      "gl": "Festival de Panxoliñas de Ribadeo",
+      "es": "Festival de Villancicos de Ribadeo"
+    },
+    "town": "Ribadeo",
+    "venue": "Igrexa parroquial de Santa María do Campo",
+    "date": "2026-12-22",
+    "time": "21:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.ribadeo.gal/wp-content/uploads/PROGRAMA-NADAL-RIBADEO-2026.pdf#page=2",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "description": {
+      "gl": "Actuación da Coral Polifónica de Ribadeo e do Coro Sagrado Corazón.",
+      "es": "Actuación de la Coral Polifónica de Ribadeo y el Coro Sagrado Corazón."
+    },
+    "id": "qf-aabd0e285abf94830baefe37"
+  },
+  {
+    "title": {
       "gl": "As veladas do Gabinete",
       "es": "Las veladas del Gabinete"
     },
@@ -1521,6 +3246,73 @@
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
     "id": "qf-42b444be604c14efe67e9dd1"
+  },
+  {
+    "title": {
+      "gl": "Concurso de escaparates de Nadal",
+      "es": "Concurso de escaparates de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-23",
+    "venue": "Establecementos da cidade",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-06",
+    "date_type": "range",
+    "description": {
+      "gl": "Escaparates visibles do 23 de decembro ao 6 de xaneiro.",
+      "es": "Escaparates visibles del 23 de diciembre al 6 de enero."
+    },
+    "source_id": "manual:nadal2026:Lugo:concurso-de-escaparates-de-nadal:2026-12-23",
+    "id": "qf-fdd991410c592f0029ab14bc"
+  },
+  {
+    "title": {
+      "gl": "Mercado de Nadal: horario de baixo estímulo sensorial",
+      "es": "Mercado de Navidad: horario de baja estimulación sensorial"
+    },
+    "town": "Lugo",
+    "date": "2026-12-23",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Familia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-04",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-23",
+        "time": "11:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "11:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "11:00",
+        "end_time": "12:00"
+      }
+    ],
+    "description": {
+      "gl": "Música apagada, luces fixas e entrada reducida.",
+      "es": "Música apagada, luces fijas y aforo reducido."
+    },
+    "source_id": "manual:nadal2026:Lugo:mercado-de-nadal-horario-de-baixo-estimulo-sensorial:2026-12-23",
+    "id": "qf-65e50b52852f891673d195da"
   },
   {
     "title": {
@@ -1732,6 +3524,32 @@
   },
   {
     "title": {
+      "gl": "Presentación e recital: Galiciaplanismo caníbal",
+      "es": "Presentación y recital: Galiciaplanismo caníbal"
+    },
+    "town": "Lugo",
+    "venue": "Club Clavicémbalo",
+    "date": "2026-12-23",
+    "time": "19:30",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 0,
+    "source_url": "https://vivalugo.es/evento/presentacion-do-libro-e-recital-galiciaplanismo-canibal/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Club Clavicémbalo",
+    "tags": [
+      "Libros"
+    ],
+    "description": {
+      "gl": "Con Antón Reixa, Lois Pérez e Nuno Pico.",
+      "es": "Con Antón Reixa, Lois Pérez y Nuno Pico."
+    },
+    "id": "qf-5231f11676d129b6a08f8d6f"
+  },
+  {
+    "title": {
       "gl": "Cine-concerto Caspervek",
       "es": "Cine-concierto Caspervek"
     },
@@ -1819,6 +3637,26 @@
   },
   {
     "title": {
+      "gl": "Obradoiro: Coroa de rolos de cartón",
+      "es": "Taller: Corona de rollos de cartón"
+    },
+    "town": "Lugo",
+    "date": "2026-12-24",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "source_id": "manual:nadal2026:Lugo:obradoiro-coroa-de-rolos-de-carton:2026-12-24",
+    "time": "12:00",
+    "id": "qf-ba30fd648a26de1028f7f1ce"
+  },
+  {
+    "title": {
       "gl": "Cartas desde o Polo Norte",
       "es": "Cartas desde el Polo Norte"
     },
@@ -1878,6 +3716,122 @@
     "registration_url": "https://xuventudelugo.gal/",
     "organizer": "Xuventude Lugo",
     "id": "qf-9fd603a039f2dfdfe6ac3921"
+  },
+  {
+    "title": {
+      "gl": "Xogos tradicionais",
+      "es": "Juegos tradicionales"
+    },
+    "town": "Lugo",
+    "date": "2026-12-26",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-03",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-26",
+        "time": "11:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "11:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "11:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "11:00",
+        "end_time": "12:00"
+      }
+    ],
+    "source_id": "manual:nadal2026:Lugo:xogos-tradicionais:2026-12-26",
+    "id": "qf-95e69a2e38c111e3e5f0c32c"
+  },
+  {
+    "title": {
+      "gl": "Visita do Emisario Real",
+      "es": "Visita del Emisario Real"
+    },
+    "town": "Lugo",
+    "date": "2026-12-26",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-05",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "18:00",
+        "end_time": "20:00"
+      }
+    ],
+    "source_id": "manual:nadal2026:Lugo:visita-do-emisario-real:2026-12-26",
+    "id": "qf-4213155c00bfd5a2631f7d1c"
   },
   {
     "title": {
@@ -1945,6 +3899,26 @@
   },
   {
     "title": {
+      "gl": "Obradoiro: Marcapáxinas",
+      "es": "Taller: Marcapáginas"
+    },
+    "town": "Lugo",
+    "date": "2026-12-26",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "source_id": "manual:nadal2026:Lugo:obradoiro-marcapaxinas:2026-12-26",
+    "time": "12:00",
+    "id": "qf-868b4138de107010a1a0a293"
+  },
+  {
+    "title": {
       "gl": "O castiñeiro do Apalpador",
       "es": "O castiñeiro do Apalpador"
     },
@@ -1994,6 +3968,32 @@
   },
   {
     "title": {
+      "gl": "BACK TO… · Yaser, Alex G e Borjita",
+      "es": "BACK TO… · Yaser, Alex G y Borjita"
+    },
+    "town": "Lugo",
+    "venue": "Sala Jagger",
+    "date": "2026-12-26",
+    "time": "17:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 15,
+    "source_url": "https://vivalugo.es/evento/vuelve-back-to-a-sala-jagger/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Jagger",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Sesión DJ. Terceiro tramo de venda desde o 15 de decembro.",
+      "es": "Sesión DJ. Tercer tramo de venta desde el 15 de diciembre."
+    },
+    "id": "qf-eece02ba03ce190034c67fbc"
+  },
+  {
+    "title": {
       "gl": "Aielé de Nadal",
       "es": "Aielé de Nadal"
     },
@@ -2039,6 +4039,35 @@
     "image_credit": "Cultura de Galicia · Xunta de Galicia",
     "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
     "id": "qf-31ba6a27f0942fb1895fabb3"
+  },
+  {
+    "title": {
+      "gl": "Tadeo Jones y la Lámpara maravillosa — musical",
+      "es": "Tadeo Jones y la Lámpara maravillosa — musical"
+    },
+    "date": "2026-12-26",
+    "town": "Santiago de Compostela",
+    "province": "A Coruña",
+    "venue": "Teatro Compostela (antiguo Teatro La Salle)",
+    "time": "18:00",
+    "scope": "galicia_major",
+    "category": "Teatro",
+    "audience": "family",
+    "modality": "presencial",
+    "price": 22,
+    "price_type": "from",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_url": "https://www.cultura.gal/gl/evento/127557/13/156189",
+    "additional_sources": [
+      "https://entradas.ataquilla.com/es/ventaentradas/agenda"
+    ],
+    "summary": {
+      "gl": "Musical familiar de aventuras inspirado en Tadeo Jones.",
+      "es": "Musical familiar de aventuras inspirado en Tadeo Jones."
+    },
+    "source_id": "cultura:156189",
+    "id": "qf-f2004a61facba3495c02c6b9"
   },
   {
     "title": {
@@ -2097,6 +4126,33 @@
     "time": "20:30",
     "organizer": "Concello de Monforte de Lemos",
     "id": "qf-85a03fdee9fdce681596d45f"
+  },
+  {
+    "title": {
+      "gl": "Festa de Santo Estevo: verbena con Los Satélites",
+      "es": "Fiesta de San Esteban: verbena con Los Satélites"
+    },
+    "town": "Guitiriz",
+    "venue": "Parga",
+    "date": "2026-12-26",
+    "time": "22:00",
+    "category": "Cultura",
+    "tags": [
+      "Festas",
+      "Concertos"
+    ],
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.orquestasdegalicia.es/fiestas/lugo/parga-guitiriz/26-12-2026-orquesta-los-satelites-209023",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Comisión de Fiestas San Roque de Parga 2026/27",
+    "description": {
+      "gl": "Verbena anunciada no cartel da comisión para a Festa de Santo Estevo. Hai sesión vermú anunciada; a formación e o horario non están confirmados.",
+      "es": "Verbena anunciada en el cartel de la comisión para la Fiesta de San Esteban. Se anuncia sesión vermú; formación y horario sin confirmar."
+    },
+    "id": "qf-b5494180bf73932ec89f1191"
   },
   {
     "title": {
@@ -2160,6 +4216,26 @@
     "end_time": "12:30",
     "organizer": "O Vello Cárcere",
     "id": "qf-979b41f811511b78408d48e8"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro: Postais de Nadal",
+      "es": "Taller: Postales de Navidad"
+    },
+    "town": "Lugo",
+    "date": "2026-12-27",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "source_id": "manual:nadal2026:Lugo:obradoiro-postais-de-nadal:2026-12-27",
+    "time": "12:00",
+    "id": "qf-d6b30f1f40994df40ca80fc4"
   },
   {
     "title": {
@@ -2245,6 +4321,37 @@
       "es": "Actividad infantil de la Reserva de la Biosfera Ancares Lucenses. 15 plazas ofertadas; consultar disponibilidad en el 982 227 813."
     },
     "id": "qf-08477eb9190f87eec15a9961"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro: Reno con pinzas",
+      "es": "Taller: Reno con pinzas"
+    },
+    "town": "Lugo",
+    "date": "2026-12-28",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-03",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-28",
+        "time": "12:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "17:00"
+      }
+    ],
+    "source_id": "manual:nadal2026:Lugo:obradoiro-reno-con-pinzas:2026-12-28",
+    "id": "qf-79cdf22b85c6625316593cc3"
   },
   {
     "title": {
@@ -2377,6 +4484,26 @@
   },
   {
     "title": {
+      "gl": "Contacontos: A historia do 4.º Rei Mago",
+      "es": "Cuentacuentos: La historia del cuarto Rey Mago"
+    },
+    "town": "Lugo",
+    "date": "2026-12-28",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Familia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "time": "19:00",
+    "source_id": "manual:nadal2026:Lugo:contacontos-a-historia-do-4-rei-mago:2026-12-28",
+    "id": "qf-b03bd091398074f9a4625dea"
+  },
+  {
+    "title": {
       "gl": "As veladas do Gabinete",
       "es": "Las veladas del Gabinete"
     },
@@ -2393,6 +4520,59 @@
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
     "id": "qf-c1cbbfa0f6a7ba28edb876b3"
+  },
+  {
+    "title": {
+      "gl": "Festival Morrovisión 2026",
+      "es": "Festival Morrovisión 2026"
+    },
+    "town": "Lugo",
+    "venue": "Club Clavicémbalo",
+    "date": "2026-12-28",
+    "time": "22:30",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/evento/festival-morrovision-2026/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Club Clavicémbalo",
+    "tags": [
+      "Teatro"
+    ],
+    "id": "qf-f5789552db4e1f3d9336ba36"
+  },
+  {
+    "title": {
+      "gl": "Maxia: Mago Deimi",
+      "es": "Magia: Mago Deimi"
+    },
+    "town": "Lugo",
+    "date": "2026-12-29",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Familia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "end_date": "2027-01-04",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-29",
+        "time": "18:30"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "18:30"
+      }
+    ],
+    "source_id": "manual:nadal2026:Lugo:maxia-mago-deimi:2026-12-29",
+    "id": "qf-953be06d1a836cf8018ff3ee"
   },
   {
     "title": {
@@ -2413,6 +4593,26 @@
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
     "id": "qf-fdacaf56c4f99124ef6a1790"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro: Estampación natural",
+      "es": "Taller: Estampación natural"
+    },
+    "town": "Lugo",
+    "date": "2026-12-29",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "source_id": "manual:nadal2026:Lugo:obradoiro-estampacion-natural:2026-12-29",
+    "time": "12:00",
+    "id": "qf-7dfbb7e9b5759e12a12ace77"
   },
   {
     "title": {
@@ -2479,6 +4679,64 @@
   },
   {
     "title": {
+      "gl": "OVO — Cirque du Soleil",
+      "es": "OVO — Cirque du Soleil"
+    },
+    "date": "2026-12-30",
+    "town": "A Coruña",
+    "province": "A Coruña",
+    "venue": "Coliseum",
+    "price": 42.9,
+    "price_type": "from",
+    "scope": "galicia_major",
+    "category": "Teatro",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/ovo-cirque-du-soleil/suceso/1453934033381?argIdioma=es",
+    "summary": {
+      "gl": "Espectáculo internacional de acrobacias ambientado no mundo dos insectos.",
+      "es": "Espectáculo internacional de acrobacias ambientado en el mundo de los insectos."
+    },
+    "audience": "all",
+    "source_id": "coruna:1453934033381",
+    "registration_url": "https://entradas.ataquilla.com/es/ventaentradas/circo_circo/85-coliseum/x3akgzsc-ovo-22cirque-du-soleil22",
+    "end_date": "2027-01-03",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-30",
+        "time": "20:00"
+      },
+      {
+        "date": "2027-01-01",
+        "time": "18:30"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "16:30"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "20:30"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "12:30"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "16:30"
+      }
+    ],
+    "description": {
+      "gl": "Horarios do programa municipal; comproba as funcións e a dispoñibilidade na venda oficial.",
+      "es": "Horarios del programa municipal; comprueba las funciones y la disponibilidad en la venta oficial."
+    },
+    "id": "qf-d99a5a724d820404e536c3f6"
+  },
+  {
+    "title": {
       "gl": "Os libros fuxitivos",
       "es": "Los libros fugitivos"
     },
@@ -2496,6 +4754,26 @@
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
     "id": "qf-2a4c596d8119d81d3db7ba78"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro: Adornos reciclados",
+      "es": "Taller: Adornos reciclados"
+    },
+    "town": "Lugo",
+    "date": "2026-12-30",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "source_id": "manual:nadal2026:Lugo:obradoiro-adornos-reciclados:2026-12-30",
+    "time": "12:00",
+    "id": "qf-b18846fe840502c9a6d63e6c"
   },
   {
     "title": {
@@ -2563,6 +4841,26 @@
   },
   {
     "title": {
+      "gl": "Contacontos: Don Nevado e os copitos",
+      "es": "Cuentacuentos: Don Nevado y los copitos"
+    },
+    "town": "Lugo",
+    "date": "2026-12-30",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Familia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "time": "18:30",
+    "source_id": "manual:nadal2026:Lugo:contacontos-don-nevado-e-os-copitos:2026-12-30",
+    "id": "qf-b563360235a2ac99ffeee449"
+  },
+  {
+    "title": {
       "gl": "Concerto de Acordeireta",
       "es": "Concierto de Acordeireta"
     },
@@ -2601,6 +4899,27 @@
   },
   {
     "title": {
+      "gl": "Gran Festa de Fin de Ano na Milagrosa",
+      "es": "Gran fiesta de Fin de Año en A Milagrosa"
+    },
+    "town": "Lugo",
+    "venue": "Praza da Milagrosa",
+    "date": "2026-12-31",
+    "category": "Cultura",
+    "audience": "adult",
+    "source_url": "https://www.deputacionlugo.gal/es/node/85373",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Asociación de Empresarios e Comerciantes da Milagrosa",
+    "modality": "presencial",
+    "price": null,
+    "tags": [
+      "Festas"
+    ],
+    "id": "qf-eb213f4d2e5a67140bda3485"
+  },
+  {
+    "title": {
       "gl": "San Silvestre de Guitiriz",
       "es": "San Silvestre de Guitiriz"
     },
@@ -2614,6 +4933,26 @@
     "verified_on": "2026-12-19",
     "modality": "presencial",
     "id": "qf-2b99c6c46947add85b970e2c"
+  },
+  {
+    "title": {
+      "gl": "Obradoiro: Portafotos",
+      "es": "Taller: Portafotos"
+    },
+    "town": "Lugo",
+    "date": "2026-12-31",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "source_id": "manual:nadal2026:Lugo:obradoiro-portafotos:2026-12-31",
+    "time": "12:00",
+    "id": "qf-a177ee51cc3f9c97aa3105c4"
   },
   {
     "title": {
@@ -2677,6 +5016,31 @@
     "registration_url": "https://ccnorte.com/",
     "organizer": "Club Fluvial de Lugo",
     "id": "qf-095550e41d2c193af13b6751"
+  },
+  {
+    "title": {
+      "gl": "Festa de Aninovo 2027",
+      "es": "Fiesta de Año Nuevo 2027"
+    },
+    "town": "Lugo",
+    "venue": "Sala Tebras",
+    "date": "2027-01-01",
+    "time": "01:00",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": 10,
+    "source_url": "https://salatebras.com/eventos/fin-de-ano-2027/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Tebras",
+    "tags": [],
+    "description": {
+      "gl": "Sesión DJ para maiores de 18 anos; noite do 31 de decembro ao 1 de xaneiro.",
+      "es": "Sesión DJ para mayores de 18 años; noche del 31 de diciembre al 1 de enero."
+    },
+    "price_type": "from",
+    "id": "qf-fec95bff7651b33287b7aee6"
   },
   {
     "title": {
@@ -2810,6 +5174,26 @@
   },
   {
     "title": {
+      "gl": "Obradoiro: Árbore de cartón",
+      "es": "Taller: Árbol de cartón"
+    },
+    "town": "Lugo",
+    "date": "2027-01-02",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Talleres",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "source_id": "manual:nadal2026:Lugo:obradoiro-arbore-de-carton:2027-01-02",
+    "time": "12:00",
+    "id": "qf-f34a8c211e0bf6ac3948bb52"
+  },
+  {
+    "title": {
       "gl": "Os Bolechas van á cabalgata dos Reis Magos",
       "es": "Os Bolechas van á cabalgata dos Reis Magos"
     },
@@ -2856,6 +5240,30 @@
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
     },
     "id": "qf-e2426d70bb9cb46754cb322c"
+  },
+  {
+    "title": {
+      "gl": "Concerto de Juan Emilio Padrón",
+      "es": "Concierto de Juan Emilio Padrón"
+    },
+    "town": "Lugo",
+    "date": "2027-01-02",
+    "venue": "Mercado de Nadal, Praza Maior",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://unnadalparatodos.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Concello de Lugo",
+    "time": "19:00",
+    "end_time": "21:00",
+    "tags": [
+      "Concertos"
+    ],
+    "source_id": "manual:nadal2026:Lugo:concerto-de-juan-emilio-padron:2027-01-02",
+    "id": "qf-6733e83aba8e3cabd93795c6"
   },
   {
     "title": {
@@ -3227,6 +5635,111 @@
   },
   {
     "title": {
+      "gl": "Concerto de Muñeca Rusa",
+      "es": "Concierto de Muñeca Rusa"
+    },
+    "town": "Lugo",
+    "venue": "Sala Jagger",
+    "date": "2027-01-08",
+    "time": "22:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 15,
+    "source_url": "https://salajagger.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Jagger",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Rock e indie. Horario anunciado pola sala; confirma a hora do comezo.",
+      "es": "Rock e indie. Horario anunciado por la sala; confirma la hora de comienzo."
+    },
+    "price_type": "from",
+    "id": "qf-ff8ddd70d6db109f0d480889"
+  },
+  {
+    "title": {
+      "gl": "Jorobados del Miño en vivo",
+      "es": "Jorobados del Miño en vivo"
+    },
+    "town": "Lugo",
+    "venue": "Club Clavicémbalo",
+    "date": "2027-01-08",
+    "time": "22:30",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://vivalugo.es/evento/jorobados-del-mino-en-vivo/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Club Clavicémbalo",
+    "tags": [
+      "Concertos"
+    ],
+    "id": "qf-b63a65cc00ce4c69e30c7fb6"
+  },
+  {
+    "title": {
+      "gl": "Barnum — The First Showman",
+      "es": "Barnum — The First Showman"
+    },
+    "date": "2027-01-09",
+    "town": "Ourense",
+    "province": "Ourense",
+    "venue": "Auditorio Municipal de Ourense",
+    "price": 26.4,
+    "price_type": "from",
+    "scope": "galicia_major",
+    "category": "Teatro",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_url": "https://entradas.ataquilla.com/gl/ventaentradas/teatro_musical/251-auditorio-municipal-de-ourense/x3amarqb-barnum-the-first-showman",
+    "summary": {
+      "gl": "Musical sobre o nacemento do espectáculo circense de P. T. Barnum.",
+      "es": "Musical sobre el nacimiento del espectáculo circense de P. T. Barnum."
+    },
+    "audience": "unknown",
+    "time": "20:00",
+    "description": {
+      "gl": "Duración anunciada: 105 minutos.",
+      "es": "Duración anunciada: 105 minutos."
+    },
+    "id": "qf-a11095536e17699a26f42817"
+  },
+  {
+    "title": {
+      "gl": "Concerto de Dulce Castigo",
+      "es": "Concierto de Dulce Castigo"
+    },
+    "town": "Lugo",
+    "venue": "Sala Tebras",
+    "date": "2027-01-09",
+    "time": "22:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 18,
+    "source_url": "https://salatebras.com/eventos/dulce-castigo-2027/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Tebras",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Tributo a Los Suaves. Apertura ás 21:00.",
+      "es": "Tributo a Los Suaves. Apertura a las 21:00."
+    },
+    "price_type": "from",
+    "id": "qf-db660cc45fba410f43171f4d"
+  },
+  {
+    "title": {
       "gl": "Mediación civil, familiar e comunitaria (8ª edición)",
       "es": "Mediación civil, familiar y comunitaria (8ª edición)"
     },
@@ -3543,6 +6056,92 @@
   },
   {
     "title": {
+      "gl": "Naturaleza y escritura",
+      "es": "Naturaleza y escritura"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57113",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 53.0,
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:57113",
+    "end_date": "2027-05-03",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-08",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-15",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-04-05",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-04-12",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-04-19",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-04-26",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-05-03",
+        "time": "18:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "18:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57113",
+    "id": "qf-a62df0cd3cfb653f4f4a6a50"
+  },
+  {
+    "title": {
       "gl": "Club de Lectura antropológica 2026-2027",
       "es": "Club de Lectura antropológica 2026-2027"
     },
@@ -3602,6 +6201,116 @@
   },
   {
     "title": {
+      "gl": "Concerto de Flora + Lu Gambinos",
+      "es": "Concierto de Flora + Lu Gambinos"
+    },
+    "town": "Lugo",
+    "venue": "Sala Jagger",
+    "date": "2027-01-15",
+    "time": "20:30",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://tickety.es/event/concierto-flora-lu-gambinos",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Jagger",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Metal alternativo e hip hop galego.",
+      "es": "Metal alternativo y hip hop gallego."
+    },
+    "id": "qf-6f4a36e76d3a398bcbd28887"
+  },
+  {
+    "title": {
+      "gl": "Atlántica Wrestling Esmorga",
+      "es": "Atlántica Wrestling Esmorga"
+    },
+    "town": "Lugo",
+    "venue": "Sala Tebras",
+    "date": "2027-01-16",
+    "time": "21:00",
+    "category": "Deporte",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 12,
+    "source_url": "https://salatebras.com/eventos/atlantica-wrestling-esmorga-2027/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Tebras",
+    "tags": [
+      "Competicions"
+    ],
+    "description": {
+      "gl": "Loita libre en directo. Apertura ás 20:30.",
+      "es": "Lucha libre en directo. Apertura a las 20:30."
+    },
+    "price_type": "from",
+    "id": "qf-f9818088d37ae7ada1f5a5cd"
+  },
+  {
+    "title": {
+      "gl": "Kase.O — Camisa de Fuerza",
+      "es": "Kase.O — Camisa de Fuerza"
+    },
+    "date": "2027-01-16",
+    "town": "A Coruña",
+    "venue": "Coliseum",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "category": "Concertos",
+    "audience": "all",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "price": 40,
+    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/kase-o-camisa-de-fuerza/suceso/1453920276696?argIdioma=es",
+    "summary": {
+      "gl": "Presentación en directo do seu álbum de rap Camisa de Fuerza.",
+      "es": "Presentación en directo de su álbum de rap Camisa de Fuerza."
+    },
+    "time": "21:00",
+    "organizer": "Promociones Musicales Get In",
+    "source_id": "coruna:1453920276696",
+    "price_type": "from",
+    "id": "qf-4b51c3e8777f27f9165a2e71",
+    "additional_sources": [
+      "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/kase-o-camisa-de-fuerza/suceso/1453920276696"
+    ]
+  },
+  {
+    "title": {
+      "gl": "Concerto de Ángel Stanich",
+      "es": "Concierto de Ángel Stanich"
+    },
+    "town": "Lugo",
+    "venue": "Sala Jagger",
+    "date": "2027-01-22",
+    "time": "21:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 24,
+    "source_url": "https://salajagger.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Jagger",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Folk e rock. Entrada anticipada 24 €; billeteira 28 €.",
+      "es": "Folk y rock. Entrada anticipada 24 €; taquilla 28 €."
+    },
+    "price_type": "from",
+    "id": "qf-1a716b37e98691cea342344d"
+  },
+  {
+    "title": {
       "gl": "XVII Noites de Retranca",
       "es": "XVII Noites de Retranca"
     },
@@ -3624,6 +6333,70 @@
   },
   {
     "title": {
+      "gl": "Sergio Dalma — Ritorno a Via Dalma",
+      "es": "Sergio Dalma — Ritorno a Via Dalma"
+    },
+    "date": "2027-01-23",
+    "town": "A Coruña",
+    "venue": "Coliseum",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "category": "Concertos",
+    "audience": "all",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "price": 45,
+    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/concierto-de-sergio-dalma-tour-ritorno-a-via-dalma/suceso/1453930285844?argIdioma=es",
+    "summary": {
+      "gl": "Xira de grandes éxitos da música italiana.",
+      "es": "Gira de grandes éxitos de la música italiana."
+    },
+    "time": "21:00",
+    "registration_url": "https://sergiodalma.es/tour-sergio-dalma/",
+    "source_id": "coruna:1453930285844",
+    "price_type": "from",
+    "price_note": {
+      "gl": "Máis gastos de xestión.",
+      "es": "Más gastos de gestión."
+    },
+    "id": "qf-5baec18d33e6f21def330eb6",
+    "source_aliases": [
+      "coruna:1453930285274"
+    ],
+    "additional_sources": [
+      "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/concierto-de-sergio-dalma-tour-ritorno-a-via-dalma/suceso/1453930285274"
+    ]
+  },
+  {
+    "title": {
+      "gl": "Concerto de Levitants",
+      "es": "Concierto de Levitants"
+    },
+    "town": "Lugo",
+    "venue": "Sala Jagger",
+    "date": "2027-01-23",
+    "time": "22:30",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 16,
+    "source_url": "https://salajagger.com/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "Sala Jagger",
+    "tags": [
+      "Concertos"
+    ],
+    "description": {
+      "gl": "Post-punk e rock. Entrada anticipada 16 €; billeteira 20 €.",
+      "es": "Post-punk y rock. Entrada anticipada 16 €; taquilla 20 €."
+    },
+    "price_type": "from",
+    "id": "qf-b2533af99471faeb17140e9f"
+  },
+  {
+    "title": {
       "gl": "O lago dos cisnes",
       "es": "El lago de los cisnes"
     },
@@ -3643,6 +6416,101 @@
     "source_id": "ataquilla:x3an05eq-lago",
     "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/danza/827-auditorio-fuxan-os-ventos/x3an05eq-el-lago-de-los-cisnes",
     "id": "qf-72420ec73d1bccad67610c53"
+  },
+  {
+    "title": {
+      "gl": "Xestión das operacións de almacenaxe (MF1015_2)",
+      "es": "Gestión de las operaciones de almacenaje (MF1015_2)"
+    },
+    "town": "Lugo",
+    "venue": "Femxa · Ronda da Muralla, 52 (exame presencial)",
+    "date": "2027-01-28",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "mixta",
+    "price": 0,
+    "source_url": "https://www.cursosfemxa.es/certificados-profesionalidad-desempleados-galicia",
+    "registration_url": "https://www.cursosfemxa.es/certificados-profesionalidad-desempleados-galicia",
+    "organizer": "Femxa",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "description": {
+      "gl": "Formación oficial de grao B para persoas desempregadas, de 110 horas, en liña con exame presencial en Lugo.",
+      "es": "Formación oficial de grado B para personas desempleadas, de 110 horas, online con examen presencial en Lugo."
+    },
+    "schedule_note": {
+      "gl": "Data de inicio anunciada; horario, fin e data do exame por confirmar.",
+      "es": "Fecha de inicio anunciada; horario, fin y fecha del examen por confirmar."
+    },
+    "id": "qf-2673e08e828bca912f9755ad"
+  },
+  {
+    "title": {
+      "gl": "Técnicas administrativas básicas de oficina (MF0969_1)",
+      "es": "Técnicas administrativas básicas de oficina (MF0969_1)"
+    },
+    "town": "Lugo",
+    "venue": "Femxa · Ronda da Muralla, 52 (exame presencial)",
+    "date": "2027-01-28",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "mixta",
+    "price": 0,
+    "source_url": "https://www.cursosfemxa.es/certificados-profesionalidad-desempleados-galicia",
+    "registration_url": "https://www.cursosfemxa.es/certificados-profesionalidad-desempleados-galicia",
+    "organizer": "Femxa",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "description": {
+      "gl": "Formación oficial de grao B para persoas desempregadas, de 150 horas, en liña con exame presencial en Lugo.",
+      "es": "Formación oficial de grado B para personas desempleadas, de 150 horas, online con examen presencial en Lugo."
+    },
+    "schedule_note": {
+      "gl": "Data de inicio anunciada; horario, fin e data do exame por confirmar.",
+      "es": "Fecha de inicio anunciada; horario, fin y fecha del examen por confirmar."
+    },
+    "id": "qf-638b8f387538d4590f5add4e"
+  },
+  {
+    "title": {
+      "gl": "MYTHOS. Unha viaxe ás estrelas — Abraham Cupeiro e Orquestra Sinfónica de Galicia",
+      "es": "MYTHOS. Un viaje a las estrellas — Abraham Cupeiro y Orquesta Sinfónica de Galicia"
+    },
+    "town": "A Coruña",
+    "venue": "Coliseum",
+    "date": "2027-01-29",
+    "time": "21:00",
+    "category": "Concertos",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 33,
+    "price_note": {
+      "gl": "Entradas entre 33 e 40 € máis posibles gastos de xestión.",
+      "es": "Entradas entre 33 y 40 € más posibles gastos de gestión."
+    },
+    "source_url": "https://www.visitcoruna.com/turismo/es/agenda/evento/abraham-cupeiro-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas/suceso/1453922981874?argIdioma=es",
+    "registration_url": "https://entradas.ataquilla.com/gl/ventaentradas/conciertos/85-coliseum/x3ama23e-abraham-cupeiro-26-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas",
+    "organizer": "Abraham Cupeiro e Orquestra Sinfónica de Galicia",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "description": {
+      "gl": "Viaxe musical polas mitoloxías de Grecia, Roma, Persia, India e o mundo celta. Abraham Cupeiro recupera instrumentos antigos nun concerto coa Orquestra Sinfónica de Galicia. Menores de 16 anos: acompañamento dunha persoa adulta responsable e autorización asinada.",
+      "es": "Viaje musical por las mitologías de Grecia, Roma, Persia, India y el mundo celta. Abraham Cupeiro recupera instrumentos antiguos en un concierto con la Orquesta Sinfónica de Galicia. Menores de 16 años: acompañamiento de una persona adulta responsable y autorización firmada."
+    },
+    "original_image_url": "https://www.visitcoruna.com/turismo/es/agenda/evento/abraham-cupeiro-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas/suceso/1453922981874?argIdioma=es",
+    "scope": "galicia_major",
+    "province": "A Coruña",
+    "price_type": "from",
+    "summary": {
+      "gl": "Concerto sinfónico que explora mitoloxías a través de instrumentos antigos.",
+      "es": "Concierto sinfónico que explora mitologías a través de instrumentos antiguos."
+    },
+    "additional_sources": [
+      "https://www.coruna.gal/informacionjuvenil/es/suceso/abraham-cupeiro-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas/suceso/1453922981874?argIdioma=es",
+      "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/abraham-cupeiro-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas/suceso/1453922981874"
+    ],
+    "source_id": "coruna:1453922981874",
+    "id": "qf-a5c8848dd682fbe1c40db71e"
   },
   {
     "title": {
@@ -3734,6 +6602,92 @@
   },
   {
     "title": {
+      "gl": "The Book of Mormon — musical",
+      "es": "The Book of Mormon — musical"
+    },
+    "date": "2027-02-11",
+    "town": "A Coruña",
+    "province": "A Coruña",
+    "venue": "Teatro Colón",
+    "price": 41.04,
+    "price_type": "from",
+    "scope": "galicia_major",
+    "category": "Teatro",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/the-book-of-mormon/suceso/1453935038464?argIdioma=es",
+    "summary": {
+      "gl": "Comedia musical da xira nacional, recomendada para público a partir de 16 anos.",
+      "es": "Comedia musical de la gira nacional, con acceso a partir de los 16 años."
+    },
+    "audience": "adult",
+    "source_id": "coruna:1453935038464",
+    "registration_url": "https://entradas.ataquilla.com/es/ventaentradas/teatro_musical/241-teatro-colon/x3ampy6z-the-book-of-mormon2c-el-musical",
+    "end_date": "2027-02-14",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-11",
+        "time": "20:00"
+      },
+      {
+        "date": "2027-02-12",
+        "time": "17:00"
+      },
+      {
+        "date": "2027-02-12",
+        "time": "21:00"
+      },
+      {
+        "date": "2027-02-13",
+        "time": "17:00"
+      },
+      {
+        "date": "2027-02-13",
+        "time": "21:00"
+      },
+      {
+        "date": "2027-02-14",
+        "time": "16:30"
+      },
+      {
+        "date": "2027-02-14",
+        "time": "20:30"
+      }
+    ],
+    "age_range": "16+",
+    "audience_groups": [
+      "youth",
+      "adult",
+      "senior"
+    ],
+    "id": "qf-1e0da584691382b92af881ce"
+  },
+  {
+    "title": {
+      "gl": "Mujeres de altos vuelos",
+      "es": "Mujeres de altos vuelos"
+    },
+    "town": "Lugo",
+    "venue": "UNED Lugo",
+    "date": "2027-02-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57513",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "mixta",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "organizer": "UNED Lugo",
+    "source_id": "uned:57513",
+    "time": "12:00",
+    "end_time": "13:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57513",
+    "id": "qf-c58f4ee75360665196b1db4e"
+  },
+  {
+    "title": {
       "gl": "Carmina Burana e Concerto de Aranjuez",
       "es": "Carmina Burana y Concierto de Aranjuez"
     },
@@ -3753,6 +6707,31 @@
     "source_id": "ataquilla:x3an07kj-carmina",
     "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_opera/827-auditorio-fuxan-os-ventos/x3an07kj-carmina-burana2c-orff-26-concierto-de-aranjuez2c-rodrigo",
     "id": "qf-0afcf8e21244a5242909653f"
+  },
+  {
+    "title": {
+      "gl": "Sonrisas y Lágrimas — musical",
+      "es": "Sonrisas y Lágrimas — musical"
+    },
+    "date": "2027-02-14",
+    "town": "A Coruña",
+    "province": "A Coruña",
+    "venue": "Palacio de la Ópera",
+    "price": 44,
+    "price_type": "from",
+    "scope": "galicia_major",
+    "category": "Teatro",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_url": "https://entradas.ataquilla.com/es/ventaentradas/teatro_musical/115-palacio-de-la-opera/x3amedn2-sonrisas-y-lagrimas-el-musical-by-theatre-properties",
+    "summary": {
+      "gl": "Adaptación escénica do clásico musical sobre a familia Von Trapp.",
+      "es": "Adaptación escénica del clásico musical sobre la familia Von Trapp."
+    },
+    "audience": "family",
+    "time": "18:00",
+    "id": "qf-0a670f453377448cce2f6f97"
   },
   {
     "title": {
@@ -3972,6 +6951,43 @@
     "end_time": "19:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/57179",
     "id": "qf-78d3f5a868a72f11e1939815"
+  },
+  {
+    "title": {
+      "gl": "The Book of Mormon — musical",
+      "es": "The Book of Mormon — musical"
+    },
+    "date": "2027-02-18",
+    "town": "Vigo",
+    "province": "Pontevedra",
+    "venue": "Teatro Afundación Vigo",
+    "price": 38.5,
+    "price_type": "from",
+    "scope": "galicia_major",
+    "category": "Teatro",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_url": "https://entradas.ataquilla.com/es/ventaentradas/teatro_musical/98-teatro-afundacion-vigo/x3akzs95-the-book-of-mormon2c-el-musical",
+    "summary": {
+      "gl": "Comedia musical da xira nacional, recomendada para público a partir de 16 anos.",
+      "es": "Comedia musical de la gira nacional, con acceso a partir de los 16 años."
+    },
+    "audience": "adult",
+    "end_date": "2027-02-21",
+    "date_type": "range",
+    "time": "20:00",
+    "schedule_note": {
+      "gl": "Primeira función o 18 de febreiro ás 20:00. Consulta os horarios restantes na venda oficial.",
+      "es": "Primera función el 18 de febrero a las 20:00. Consulta los horarios restantes en la venta oficial."
+    },
+    "age_range": "16+",
+    "audience_groups": [
+      "youth",
+      "adult",
+      "senior"
+    ],
+    "id": "qf-308560b3277130855a61005c"
   },
   {
     "title": {
@@ -4517,6 +7533,28 @@
   },
   {
     "title": {
+      "gl": "La Cena Criminal",
+      "es": "La Cena Criminal"
+    },
+    "date": "2027-03-05",
+    "venue": "Taberna Terra",
+    "town": "Lugo",
+    "category": "Gastronomia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.instagram.com/la.cena.criminal/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "La Cena Criminal",
+    "description": {
+      "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
+      "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
+    },
+    "id": "qf-b57aae20da4c322a3fa2698c"
+  },
+  {
+    "title": {
       "gl": "Curso para opositores: Nociones fundamentales sobre la Constitución Española de 1978 y la LEY 39/2015, de 1 de octubre DEL PROCEDIMIENTO ADMINISTRATIVO COMÚN DE LAS AA.PP (4ª edición)",
       "es": "Curso para opositores: Nociones fundamentales sobre la Constitución Española de 1978 y la LEY 39/2015, de 1 de octubre DEL PROCEDIMIENTO ADMINISTRATIVO COMÚN DE LAS AA.PP (4ª edición)"
     },
@@ -4604,6 +7642,50 @@
     ],
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/57451",
     "id": "qf-815d0ca1fd7eebf2da2ef4f5"
+  },
+  {
+    "title": {
+      "gl": "La Cena Criminal",
+      "es": "La Cena Criminal"
+    },
+    "date": "2027-03-12",
+    "venue": "Casona de Labrada",
+    "town": "A Pontenova",
+    "category": "Gastronomia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.instagram.com/la.cena.criminal/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "La Cena Criminal",
+    "description": {
+      "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
+      "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
+    },
+    "id": "qf-175e5ecc87daec7b4cbbd2d9"
+  },
+  {
+    "title": {
+      "gl": "La Cena Criminal",
+      "es": "La Cena Criminal"
+    },
+    "date": "2027-03-13",
+    "venue": "Casona de Labrada",
+    "town": "A Pontenova",
+    "category": "Gastronomia",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.instagram.com/la.cena.criminal/",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "organizer": "La Cena Criminal",
+    "description": {
+      "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
+      "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
+    },
+    "id": "qf-65dbf4c16f3501d7fc82e6eb"
   },
   {
     "title": {
@@ -4760,6 +7842,35 @@
   },
   {
     "title": {
+      "gl": "EMHU — Encuentro Mundial de Humorismo",
+      "es": "EMHU — Encuentro Mundial de Humorismo"
+    },
+    "date": "2027-04-22",
+    "town": "A Coruña",
+    "venue": "Varios recintos",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "category": "Teatro",
+    "audience": "unknown",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "price": null,
+    "source_url": "https://emhu.es/programa/",
+    "summary": {
+      "gl": "Festival de humor con monólogos e espectáculos en distintos recintos.",
+      "es": "Festival de humor con monólogos y espectáculos en distintos recintos."
+    },
+    "end_date": "2027-05-02",
+    "date_type": "range",
+    "schedule_note": {
+      "gl": "Consulta as datas de cada espectáculo e a dispoñibilidade no programa oficial.",
+      "es": "Consulta las fechas de cada espectáculo y la disponibilidad en el programa oficial."
+    },
+    "id": "qf-f9cfbeab417cc5b9448b9b42"
+  },
+  {
+    "title": {
       "gl": "Bitcoin, criptomonedas y contratos inteligentes: el futuro de las finanzas (edición 2027)",
       "es": "Bitcoin, criptomonedas y contratos inteligentes: el futuro de las finanzas (edición 2027)"
     },
@@ -4793,6 +7904,34 @@
     "end_time": "21:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/55043",
     "id": "qf-ccbd068cea2c17ecc948f917"
+  },
+  {
+    "title": {
+      "gl": "Scorpions — Love, Peace & Rock N Roll Tour",
+      "es": "Scorpions — Love, Peace & Rock N Roll Tour"
+    },
+    "date": "2027-05-02",
+    "town": "A Coruña",
+    "venue": "Coliseum",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "category": "Concertos",
+    "audience": "all",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "price": null,
+    "source_url": "https://www.coruna.gal/cultura/gl/axenda/historico/detalle-asset/concerto-de-scorpions-love-peace-rock-n-roll-tour-2027/suceso/1453933326716?argIdioma=es",
+    "summary": {
+      "gl": "Concerto da xira internacional de rock de Scorpions.",
+      "es": "Concierto de la gira internacional de rock de Scorpions."
+    },
+    "time": "21:30",
+    "source_id": "coruna:1453933326716",
+    "id": "qf-301471185bc8219fbb713214",
+    "additional_sources": [
+      "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/concierto-de-scorpions-love-peace-rock-n-roll-tour-2027/suceso/1453933326716"
+    ]
   },
   {
     "title": {
@@ -4832,2799 +7971,86 @@
   },
   {
     "title": {
-      "gl": "Gran Festa de Fin de Ano na Milagrosa",
-      "es": "Gran fiesta de Fin de Año en A Milagrosa"
+      "gl": "Concierto de ULTRALIGERA - LAPSUS TOUR",
+      "es": "Concierto de ULTRALIGERA - LAPSUS TOUR"
     },
-    "town": "Lugo",
-    "venue": "Praza da Milagrosa",
-    "date": "2026-12-31",
-    "category": "Cultura",
-    "audience": "adult",
-    "source_url": "https://www.deputacionlugo.gal/es/node/85373",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Asociación de Empresarios e Comerciantes da Milagrosa",
-    "modality": "presencial",
-    "price": null,
-    "tags": [
-      "Festas"
-    ],
-    "id": "qf-eb213f4d2e5a67140bda3485"
-  },
-  {
-    "title": {
-      "gl": "BACK TO… · Yaser, Alex G e Borjita",
-      "es": "BACK TO… · Yaser, Alex G y Borjita"
-    },
-    "town": "Lugo",
-    "venue": "Sala Jagger",
-    "date": "2026-12-26",
-    "time": "17:00",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": 15,
-    "source_url": "https://vivalugo.es/evento/vuelve-back-to-a-sala-jagger/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Sala Jagger",
-    "tags": [
-      "Concertos"
-    ],
-    "description": {
-      "gl": "Sesión DJ. Terceiro tramo de venda desde o 15 de decembro.",
-      "es": "Sesión DJ. Tercer tramo de venta desde el 15 de diciembre."
-    },
-    "id": "qf-eece02ba03ce190034c67fbc"
-  },
-  {
-    "title": {
-      "gl": "Concerto de Muñeca Rusa",
-      "es": "Concierto de Muñeca Rusa"
-    },
-    "town": "Lugo",
-    "venue": "Sala Jagger",
-    "date": "2027-01-08",
-    "time": "22:00",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": 15,
-    "source_url": "https://salajagger.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Sala Jagger",
-    "tags": [
-      "Concertos"
-    ],
-    "description": {
-      "gl": "Rock e indie. Horario anunciado pola sala; confirma a hora do comezo.",
-      "es": "Rock e indie. Horario anunciado por la sala; confirma la hora de comienzo."
-    },
-    "price_type": "from",
-    "id": "qf-ff8ddd70d6db109f0d480889"
-  },
-  {
-    "title": {
-      "gl": "Concerto de Flora + Lu Gambinos",
-      "es": "Concierto de Flora + Lu Gambinos"
-    },
-    "town": "Lugo",
-    "venue": "Sala Jagger",
-    "date": "2027-01-15",
-    "time": "20:30",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://tickety.es/event/concierto-flora-lu-gambinos",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Sala Jagger",
-    "tags": [
-      "Concertos"
-    ],
-    "description": {
-      "gl": "Metal alternativo e hip hop galego.",
-      "es": "Metal alternativo y hip hop gallego."
-    },
-    "id": "qf-6f4a36e76d3a398bcbd28887"
-  },
-  {
-    "title": {
-      "gl": "Concerto de Ángel Stanich",
-      "es": "Concierto de Ángel Stanich"
-    },
-    "town": "Lugo",
-    "venue": "Sala Jagger",
-    "date": "2027-01-22",
-    "time": "21:00",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": 24,
-    "source_url": "https://salajagger.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Sala Jagger",
-    "tags": [
-      "Concertos"
-    ],
-    "description": {
-      "gl": "Folk e rock. Entrada anticipada 24 €; billeteira 28 €.",
-      "es": "Folk y rock. Entrada anticipada 24 €; taquilla 28 €."
-    },
-    "price_type": "from",
-    "id": "qf-1a716b37e98691cea342344d"
-  },
-  {
-    "title": {
-      "gl": "Concerto de Levitants",
-      "es": "Concierto de Levitants"
-    },
-    "town": "Lugo",
-    "venue": "Sala Jagger",
-    "date": "2027-01-23",
-    "time": "22:30",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": 16,
-    "source_url": "https://salajagger.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Sala Jagger",
-    "tags": [
-      "Concertos"
-    ],
-    "description": {
-      "gl": "Post-punk e rock. Entrada anticipada 16 €; billeteira 20 €.",
-      "es": "Post-punk y rock. Entrada anticipada 16 €; taquilla 20 €."
-    },
-    "price_type": "from",
-    "id": "qf-b2533af99471faeb17140e9f"
-  },
-  {
-    "title": {
-      "gl": "Presentación e recital: Galiciaplanismo caníbal",
-      "es": "Presentación y recital: Galiciaplanismo caníbal"
-    },
-    "town": "Lugo",
-    "venue": "Club Clavicémbalo",
-    "date": "2026-12-23",
-    "time": "19:30",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": 0,
-    "source_url": "https://vivalugo.es/evento/presentacion-do-libro-e-recital-galiciaplanismo-canibal/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Club Clavicémbalo",
-    "tags": [
-      "Libros"
-    ],
-    "description": {
-      "gl": "Con Antón Reixa, Lois Pérez e Nuno Pico.",
-      "es": "Con Antón Reixa, Lois Pérez y Nuno Pico."
-    },
-    "id": "qf-5231f11676d129b6a08f8d6f"
-  },
-  {
-    "title": {
-      "gl": "Festival Morrovisión 2026",
-      "es": "Festival Morrovisión 2026"
-    },
-    "town": "Lugo",
-    "venue": "Club Clavicémbalo",
-    "date": "2026-12-28",
-    "time": "22:30",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://vivalugo.es/evento/festival-morrovision-2026/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Club Clavicémbalo",
-    "tags": [
-      "Teatro"
-    ],
-    "id": "qf-f5789552db4e1f3d9336ba36"
-  },
-  {
-    "title": {
-      "gl": "Jorobados del Miño en vivo",
-      "es": "Jorobados del Miño en vivo"
-    },
-    "town": "Lugo",
-    "venue": "Club Clavicémbalo",
-    "date": "2027-01-08",
-    "time": "22:30",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://vivalugo.es/evento/jorobados-del-mino-en-vivo/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Club Clavicémbalo",
-    "tags": [
-      "Concertos"
-    ],
-    "id": "qf-b63a65cc00ce4c69e30c7fb6"
-  },
-  {
-    "title": {
-      "gl": "Festa de Aninovo 2027",
-      "es": "Fiesta de Año Nuevo 2027"
-    },
-    "town": "Lugo",
-    "venue": "Sala Tebras",
-    "date": "2027-01-01",
-    "time": "01:00",
-    "category": "Cultura",
-    "audience": "adult",
-    "modality": "presencial",
-    "price": 10,
-    "source_url": "https://salatebras.com/eventos/fin-de-ano-2027/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Sala Tebras",
-    "tags": [],
-    "description": {
-      "gl": "Sesión DJ para maiores de 18 anos; noite do 31 de decembro ao 1 de xaneiro.",
-      "es": "Sesión DJ para mayores de 18 años; noche del 31 de diciembre al 1 de enero."
-    },
-    "price_type": "from",
-    "id": "qf-fec95bff7651b33287b7aee6"
-  },
-  {
-    "title": {
-      "gl": "Concerto de Dulce Castigo",
-      "es": "Concierto de Dulce Castigo"
-    },
-    "town": "Lugo",
-    "venue": "Sala Tebras",
-    "date": "2027-01-09",
-    "time": "22:00",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": 18,
-    "source_url": "https://salatebras.com/eventos/dulce-castigo-2027/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Sala Tebras",
-    "tags": [
-      "Concertos"
-    ],
-    "description": {
-      "gl": "Tributo a Los Suaves. Apertura ás 21:00.",
-      "es": "Tributo a Los Suaves. Apertura a las 21:00."
-    },
-    "price_type": "from",
-    "id": "qf-db660cc45fba410f43171f4d"
-  },
-  {
-    "title": {
-      "gl": "Atlántica Wrestling Esmorga",
-      "es": "Atlántica Wrestling Esmorga"
-    },
-    "town": "Lugo",
-    "venue": "Sala Tebras",
-    "date": "2027-01-16",
-    "time": "21:00",
-    "category": "Deporte",
-    "audience": "all",
-    "modality": "presencial",
-    "price": 12,
-    "source_url": "https://salatebras.com/eventos/atlantica-wrestling-esmorga-2027/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Sala Tebras",
-    "tags": [
-      "Competicions"
-    ],
-    "description": {
-      "gl": "Loita libre en directo. Apertura ás 20:30.",
-      "es": "Lucha libre en directo. Apertura a las 20:30."
-    },
-    "price_type": "from",
-    "id": "qf-f9818088d37ae7ada1f5a5cd"
-  },
-  {
-    "title": {
-      "gl": "Festa de Santo Estevo: verbena con Los Satélites",
-      "es": "Fiesta de San Esteban: verbena con Los Satélites"
-    },
-    "town": "Guitiriz",
-    "venue": "Parga",
-    "date": "2026-12-26",
-    "time": "22:00",
-    "category": "Cultura",
-    "tags": [
-      "Festas",
-      "Concertos"
-    ],
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://www.orquestasdegalicia.es/fiestas/lugo/parga-guitiriz/26-12-2026-orquesta-los-satelites-209023",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Comisión de Fiestas San Roque de Parga 2026/27",
-    "description": {
-      "gl": "Verbena anunciada no cartel da comisión para a Festa de Santo Estevo. Hai sesión vermú anunciada; a formación e o horario non están confirmados.",
-      "es": "Verbena anunciada en el cartel de la comisión para la Fiesta de San Esteban. Se anuncia sesión vermú; formación y horario sin confirmar."
-    },
-    "id": "qf-b5494180bf73932ec89f1191"
-  },
-  {
-    "title": {
-      "gl": "Solsticio de inverno na Eira 2026",
-      "es": "Solsticio de invierno en A Eira 2026"
-    },
-    "town": "Agolada",
-    "date": "2026-12-21",
-    "venue": "Ramil (Agolada, Pontevedra)",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://github.com/Ichigo151997/que-facemos/blob/main/images/events/solsticio-eira-2026.webp",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Fundación Eira e ADEGA",
-    "time": "17:00",
-    "image_path": "images/events/solsticio-eira-2026.webp",
-    "image_credit": "Cartel da Fundación Eira e ADEGA facilitado á axenda",
-    "description": {
-      "gl": "Anxo Moure co Apalpador, Os Quinquilláns («Velada Rosaliana»), Bico da Balouta, Os de Armando da Baña e Xílgaros de Andaina, Iolanda Aldrei, Iria Rei, Carmel & Denis, Eladio e Curra e Xosé Mosqueira. Trae algo para compartir na merenda-cea.",
-      "es": "Anxo Moure con el Apalpador, Os Quinquilláns («Velada Rosaliana»), Bico da Balouta, Os de Armando da Baña y Xílgaros de Andaina, Iolanda Aldrei, Iria Rei, Carmel & Denis, Eladio y Curra y Xosé Mosqueira. Lleva algo para compartir en la merienda-cena."
-    },
-    "source_id": "manual:nadal2026:Agolada:solsticio-de-inverno-na-eira-2026:2026-12-21",
-    "id": "qf-d8da234085fcb1b1bc15512b"
-  },
-  {
-    "title": {
-      "gl": "Muller e televisión: conversa con María Lamela",
-      "es": "Mujer y televisión: conversación con María Lamela"
-    },
-    "town": "Lugo",
-    "date": "2026-12-21",
-    "venue": "Salón de actos da Casa do Saber, praza Pío XII",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://github.com/Ichigo151997/que-facemos/blob/main/images/events/muller-television-2026.webp",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Asociación da Prensa de Lugo",
-    "time": "20:00",
-    "image_path": "images/events/muller-television-2026.webp",
-    "image_credit": "Cartel da Asociación da Prensa de Lugo facilitado á axenda",
-    "description": {
-      "gl": "Conversa de Sara Meijide coa xornalista vilalbesa María Lamela.",
-      "es": "Conversación de Sara Meijide con la periodista de Vilalba María Lamela."
-    },
-    "source_id": "manual:nadal2026:Lugo:muller-e-television-conversa-con-maria-lamela:2026-12-21",
-    "id": "qf-9925288b0ad29a9042782e74"
-  },
-  {
-    "title": {
-      "gl": "Mercado de Nadal",
-      "es": "Mercado de Navidad"
-    },
-    "town": "Lugo",
-    "date": "2026-12-04",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-05",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-04",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-04",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-05",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-05",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-06",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-06",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-07",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-07",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-08",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-08",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-09",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-09",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-10",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-10",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-11",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-11",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-12",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-12",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-13",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-13",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-14",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-14",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-16",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-16",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-17",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-17",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-18",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-18",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-20",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-20",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "17:00",
-        "end_time": "20:30"
-      },
-      {
-        "date": "2027-01-05",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-05",
-        "time": "17:00",
-        "end_time": "20:30"
-      }
-    ],
-    "description": {
-      "gl": "Casetas, obradoiros e espectáculos. Pechado 25 de decembro e 1 de xaneiro; algunhas casetas poden ampliar o horario.",
-      "es": "Casetas, talleres y espectáculos. Cerrado el 25 de diciembre y el 1 de enero; algunas casetas pueden ampliar el horario."
-    },
-    "source_id": "manual:nadal2026:Lugo:mercado-de-nadal:2026-12-04",
-    "id": "qf-f0053b953489a5dc95b01301"
-  },
-  {
-    "title": {
-      "gl": "Visita do Apalpador",
-      "es": "Visita del Apalpador"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Familia",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2026-12-23",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-20",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "12:00",
-        "end_time": "14:00"
-      }
-    ],
-    "source_id": "manual:nadal2026:Lugo:visita-do-apalpador:2026-12-20",
-    "id": "qf-bdfa1c1b24ed017d97b447d4"
-  },
-  {
-    "title": {
-      "gl": "Visita de Papá Noel",
-      "es": "Visita de Papá Noel"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Familia",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2026-12-24",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-20",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "12:00",
-        "end_time": "14:00"
-      }
-    ],
-    "source_id": "manual:nadal2026:Lugo:visita-de-papa-noel:2026-12-20",
-    "id": "qf-6efae02fb769e223ded98215"
-  },
-  {
-    "title": {
-      "gl": "Visita do Emisario Real",
-      "es": "Visita del Emisario Real"
-    },
-    "town": "Lugo",
-    "date": "2026-12-26",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Familia",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-05",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-26",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2027-01-05",
-        "time": "18:00",
-        "end_time": "20:00"
-      }
-    ],
-    "source_id": "manual:nadal2026:Lugo:visita-do-emisario-real:2026-12-26",
-    "id": "qf-4213155c00bfd5a2631f7d1c"
-  },
-  {
-    "title": {
-      "gl": "Chocolatada solidaria",
-      "es": "Chocolatada solidaria"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Gastronomia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-05",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-20",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "18:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2027-01-05",
-        "time": "18:00",
-        "end_time": "20:00"
-      }
-    ],
-    "source_id": "manual:nadal2026:Lugo:chocolatada-solidaria:2026-12-20",
-    "id": "qf-134eb77c95415779540a8f9a"
-  },
-  {
-    "title": {
-      "gl": "Xogos tradicionais",
-      "es": "Juegos tradicionales"
-    },
-    "town": "Lugo",
-    "date": "2026-12-26",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Familia",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-03",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-26",
-        "time": "11:00",
-        "end_time": "12:00"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "11:00",
-        "end_time": "12:00"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "11:00",
-        "end_time": "12:00"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "11:00",
-        "end_time": "12:00"
-      }
-    ],
-    "source_id": "manual:nadal2026:Lugo:xogos-tradicionais:2026-12-26",
-    "id": "qf-95e69a2e38c111e3e5f0c32c"
-  },
-  {
-    "title": {
-      "gl": "Mercado de Nadal: horario de baixo estímulo sensorial",
-      "es": "Mercado de Navidad: horario de baja estimulación sensorial"
-    },
-    "town": "Lugo",
-    "date": "2026-12-23",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Familia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-04",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-23",
-        "time": "11:00",
-        "end_time": "12:00"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "11:00",
-        "end_time": "12:00"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "11:00",
-        "end_time": "12:00"
-      }
-    ],
-    "description": {
-      "gl": "Música apagada, luces fixas e entrada reducida.",
-      "es": "Música apagada, luces fijas y aforo reducido."
-    },
-    "source_id": "manual:nadal2026:Lugo:mercado-de-nadal-horario-de-baixo-estimulo-sensorial:2026-12-23",
-    "id": "qf-65e50b52852f891673d195da"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro: Grilanda de flores secas",
-      "es": "Taller: Guirnalda de flores secas"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Talleres",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-03",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-20",
-        "time": "12:00"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "12:00"
-      }
-    ],
-    "source_id": "manual:nadal2026:Lugo:obradoiro-grilanda-de-flores-secas:2026-12-20",
-    "id": "qf-fd06c2072683eb05dd548790"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro: Galletas de Nadal (sen comida)",
-      "es": "Taller: Galletas de Navidad (sin comida)"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Talleres",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2026-12-23",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-20",
-        "time": "17:00"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "12:00"
-      }
-    ],
-    "source_id": "manual:nadal2026:Lugo:obradoiro-galletas-de-nadal-sen-comida-:2026-12-20",
-    "id": "qf-a15e3164d1db5c521d1cb356"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro: Árbore de piñas",
-      "es": "Taller: Árbol de piñas"
-    },
-    "town": "Lugo",
-    "date": "2026-12-21",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Talleres",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-04",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-21",
-        "time": "18:00"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "17:00"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "12:00"
-      }
-    ],
-    "source_id": "manual:nadal2026:Lugo:obradoiro-arbore-de-pinas:2026-12-21",
-    "id": "qf-00aeb8750af1d45d2f409e06"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro: Adornos de cartón",
-      "es": "Taller: Adornos de cartón"
-    },
-    "town": "Lugo",
-    "date": "2026-12-22",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Talleres",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-05",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-22",
-        "time": "18:00"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "17:00"
-      },
-      {
-        "date": "2027-01-05",
-        "time": "12:00"
-      }
-    ],
-    "source_id": "manual:nadal2026:Lugo:obradoiro-adornos-de-carton:2026-12-22",
-    "id": "qf-b31a57aaf4145eafc92f1ffe"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro: Coroa de rolos de cartón",
-      "es": "Taller: Corona de rollos de cartón"
-    },
-    "town": "Lugo",
-    "date": "2026-12-24",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Talleres",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "source_id": "manual:nadal2026:Lugo:obradoiro-coroa-de-rolos-de-carton:2026-12-24",
-    "time": "12:00",
-    "id": "qf-ba30fd648a26de1028f7f1ce"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro: Marcapáxinas",
-      "es": "Taller: Marcapáginas"
-    },
-    "town": "Lugo",
-    "date": "2026-12-26",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Talleres",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "source_id": "manual:nadal2026:Lugo:obradoiro-marcapaxinas:2026-12-26",
-    "time": "12:00",
-    "id": "qf-868b4138de107010a1a0a293"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro: Postais de Nadal",
-      "es": "Taller: Postales de Navidad"
-    },
-    "town": "Lugo",
-    "date": "2026-12-27",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Talleres",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "source_id": "manual:nadal2026:Lugo:obradoiro-postais-de-nadal:2026-12-27",
-    "time": "12:00",
-    "id": "qf-d6b30f1f40994df40ca80fc4"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro: Reno con pinzas",
-      "es": "Taller: Reno con pinzas"
-    },
-    "town": "Lugo",
-    "date": "2026-12-28",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Talleres",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-03",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-28",
-        "time": "12:00"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "17:00"
-      }
-    ],
-    "source_id": "manual:nadal2026:Lugo:obradoiro-reno-con-pinzas:2026-12-28",
-    "id": "qf-79cdf22b85c6625316593cc3"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro: Estampación natural",
-      "es": "Taller: Estampación natural"
-    },
-    "town": "Lugo",
-    "date": "2026-12-29",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Talleres",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "source_id": "manual:nadal2026:Lugo:obradoiro-estampacion-natural:2026-12-29",
-    "time": "12:00",
-    "id": "qf-7dfbb7e9b5759e12a12ace77"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro: Adornos reciclados",
-      "es": "Taller: Adornos reciclados"
-    },
-    "town": "Lugo",
-    "date": "2026-12-30",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Talleres",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "source_id": "manual:nadal2026:Lugo:obradoiro-adornos-reciclados:2026-12-30",
-    "time": "12:00",
-    "id": "qf-b18846fe840502c9a6d63e6c"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro: Portafotos",
-      "es": "Taller: Portafotos"
-    },
-    "town": "Lugo",
-    "date": "2026-12-31",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Talleres",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "source_id": "manual:nadal2026:Lugo:obradoiro-portafotos:2026-12-31",
-    "time": "12:00",
-    "id": "qf-a177ee51cc3f9c97aa3105c4"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro: Árbore de cartón",
-      "es": "Taller: Árbol de cartón"
-    },
-    "town": "Lugo",
-    "date": "2027-01-02",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Talleres",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "source_id": "manual:nadal2026:Lugo:obradoiro-arbore-de-carton:2027-01-02",
-    "time": "12:00",
-    "id": "qf-f34a8c211e0bf6ac3948bb52"
-  },
-  {
-    "title": {
-      "gl": "Espazo para asociacións",
-      "es": "Espacio para asociaciones"
-    },
-    "town": "Lugo",
-    "date": "2026-12-21",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2026-12-28",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-21",
-        "time": "16:30",
-        "end_time": "18:30"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "16:30",
-        "end_time": "18:30"
-      }
-    ],
-    "source_id": "manual:nadal2026:Lugo:espazo-para-asociacions:2026-12-21",
-    "id": "qf-ba00ce4cf0a5ca1383e66f25"
-  },
-  {
-    "title": {
-      "gl": "Teatro: Didi e o roubo do Nadal",
-      "es": "Teatro: Didi y el robo de la Navidad"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Familia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "time": "18:30",
-    "source_id": "manual:nadal2026:Lugo:teatro-didi-e-o-roubo-do-nadal:2026-12-20",
-    "id": "qf-2457dd64cd7d0b220612b754"
-  },
-  {
-    "title": {
-      "gl": "Contacontos: A historia do 4.º Rei Mago",
-      "es": "Cuentacuentos: La historia del cuarto Rey Mago"
-    },
-    "town": "Lugo",
-    "date": "2026-12-28",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Familia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "time": "19:00",
-    "source_id": "manual:nadal2026:Lugo:contacontos-a-historia-do-4-rei-mago:2026-12-28",
-    "id": "qf-b03bd091398074f9a4625dea"
-  },
-  {
-    "title": {
-      "gl": "Contacontos: Don Nevado e os copitos",
-      "es": "Cuentacuentos: Don Nevado y los copitos"
-    },
-    "town": "Lugo",
-    "date": "2026-12-30",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Familia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "time": "18:30",
-    "source_id": "manual:nadal2026:Lugo:contacontos-don-nevado-e-os-copitos:2026-12-30",
-    "id": "qf-b563360235a2ac99ffeee449"
-  },
-  {
-    "title": {
-      "gl": "Concerto de Juan Emilio Padrón",
-      "es": "Concierto de Juan Emilio Padrón"
-    },
-    "town": "Lugo",
-    "date": "2027-01-02",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "time": "19:00",
-    "end_time": "21:00",
-    "tags": [
-      "Concertos"
-    ],
-    "source_id": "manual:nadal2026:Lugo:concerto-de-juan-emilio-padron:2027-01-02",
-    "id": "qf-6733e83aba8e3cabd93795c6"
-  },
-  {
-    "title": {
-      "gl": "Maxia: Mago Deimi",
-      "es": "Magia: Mago Deimi"
-    },
-    "town": "Lugo",
-    "date": "2026-12-29",
-    "venue": "Mercado de Nadal, Praza Maior",
-    "category": "Familia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-04",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-29",
-        "time": "18:30"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "18:30"
-      }
-    ],
-    "source_id": "manual:nadal2026:Lugo:maxia-mago-deimi:2026-12-29",
-    "id": "qf-953be06d1a836cf8018ff3ee"
-  },
-  {
-    "title": {
-      "gl": "Carrusel de Nadal: Praza do Ferrol",
-      "es": "Carrusel de Navidad: Praza do Ferrol"
-    },
-    "town": "Lugo",
-    "date": "2026-12-18",
-    "venue": "Praza do Ferrol",
-    "category": "Familia",
-    "audience": "family",
-    "modality": "presencial",
-    "price": 0,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-06",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-18",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-18",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-20",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-20",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "16:00",
-        "end_time": "19:00"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "16:00",
-        "end_time": "19:00"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2027-01-05",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-05",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2027-01-06",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-06",
-        "time": "16:00",
-        "end_time": "21:00"
-      }
-    ],
-    "description": {
-      "gl": "Entradas gratuítas en comercios e hostalaría colaboradores coas compras ou consumicións e no quiosco da Praza Maior. Baixo estímulo de 12 a 13 h os días 21, 23, 26, 28 e 30 de decembro e 2 e 4 de xaneiro. Pecha 25/12 e 1/1.",
-      "es": "Entradas gratuitas en comercios y hostelería colaboradores con compras o consumiciones y en el quiosco de la Plaza Mayor. Baja estimulación de 12 a 13 h los días 21, 23, 26, 28 y 30 de diciembre y 2 y 4 de enero. Cerrado 25/12 y 1/1."
-    },
-    "source_id": "manual:nadal2026:Lugo:carrusel-de-nadal-praza-do-ferrol:2026-12-18",
-    "id": "qf-694ce7312e3f4cf144f830e8"
-  },
-  {
-    "title": {
-      "gl": "Carrusel de Nadal: Praza da Milagrosa",
-      "es": "Carrusel de Navidad: Praza da Milagrosa"
-    },
-    "town": "Lugo",
-    "date": "2026-12-18",
-    "venue": "Praza da Milagrosa",
-    "category": "Familia",
-    "audience": "family",
-    "modality": "presencial",
-    "price": 0,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-06",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-18",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-18",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-20",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-20",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "16:00",
-        "end_time": "19:00"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "16:00",
-        "end_time": "19:00"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2027-01-05",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-05",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2027-01-06",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-06",
-        "time": "16:00",
-        "end_time": "21:00"
-      }
-    ],
-    "description": {
-      "gl": "Entradas gratuítas en comercios e hostalaría colaboradores coas compras ou consumicións e no quiosco da Praza Maior. Baixo estímulo de 12 a 13 h os días 21, 23, 26, 28 e 30 de decembro e 2 e 4 de xaneiro. Pecha 25/12 e 1/1.",
-      "es": "Entradas gratuitas en comercios y hostelería colaboradores con compras o consumiciones y en el quiosco de la Plaza Mayor. Baja estimulación de 12 a 13 h los días 21, 23, 26, 28 y 30 de diciembre y 2 y 4 de enero. Cerrado 25/12 y 1/1."
-    },
-    "source_id": "manual:nadal2026:Lugo:carrusel-de-nadal-praza-da-milagrosa:2026-12-18",
-    "id": "qf-f0dd58c6e9cd1ef4a55058a2"
-  },
-  {
-    "title": {
-      "gl": "Trenciño recreativo de Nadal",
-      "es": "Tren recreativo de Navidad"
-    },
-    "town": "Lugo",
-    "date": "2026-12-18",
-    "venue": "Praza de Augas Férreas",
-    "category": "Familia",
-    "audience": "family",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-06",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-18",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-18",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-20",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-20",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "16:00",
-        "end_time": "19:00"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "16:00",
-        "end_time": "19:00"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2027-01-05",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-05",
-        "time": "16:00",
-        "end_time": "21:00"
-      },
-      {
-        "date": "2027-01-06",
-        "time": "12:00",
-        "end_time": "14:00"
-      },
-      {
-        "date": "2027-01-06",
-        "time": "16:00",
-        "end_time": "21:00"
-      }
-    ],
-    "description": {
-      "gl": "Sen reserva nin tickets; acceso por orde de chegada con dous monitores. Pechado 25/12 e 1/1.",
-      "es": "Sin reserva ni entradas; acceso por orden de llegada con dos monitores. Cerrado 25/12 y 1/1."
-    },
-    "source_id": "manual:nadal2026:Lugo:trencino-recreativo-de-nadal:2026-12-18",
-    "id": "qf-d6c9a44510c90d64b300e9e4"
-  },
-  {
-    "title": {
-      "gl": "Ruta L-U-G-O de Nadal",
-      "es": "Ruta L-U-G-O de Navidad"
-    },
-    "town": "Lugo",
-    "date": "2026-12-04",
-    "venue": "Parque da Milagrosa, rúa Menorca, Agro do Rolo e praza do CIS",
-    "category": "Familia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": 0,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-06",
-    "date_type": "range",
-    "description": {
-      "gl": "Percorrido a pé de 2,25 km con catro escenarios, contos e letras para formar LUGO; dispoñible todo o día.",
-      "es": "Recorrido a pie de 2,25 km con cuatro escenarios, cuentos y letras para formar LUGO; disponible todo el día."
-    },
-    "source_id": "manual:nadal2026:Lugo:ruta-l-u-g-o-de-nadal:2026-12-04",
-    "id": "qf-b3609adb1fb3eb8d678e5639"
-  },
-  {
-    "title": {
-      "gl": "Carpa interxeracional «Conto de Nadal»",
-      "es": "Carpa intergeneracional «Cuento de Navidad»"
-    },
-    "town": "Lugo",
-    "date": "2026-12-19",
-    "venue": "Horta do Seminario",
-    "category": "Familia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": 0,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-05",
-    "date_type": "range",
-    "description": {
-      "gl": "Programación diaria gratuíta: contacontos, obradoiros, espectáculos familiares e concertos de corais. Consulta o programa para horarios.",
-      "es": "Programación diaria gratuita: cuentacuentos, talleres, espectáculos familiares y conciertos de corales. Consulta el programa para horarios."
-    },
-    "source_id": "manual:nadal2026:Lugo:carpa-interxeracional-conto-de-nadal-:2026-12-19",
-    "id": "qf-3e28cec6f9bb1381e2301c82"
-  },
-  {
-    "title": {
-      "gl": "Aulas abertas de Nadal",
-      "es": "Aulas abiertas de Navidad"
-    },
-    "town": "Lugo",
-    "date": "2026-12-21",
-    "venue": "Centros de convivencia Lamas de Prado, Maruja Mallo, Milagrosa e Paco Martín",
-    "category": "Familia",
-    "audience": "kids",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-05",
-    "date_type": "range",
-    "time": "08:30",
-    "end_time": "14:30",
-    "description": {
-      "gl": "Conciliación: 21–23 decembro e 28 decembro–5 xaneiro. 1.ª quenda 3,09 €, 2.ª quenda 5,15 €. Inscrición presencial do 9 ao 11 de decembro.",
-      "es": "Conciliación: 21–23 diciembre y 28 diciembre–5 enero. Primer turno 3,09 €, segundo turno 5,15 €. Inscripción presencial del 9 al 11 de diciembre."
-    },
-    "source_id": "manual:nadal2026:Lugo:aulas-abertas-de-nadal:2026-12-21",
-    "id": "qf-ce2d967a1dbf8db8216a28ba"
-  },
-  {
-    "title": {
-      "gl": "Concurso de escaparates de Nadal",
-      "es": "Concurso de escaparates de Navidad"
-    },
-    "town": "Lugo",
-    "date": "2026-12-23",
-    "venue": "Establecementos da cidade",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-06",
-    "date_type": "range",
-    "description": {
-      "gl": "Escaparates visibles do 23 de decembro ao 6 de xaneiro.",
-      "es": "Escaparates visibles del 23 de diciembre al 6 de enero."
-    },
-    "source_id": "manual:nadal2026:Lugo:concurso-de-escaparates-de-nadal:2026-12-23",
-    "id": "qf-fdd991410c592f0029ab14bc"
-  },
-  {
-    "title": {
-      "gl": "Belén de Playmobil",
-      "es": "Belén de Playmobil"
-    },
-    "town": "Lugo",
-    "date": "2026-12-04",
-    "venue": "Praza de Abastos",
-    "category": "Familia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-07",
-    "date_type": "range",
-    "description": {
-      "gl": "Luns a venres 08:00–20:00; sábados 08:30–14:30.",
-      "es": "Lunes a viernes 08:00–20:00; sábados 08:30–14:30."
-    },
-    "source_id": "manual:nadal2026:Lugo:belen-de-playmobil:2026-12-04",
-    "id": "qf-3523a2b6a6e4baf16b280903"
-  },
-  {
-    "title": {
-      "gl": "Exposición: Universo peripatético, de Alberte Pereira",
-      "es": "Exposición: Universo peripatético, de Alberte Pereira"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "MIHL",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-06",
-    "date_type": "range",
-    "description": {
-      "gl": "10:00–14:00 e 16:30–19:30. Exposición xa en curso; consulta festivos.",
-      "es": "10:00–14:00 y 16:30–19:30. Exposición ya en curso; consulta festivos."
-    },
-    "source_id": "manual:nadal2026:Lugo:exposicion-universo-peripatetico-de-alberte-pereira:2026-12-20",
-    "id": "qf-06d8aa8ef2ae7af4a3b0fd82"
-  },
-  {
-    "title": {
-      "gl": "Exposición: Wallace e a orixe das especies",
-      "es": "Exposición: Wallace y el origen de las especies"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "MIHL",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-31",
-    "date_type": "range",
-    "description": {
-      "gl": "10:00–14:00 e 16:30–19:30. Exposición xa en curso; consulta festivos.",
-      "es": "10:00–14:00 y 16:30–19:30. Exposición ya en curso; consulta festivos."
-    },
-    "source_id": "manual:nadal2026:Lugo:exposicion-wallace-e-a-orixe-das-especies:2026-12-20",
-    "id": "qf-a9e9a397f97a49ba009e6941"
-  },
-  {
-    "title": {
-      "gl": "Exposición: Historias de rúa, do Colectivo Ruando",
-      "es": "Exposición: Historias de calle, del Colectivo Ruando"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "O Vello Cárcere",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "end_date": "2027-01-06",
-    "date_type": "range",
-    "description": {
-      "gl": "11:00–14:00 e 16:00–20:00. Exposición xa en curso; consulta festivos.",
-      "es": "11:00–14:00 y 16:00–20:00. Exposición ya en curso; consulta festivos."
-    },
-    "source_id": "manual:nadal2026:Lugo:exposicion-historias-de-rua-do-colectivo-ruando:2026-12-20",
-    "id": "qf-e93af1a5b17550e036044058"
-  },
-  {
-    "title": {
-      "gl": "Harmonías ás cegas: gran cata antes da Noiteboa",
-      "es": "Armonías a ciegas: gran cata antes de Nochebuena"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Fábrica da Luz",
-    "category": "Gastronomia",
-    "audience": "adult",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "time": "18:00",
-    "end_time": "19:15",
-    "description": {
-      "gl": "Cata de viños galegos e petiscos con José Luis Pardo e Isabel Lozano. Maiores de 18 anos, 25 prazas, inscrición previa.",
-      "es": "Cata de vinos gallegos y aperitivos con José Luis Pardo e Isabel Lozano. Mayores de 18 años, 25 plazas, inscripción previa."
-    },
-    "source_id": "manual:nadal2026:Lugo:harmonias-as-cegas-gran-cata-antes-da-noiteboa:2026-12-20",
-    "registration_info": "Inscrición previa a través do programa «Luces de Inverno».",
-    "id": "qf-ccddbf31ad5eca909d2b5f72"
-  },
-  {
-    "title": {
-      "gl": "Obradoiro de animación stop motion con Fernando Cortizo",
-      "es": "Taller de animación stop motion con Fernando Cortizo"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Carpa da Horta do Seminario",
-    "category": "Talleres",
-    "audience": "kids",
-    "modality": "presencial",
-    "price": 0,
-    "source_url": "https://unnadalparatodos.com/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Concello de Lugo",
-    "time": "19:00",
-    "registration_info": "8–15 anos; 20 prazas por sesión; inscrición: oficinacinenarua@gmail.com",
-    "description": {
-      "gl": "Obradoiro gratuíto de animación con Fernando Cortizo. Inscrición previa por correo.",
-      "es": "Taller gratuito de animación con Fernando Cortizo. Inscripción previa por correo."
-    },
-    "source_id": "manual:nadal2026:Lugo:obradoiro-de-animacion-stop-motion-con-fernando-cortizo:2026-12-20",
-    "id": "qf-05d335af08fffa778d9259b7"
-  },
-  {
-    "title": {
-      "gl": "Mercado de Nadal Craft & Tea",
-      "es": "Mercado de Navidad Craft & Tea"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Craft & Tea",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://vivalugo.es/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Craft & Tea",
-    "time": "11:00",
-    "end_time": "15:00",
-    "description": {
-      "gl": "Moda vintage, arte e creacións únicas.",
-      "es": "Moda vintage, arte y creaciones únicas."
-    },
-    "source_id": "manual:nadal2026:Lugo:mercado-de-nadal-craft-tea:2026-12-20",
-    "id": "qf-edc5cef4192aeeb7023c99d3"
-  },
-  {
-    "title": {
-      "gl": "Presentación e sinatura de libros de Raquel Arbeteta e Cristina Prieto",
-      "es": "Presentación y firma de libros de Raquel Arbeteta y Cristina Prieto"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Libraría Soños de Papel",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://vivalugo.es/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Libraría Soños de Papel",
-    "time": "11:30",
-    "tags": [
-      "Libros"
-    ],
-    "source_id": "manual:nadal2026:Lugo:presentacion-e-sinatura-de-libros-de-raquel-arbeteta-e-cristina-prieto:2026-12-20",
-    "id": "qf-356f727cdce06edd0d363795"
-  },
-  {
-    "title": {
-      "gl": "Festa de Nadal das Gándaras",
-      "es": "Fiesta de Navidad de As Gándaras"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Pavillón do colexio das Gándaras",
-    "category": "Familia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://vivalugo.es/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "time": "17:00",
-    "source_id": "manual:nadal2026:Lugo:festa-de-nadal-das-gandaras:2026-12-20",
-    "id": "qf-e1fdc94cdebf12bcb15cc830"
-  },
-  {
-    "title": {
-      "gl": "Presentación de «Más allá de un internado» de Samuel Martínez Fandiño",
-      "es": "Presentación de «Más allá de un internado» de Samuel Martínez Fandiño"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "O Vello Cárcere",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://vivalugo.es/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "time": "17:00",
-    "tags": [
-      "Libros"
-    ],
-    "source_id": "manual:nadal2026:Lugo:presentacion-de-mas-alla-de-un-internado-de-samuel-martinez-fandino:2026-12-20",
-    "id": "qf-500b4e04c432d1f1f349b370"
-  },
-  {
-    "title": {
-      "gl": "Concerto de Nadal do Orfeón Lucense",
-      "es": "Concierto de Navidad del Orfeón Lucense"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Catedral de Lugo",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://vivalugo.es/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Orfeón Lucense",
-    "time": "18:00",
-    "tags": [
-      "Concertos"
-    ],
-    "description": {
-      "gl": "Xunto ao coro de nenos da Banda Filharmónica.",
-      "es": "Junto al coro infantil de la Banda Filarmónica."
-    },
-    "source_id": "manual:nadal2026:Lugo:concerto-de-nadal-do-orfeon-lucense:2026-12-20",
-    "id": "qf-7b26c8634fc9b50b5a07dc7f"
-  },
-  {
-    "title": {
-      "gl": "Alma Selene: Cantos de Navidad",
-      "es": "Alma Selene: Cantos de Navidad"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Convento de Santo Domingo",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://vivalugo.es/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "Alma Selene",
-    "time": "19:00",
-    "tags": [
-      "Concertos"
-    ],
-    "source_id": "manual:nadal2026:Lugo:alma-selene-cantos-de-navidad:2026-12-20",
-    "id": "qf-4c34855a2689889a3db50fc4"
-  },
-  {
-    "title": {
-      "gl": "Dancing Machine: tributo a Michael Jackson",
-      "es": "Dancing Machine: tributo a Michael Jackson"
-    },
-    "town": "Lugo",
-    "date": "2026-12-20",
-    "venue": "Auditorio Municipal Gustavo Freire",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://vivalugo.es/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "time": "19:00",
-    "tags": [
-      "Concertos"
-    ],
-    "source_id": "manual:nadal2026:Lugo:dancing-machine-tributo-a-michael-jackson:2026-12-20",
-    "id": "qf-4676978f656b57e6d181990c"
-  },
-  {
-    "title": {
-      "gl": "La Cena Criminal",
-      "es": "La Cena Criminal"
-    },
-    "date": "2027-03-05",
-    "venue": "Taberna Terra",
-    "town": "Lugo",
-    "category": "Gastronomia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://www.instagram.com/la.cena.criminal/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "La Cena Criminal",
-    "description": {
-      "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
-      "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
-    },
-    "id": "qf-b57aae20da4c322a3fa2698c"
-  },
-  {
-    "title": {
-      "gl": "La Cena Criminal",
-      "es": "La Cena Criminal"
-    },
-    "date": "2027-03-12",
-    "venue": "Casona de Labrada",
-    "town": "A Pontenova",
-    "category": "Gastronomia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://www.instagram.com/la.cena.criminal/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "La Cena Criminal",
-    "description": {
-      "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
-      "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
-    },
-    "id": "qf-175e5ecc87daec7b4cbbd2d9"
-  },
-  {
-    "title": {
-      "gl": "La Cena Criminal",
-      "es": "La Cena Criminal"
-    },
-    "date": "2027-03-13",
-    "venue": "Casona de Labrada",
-    "town": "A Pontenova",
-    "category": "Gastronomia",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://www.instagram.com/la.cena.criminal/",
-    "verified": true,
-    "verified_on": "2026-12-20",
-    "organizer": "La Cena Criminal",
-    "description": {
-      "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
-      "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
-    },
-    "id": "qf-65dbf4c16f3501d7fc82e6eb"
-  },
-  {
-    "title": {
-      "gl": "Técnicas administrativas básicas de oficina (MF0969_1)",
-      "es": "Técnicas administrativas básicas de oficina (MF0969_1)"
-    },
-    "town": "Lugo",
-    "venue": "Femxa · Ronda da Muralla, 52 (exame presencial)",
-    "date": "2027-01-28",
-    "category": "Cursos",
-    "audience": "adult",
-    "modality": "mixta",
-    "price": 0,
-    "source_url": "https://www.cursosfemxa.es/certificados-profesionalidad-desempleados-galicia",
-    "registration_url": "https://www.cursosfemxa.es/certificados-profesionalidad-desempleados-galicia",
-    "organizer": "Femxa",
-    "verified": true,
-    "verified_on": "2026-12-21",
-    "description": {
-      "gl": "Formación oficial de grao B para persoas desempregadas, de 150 horas, en liña con exame presencial en Lugo.",
-      "es": "Formación oficial de grado B para personas desempleadas, de 150 horas, online con examen presencial en Lugo."
-    },
-    "schedule_note": {
-      "gl": "Data de inicio anunciada; horario, fin e data do exame por confirmar.",
-      "es": "Fecha de inicio anunciada; horario, fin y fecha del examen por confirmar."
-    },
-    "id": "qf-638b8f387538d4590f5add4e"
-  },
-  {
-    "title": {
-      "gl": "Xestión das operacións de almacenaxe (MF1015_2)",
-      "es": "Gestión de las operaciones de almacenaje (MF1015_2)"
-    },
-    "town": "Lugo",
-    "venue": "Femxa · Ronda da Muralla, 52 (exame presencial)",
-    "date": "2027-01-28",
-    "category": "Cursos",
-    "audience": "adult",
-    "modality": "mixta",
-    "price": 0,
-    "source_url": "https://www.cursosfemxa.es/certificados-profesionalidad-desempleados-galicia",
-    "registration_url": "https://www.cursosfemxa.es/certificados-profesionalidad-desempleados-galicia",
-    "organizer": "Femxa",
-    "verified": true,
-    "verified_on": "2026-12-21",
-    "description": {
-      "gl": "Formación oficial de grao B para persoas desempregadas, de 110 horas, en liña con exame presencial en Lugo.",
-      "es": "Formación oficial de grado B para personas desempleadas, de 110 horas, online con examen presencial en Lugo."
-    },
-    "schedule_note": {
-      "gl": "Data de inicio anunciada; horario, fin e data do exame por confirmar.",
-      "es": "Fecha de inicio anunciada; horario, fin y fecha del examen por confirmar."
-    },
-    "id": "qf-2673e08e828bca912f9755ad"
-  },
-  {
-    "title": {
-      "gl": "Festival de Panxoliñas de Ribadeo",
-      "es": "Festival de Villancicos de Ribadeo"
-    },
-    "town": "Ribadeo",
-    "venue": "Igrexa parroquial de Santa María do Campo",
-    "date": "2026-12-22",
-    "time": "21:00",
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "source_url": "https://www.ribadeo.gal/wp-content/uploads/PROGRAMA-NADAL-RIBADEO-2026.pdf#page=2",
-    "verified": true,
-    "verified_on": "2026-12-21",
-    "description": {
-      "gl": "Actuación da Coral Polifónica de Ribadeo e do Coro Sagrado Corazón.",
-      "es": "Actuación de la Coral Polifónica de Ribadeo y el Coro Sagrado Corazón."
-    },
-    "id": "qf-aabd0e285abf94830baefe37"
-  },
-  {
-    "title": {
-      "gl": "MYTHOS. Unha viaxe ás estrelas — Abraham Cupeiro e Orquestra Sinfónica de Galicia",
-      "es": "MYTHOS. Un viaje a las estrellas — Abraham Cupeiro y Orquesta Sinfónica de Galicia"
-    },
-    "town": "A Coruña",
-    "venue": "Coliseum da Coruña",
-    "date": "2027-01-29",
-    "time": "21:00",
-    "category": "Concertos",
-    "audience": "all",
-    "modality": "presencial",
-    "price": 33,
-    "price_note": {
-      "gl": "Entradas entre 33 e 40 € máis posibles gastos de xestión.",
-      "es": "Entradas entre 33 y 40 € más posibles gastos de gestión."
-    },
-    "source_url": "https://www.visitcoruna.com/turismo/es/agenda/evento/abraham-cupeiro-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas/suceso/1453922981874?argIdioma=es",
-    "registration_url": "https://entradas.ataquilla.com/gl/ventaentradas/conciertos/85-coliseum/x3ama23e-abraham-cupeiro-26-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas",
-    "organizer": "Abraham Cupeiro e Orquestra Sinfónica de Galicia",
-    "verified": true,
-    "verified_on": "2026-12-21",
-    "description": {
-      "gl": "Viaxe musical polas mitoloxías de Grecia, Roma, Persia, India e o mundo celta. Abraham Cupeiro recupera instrumentos antigos nun concerto coa Orquestra Sinfónica de Galicia. Menores de 16 anos: acompañamento dunha persoa adulta responsable e autorización asinada.",
-      "es": "Viaje musical por las mitologías de Grecia, Roma, Persia, India y el mundo celta. Abraham Cupeiro recupera instrumentos antiguos en un concierto con la Orquesta Sinfónica de Galicia. Menores de 16 años: acompañamiento de una persona adulta responsable y autorización firmada."
-    },
-    "original_image_url": "https://www.visitcoruna.com/turismo/es/agenda/evento/abraham-cupeiro-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas/suceso/1453922981874?argIdioma=es",
-    "scope": "galicia_major",
-    "province": "A Coruña",
-    "price_type": "from",
-    "summary": {
-      "gl": "Concerto sinfónico que explora mitoloxías a través de instrumentos antigos.",
-      "es": "Concierto sinfónico que explora mitologías a través de instrumentos antiguos."
-    },
-    "additional_sources": [
-      "https://www.coruna.gal/informacionjuvenil/es/suceso/abraham-cupeiro-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas/suceso/1453922981874?argIdioma=es"
-    ],
-    "source_id": "coruna:1453922981874",
-    "id": "qf-a5c8848dd682fbe1c40db71e"
-  },
-  {
-    "title": {
-      "gl": "Kase.O — Camisa de Fuerza",
-      "es": "Kase.O — Camisa de Fuerza"
-    },
-    "date": "2027-01-16",
     "town": "A Coruña",
     "venue": "Coliseum",
-    "province": "A Coruña",
-    "scope": "galicia_major",
-    "category": "Concertos",
-    "audience": "all",
-    "modality": "presencial",
-    "verified": true,
-    "verified_on": "2026-12-21",
-    "price": 40,
-    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/kase-o-camisa-de-fuerza/suceso/1453920276696?argIdioma=es",
-    "summary": {
-      "gl": "Presentación en directo do seu álbum de rap Camisa de Fuerza.",
-      "es": "Presentación en directo de su álbum de rap Camisa de Fuerza."
-    },
-    "time": "21:00",
-    "organizer": "Promociones Musicales Get In",
-    "source_id": "coruna:1453920276696",
-    "price_type": "from",
-    "id": "qf-4b51c3e8777f27f9165a2e71"
-  },
-  {
-    "title": {
-      "gl": "Sergio Dalma — Ritorno a Via Dalma",
-      "es": "Sergio Dalma — Ritorno a Via Dalma"
-    },
-    "date": "2027-01-23",
-    "town": "A Coruña",
-    "venue": "Coliseum",
-    "province": "A Coruña",
-    "scope": "galicia_major",
-    "category": "Concertos",
-    "audience": "all",
-    "modality": "presencial",
-    "verified": true,
-    "verified_on": "2026-12-21",
-    "price": 45,
-    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/concierto-de-sergio-dalma-tour-ritorno-a-via-dalma/suceso/1453930285844?argIdioma=es",
-    "summary": {
-      "gl": "Xira de grandes éxitos da música italiana.",
-      "es": "Gira de grandes éxitos de la música italiana."
-    },
-    "time": "21:00",
-    "registration_url": "https://sergiodalma.es/tour-sergio-dalma/",
-    "source_id": "coruna:1453930285844",
-    "price_type": "from",
-    "price_note": {
-      "gl": "Máis gastos de xestión.",
-      "es": "Más gastos de gestión."
-    },
-    "id": "qf-5baec18d33e6f21def330eb6"
-  },
-  {
-    "title": {
-      "gl": "Scorpions — Love, Peace & Rock N Roll Tour",
-      "es": "Scorpions — Love, Peace & Rock N Roll Tour"
-    },
-    "date": "2027-05-02",
-    "town": "A Coruña",
-    "venue": "Coliseum",
-    "province": "A Coruña",
-    "scope": "galicia_major",
-    "category": "Concertos",
-    "audience": "all",
-    "modality": "presencial",
-    "verified": true,
-    "verified_on": "2026-12-21",
-    "price": null,
-    "source_url": "https://www.coruna.gal/cultura/gl/axenda/historico/detalle-asset/concerto-de-scorpions-love-peace-rock-n-roll-tour-2027/suceso/1453933326716?argIdioma=es",
-    "summary": {
-      "gl": "Concerto da xira internacional de rock de Scorpions.",
-      "es": "Concierto de la gira internacional de rock de Scorpions."
-    },
-    "time": "21:30",
-    "source_id": "coruna:1453933326716",
-    "id": "qf-301471185bc8219fbb713214"
-  },
-  {
-    "title": {
-      "gl": "Dani Martín — 25 P*T*S años",
-      "es": "Dani Martín — 25 P*T*S años"
-    },
-    "date": "2027-06-26",
-    "town": "A Coruña",
-    "venue": "Coliseum",
-    "province": "A Coruña",
-    "scope": "galicia_major",
+    "date": "2027-05-07",
+    "source_url": "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/concierto-de-ultraligera-lapsus-tour/suceso/1453936188056",
     "category": "Concertos",
     "audience": "unknown",
     "modality": "presencial",
+    "price": null,
     "verified": true,
     "verified_on": "2026-12-21",
-    "price": null,
-    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/dani-martin-gira-25-p-t-s-anos/suceso/1453934874403",
-    "summary": {
-      "gl": "Concerto de despedida da xira dos 25 anos de carreira.",
-      "es": "Concierto de despedida de la gira de los 25 años de carrera."
-    },
-    "time": "22:00",
-    "source_id": "coruna:1453934874403",
-    "id": "qf-5630d0b3553d6ea3910f98cf"
+    "source_id": "coruna:1453936188056",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "time": "21:00",
+    "id": "qf-99079200f40411f45d00cf7f"
   },
   {
     "title": {
-      "gl": "Take That — Dreamers European Tour",
-      "es": "Take That — Dreamers European Tour"
+      "gl": "CANO - Anais Tour 2027",
+      "es": "CANO - Anais Tour 2027"
     },
-    "date": "2027-07-15",
     "town": "A Coruña",
     "venue": "Coliseum",
-    "province": "A Coruña",
-    "scope": "galicia_major",
+    "date": "2027-05-29",
+    "source_url": "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/cano-anais-tour-2027/suceso/1453918375238",
     "category": "Concertos",
     "audience": "unknown",
     "modality": "presencial",
+    "price": null,
     "verified": true,
     "verified_on": "2026-12-21",
-    "price": null,
-    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/concierto-de-take-that-dreamers-european-tour-2027/suceso/1453936986110",
-    "summary": {
-      "gl": "Parada galega da xira europea de Take That.",
-      "es": "Parada gallega de la gira europea de Take That."
+    "source_id": "coruna:1453918375238",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "time": "21:00",
+    "id": "qf-94b24269fc2ddb4670f73a7a"
+  },
+  {
+    "title": {
+      "gl": "Concierto de DAVID BISBAL - TOUR ETERNOS ESPAÑA 2027",
+      "es": "Concierto de DAVID BISBAL - TOUR ETERNOS ESPAÑA 2027"
     },
-    "source_id": "coruna:1453936986110",
-    "id": "qf-36b3281dfee1bf76a0b04bbb"
+    "town": "A Coruña",
+    "venue": "Coliseum",
+    "date": "2027-06-04",
+    "source_url": "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/concierto-de-david-bisbal-tour-eternos-espana-2027/suceso/1453930493014",
+    "category": "Concertos",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_id": "coruna:1453930493014",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "time": "22:00",
+    "id": "qf-15dd04ee80619e8c21d0dac5"
+  },
+  {
+    "title": {
+      "gl": "Concierto de LUCHO RK - \"Sordo De Un Pie Tour\"",
+      "es": "Concierto de LUCHO RK - \"Sordo De Un Pie Tour\""
+    },
+    "town": "A Coruña",
+    "venue": "Coliseum",
+    "date": "2027-06-05",
+    "source_url": "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/concierto-de-lucho-rk-sordo-de-un-pie-tour/suceso/1453936946447",
+    "category": "Concertos",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_id": "coruna:1453936946447",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "id": "qf-aa5d6cf5b17ca159f5dc39cb"
   },
   {
     "title": {
@@ -7689,32 +8115,31 @@
   },
   {
     "title": {
-      "gl": "EMHU — Encuentro Mundial de Humorismo",
-      "es": "EMHU — Encuentro Mundial de Humorismo"
+      "gl": "Dani Martín — 25 P*T*S años",
+      "es": "Dani Martín — 25 P*T*S años"
     },
-    "date": "2027-04-22",
+    "date": "2027-06-26",
     "town": "A Coruña",
-    "venue": "Varios recintos",
+    "venue": "Coliseum",
     "province": "A Coruña",
     "scope": "galicia_major",
-    "category": "Teatro",
+    "category": "Concertos",
     "audience": "unknown",
     "modality": "presencial",
     "verified": true,
     "verified_on": "2026-12-21",
     "price": null,
-    "source_url": "https://emhu.es/programa/",
+    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/dani-martin-gira-25-p-t-s-anos/suceso/1453934874403",
     "summary": {
-      "gl": "Festival de humor con monólogos e espectáculos en distintos recintos.",
-      "es": "Festival de humor con monólogos y espectáculos en distintos recintos."
+      "gl": "Concerto de despedida da xira dos 25 anos de carreira.",
+      "es": "Concierto de despedida de la gira de los 25 años de carrera."
     },
-    "end_date": "2027-05-02",
-    "date_type": "range",
-    "schedule_note": {
-      "gl": "Consulta as datas de cada espectáculo e a dispoñibilidade no programa oficial.",
-      "es": "Consulta las fechas de cada espectáculo y la disponibilidad en el programa oficial."
-    },
-    "id": "qf-f9cfbeab417cc5b9448b9b42"
+    "time": "22:00",
+    "source_id": "coruna:1453934874403",
+    "id": "qf-5630d0b3553d6ea3910f98cf",
+    "additional_sources": [
+      "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/dani-martin-gira-25-p-t-s-anos/suceso/1453934874403"
+    ]
   },
   {
     "title": {
@@ -7757,31 +8182,50 @@
   },
   {
     "title": {
-      "gl": "Tadeo Jones y la Lámpara maravillosa — musical",
-      "es": "Tadeo Jones y la Lámpara maravillosa — musical"
+      "gl": "Take That — Dreamers European Tour",
+      "es": "Take That — Dreamers European Tour"
     },
-    "date": "2026-12-26",
-    "town": "Santiago de Compostela",
+    "date": "2027-07-15",
+    "town": "A Coruña",
+    "venue": "Coliseum",
     "province": "A Coruña",
-    "venue": "Teatro Compostela (antiguo Teatro La Salle)",
-    "time": "18:00",
     "scope": "galicia_major",
-    "category": "Teatro",
-    "audience": "family",
+    "category": "Concertos",
+    "audience": "unknown",
     "modality": "presencial",
-    "price": 22,
-    "price_type": "from",
     "verified": true,
     "verified_on": "2026-12-21",
-    "source_url": "https://www.cultura.gal/gl/evento/127557/13/156189",
-    "additional_sources": [
-      "https://entradas.ataquilla.com/es/ventaentradas/agenda"
-    ],
+    "price": null,
+    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/concierto-de-take-that-dreamers-european-tour-2027/suceso/1453936986110",
     "summary": {
-      "gl": "Musical familiar de aventuras inspirado en Tadeo Jones.",
-      "es": "Musical familiar de aventuras inspirado en Tadeo Jones."
+      "gl": "Parada galega da xira europea de Take That.",
+      "es": "Parada gallega de la gira europea de Take That."
     },
-    "source_id": "cultura:156189",
-    "id": "qf-f2004a61facba3495c02c6b9"
+    "source_id": "coruna:1453936986110",
+    "id": "qf-36b3281dfee1bf76a0b04bbb",
+    "additional_sources": [
+      "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/concierto-de-take-that-dreamers-european-tour-2027/suceso/1453936986110"
+    ]
+  },
+  {
+    "title": {
+      "gl": "SFDK - Gira 2027",
+      "es": "SFDK - Gira 2027"
+    },
+    "town": "A Coruña",
+    "venue": "Coliseum",
+    "date": "2027-10-02",
+    "source_url": "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/sfdk-gira-2027/suceso/1453936272887",
+    "category": "Concertos",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_id": "coruna:1453936272887",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "time": "21:00",
+    "id": "qf-42c531348937d6369b7e1d1f"
   }
 ]

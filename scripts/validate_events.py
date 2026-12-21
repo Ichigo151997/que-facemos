@@ -95,6 +95,7 @@ def validate(records):
         if e.get('scope')=='galicia_major' and e.get('province') not in {'Lugo','A Coruña','Ourense','Pontevedra'}: fail('missing Galician province')
         if 'summary' in e and (not isinstance(e['summary'],dict) or not all(isinstance(e['summary'].get(k),str) and e['summary'][k].strip() for k in ('gl','es'))): fail('invalid bilingual summary')
         if 'additional_sources' in e and (not isinstance(e['additional_sources'],list) or not all(safe_https(url) for url in e['additional_sources'])): fail('invalid additional source')
+        if 'audience_groups' in e and (not isinstance(e['audience_groups'],list) or not set(e['audience_groups'])<=AUDIENCES-{'all','unknown'}): fail('invalid additional audience groups')
         if e.get('audience') not in AUDIENCES: fail('invalid audience')
         if e.get('modality') not in MODALITIES: fail('invalid modality')
         for field in ('time','end_time'):
@@ -112,6 +113,9 @@ def validate(records):
         if uid:
             if uid in source_seen: fail('duplicate source identifier')
             source_seen.add(uid)
+        for alias in e.get('source_aliases',[]):
+            if not isinstance(alias,str) or not alias or alias in source_seen: fail('invalid or duplicate source alias')
+            else: source_seen.add(alias)
     return errors
 
 if __name__=='__main__':
