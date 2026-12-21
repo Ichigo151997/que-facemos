@@ -7188,5 +7188,26 @@
       "gl": "Data de inicio anunciada; horario, fin e data do exame por confirmar.",
       "es": "Fecha de inicio anunciada; horario, fin y fecha del examen por confirmar."
     }
+  },
+  {
+    "title": {
+      "gl": "Festival de Panxoliñas de Ribadeo",
+      "es": "Festival de Villancicos de Ribadeo"
+    },
+    "town": "Ribadeo",
+    "venue": "Igrexa parroquial de Santa María do Campo",
+    "date": "2026-12-22",
+    "time": "21:00",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "source_url": "https://www.ribadeo.gal/wp-content/uploads/PROGRAMA-NADAL-RIBADEO-2026.pdf#page=2",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "description": {
+      "gl": "Actuación da Coral Polifónica de Ribadeo e do Coro Sagrado Corazón.",
+      "es": "Actuación de la Coral Polifónica de Ribadeo y el Coro Sagrado Corazón."
+    }
   }
 ]
