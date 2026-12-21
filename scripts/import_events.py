@@ -5,8 +5,10 @@ No AI-generated events, no social login, no scraping forbidden paths.
 Sources with uncertain dates/locality stay in review; failed sources never erase records.
 """
 import argparse
+import hashlib
 import json
 import re
+from difflib import SequenceMatcher
 import time
 import urllib.request
 import urllib.robotparser
@@ -43,10 +45,10 @@ def write_json(path, data):
     tmp.replace(path)
 
 class Fetcher:
-    def __init__(self): self.robots={}; self.last={}
+    def __init__(self,timeout=25): self.robots={}; self.last={}; self.timeout=timeout
     def _request(self,url):
         if not safe_https(url): raise ValueError('HTTPS required')
-        with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':UA}),timeout=25) as r:
+        with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':UA}),timeout=self.timeout) as r:
             if not safe_https(r.geturl()): raise ValueError('non-HTTPS redirect')
             data=r.read(8_000_001)
             if len(data)>8_000_000: raise ValueError('response too large')
@@ -141,15 +143,19 @@ def parse_cultura(data,today):
             if not br: continue
             location=clean(br[0].tail or '')
             parts=location.rsplit(' - ',2)
-            if len(parts)!=3 or parts[-1]!='Lugo': continue
-            venue,town,_=parts
+            if len(parts)!=3 or parts[-1] not in {'Lugo','A Coruña','Ourense','Pontevedra'}: continue
+            venue,town,province=parts
+            if province!='Lugo' and not re.search(r'festival|xira|gira|musical|sinfoni|orquestra|orquesta|monologo', normalized(title)): continue
             shown=clean(info[0].text or '')
             m=re.fullmatch(r'(\d{1,2}) de ([a-záéíóúñ]+)(?:, (\d{1,2}:\d{2}))?',shown)
             pub=parsedate_to_datetime(item.findtext('pubDate')).astimezone(ZoneInfo('Europe/Madrid'))
             if not m or GL_MONTHS.get(m[2])!=pub.month or int(m[1])!=pub.day: raise ValueError('ambiguous date')
             if pub.date()<today: continue
             if not safe_https(link) or urlparse(link).hostname!='www.cultura.gal' or not title or not town or not venue: raise ValueError('missing source fields')
-            x=base(title,town,venue,pub.date(),link,'Talleres' if 'obradoiro' in normalized(title) else 'Cultura','all','presencial',today,organizer='Cultura de Galicia',source_id='cultura:'+link.rsplit('/',1)[-1])
+            if province!='Lugo':
+                review.append({'title':title,'url':link,'status':'pending_review','reason':'Potential Galician major event: verify national reach and organizer','town':town,'province':province,'date':pub.date().isoformat()})
+                continue
+            x=base(title,town,venue,pub.date(),link,'Talleres' if 'obradoiro' in normalized(title) else 'Cultura','unknown','presencial',today,source_id='cultura:'+link.rsplit('/',1)[-1])
             if m[3]:
                 h=''.join(m[3].split()).zfill(5)
                 if h!=pub.strftime('%H:%M'): raise ValueError('date/time disagreement')
@@ -159,6 +165,65 @@ def parse_cultura(data,today):
         except (ValueError,TypeError,IndexError) as e:
             review.append({'title':title,'url':link,'status':'pending_review','reason':str(e)})
     return events,review
+
+CORUNA='https://www.coruna.gal'
+def parse_coruna_major(data,today):
+    # The municipal concert listing has schema.org dates, venue and municipality.
+    # Only large-venue concerts with explicit tour or major-concert signals qualify.
+    doc=parse_html(data)
+    cards=doc.xpath('//li[contains(concat(" ",normalize-space(@class)," ")," listadoEvento ")]')
+    if not cards: raise ValueError('municipal concert listing format not recognized')
+    events=[];review=[]
+    for card in cards:
+        names=card.xpath('.//h1[@property="name"]/a')
+        if not names: continue
+        name=clean(names[0].text_content()); url=urljoin(CORUNA,names[0].get('href',''))
+        uid=re.search(r'/suceso/(\d+)$',urlparse(url).path)
+        towns=card.xpath('.//*[@property="addressLocality"]/text()')
+        venues=card.xpath('.//*[@property="location"]//*[@property="name"]/text()')
+        starts=card.xpath('.//*[@property="startDate"]/@content')
+        ends=card.xpath('.//*[@property="endDate"]/@content')
+        if not uid or urlparse(url).hostname!='www.coruna.gal' or not towns or not venues or not starts: continue
+        if normalized(towns[0])!='a coruna' or normalized(venues[0])!='coliseum': continue
+        title=normalized(name)
+        if re.search(r'aplaz|cancel|suspend|adiad', title):
+            review.append({'title':name,'url':url,'status':'pending_review','reason':'Cancellation or postponement notice; verify replacement date'})
+            continue
+        try:
+            day=date.fromisoformat(starts[0][:10])
+            if day<today: continue
+            if ends and ends[0][:10]!=starts[0][:10]:
+                raise ValueError('multiple days; confirm individual sessions')
+            if not re.search(r'\b(concerto|concierto|tour|gira|xira|mythos|kase)\b',title):
+                review.append({'title':name,'url':url,'status':'pending_review','reason':'Coliseum concert; verify national scope'})
+                continue
+            event=base(name,'A Coruña','Coliseum',day,url,'Concertos','unknown','presencial',today,source_id='coruna:'+uid[1],province='A Coruña',scope='galicia_major')
+            hours=card.xpath('.//section[contains(@class,"horario")]//*[@property="duration"]/p[1]//text()')
+            match=re.search(r'(?<!\d)([01]?\d|2[0-3])[.:]([0-5]\d)\s*h',clean(' '.join(hours)))
+            if match: event['time']=f'{int(match[1]):02}:{match[2]}'
+            events.append(event)
+        except ValueError as ex: review.append({'title':name,'url':url,'status':'pending_review','reason':str(ex)})
+    return events,review
+
+def verify_coruna_major(event,data):
+    doc=parse_html(data)
+    dates=doc.xpath('//*[@property="startDate"]/@content')
+    venue=doc.xpath('//*[@property="location"]//*[@property="name"]/text()')
+    town=doc.xpath('//*[@property="addressLocality"]/text()')
+    titles=doc.xpath('//h1[@property="name"]')
+    if not dates or dates[0][:10]!=event['date'] or not venue or normalized(venue[0])!='coliseum' or not town or normalized(town[0])!='a coruna' or not titles:
+        raise ValueError('detail date/location/title disagrees with listing')
+    name=clean(titles[0].text_content()); title=normalized(name)
+    if re.search(r'aplaz|cancel|suspend|adiad',title): raise ValueError('event postponed or cancelled')
+    # Require detail start time to agree if it is provided on the listing.
+    hours=doc.xpath('//*[@property="duration"]/p[1]//text()')
+    match=re.search(r'(?<!\d)([01]?\d|2[0-3])[.:]([0-5]\d)\s*h',clean(' '.join(hours)))
+    if match:
+        hour=f'{int(match[1]):02}:{match[2]}'
+        if event.get('time') and event['time']!=hour: raise ValueError('detail time differs')
+        event['time']=hour
+    elif event.get('time'): raise ValueError('detail time missing')
+    return event
 
 def parse_uned_listing(data,today):
     doc=parse_html(data)
@@ -257,7 +322,28 @@ def enrich_uned(e,data):
         raise ValueError('public registration link not found; access not confirmed')
     return e
 
-def merge(existing,incoming):
+def title_variants(e):
+    title=e.get('title','')
+    values=title.values() if isinstance(title,dict) else [title]
+    stop={'concerto','concierto','obradoiro','taller','exposicion','mostra','curso','de','do','da','del','la','el','e','y','en'}
+    return {tuple(word for word in re.findall(r'\w+',normalized(v)) if word not in stop) for v in values if isinstance(v,str) and v}
+
+def duplicate_match(existing,incoming):
+    candidates=[]
+    for index,old in enumerate(existing):
+        if normalized(old.get('town',''))!=normalized(incoming.get('town','')) or old.get('date')!=incoming.get('date'):
+            continue
+        if old.get('time') and incoming.get('time') and old['time']!=incoming['time']: continue
+        if old.get('venue') and incoming.get('venue') and normalized(old['venue'])!=normalized(incoming['venue']): continue
+        a,b=title_variants(old),title_variants(incoming)
+        if any(x and x==y for x in a for y in b):
+            candidates.append((index,True))
+        elif any(len(x)>=2 and len(y)>=2 and SequenceMatcher(None,' '.join(x),' '.join(y)).ratio()>=.88 for x in a for y in b):
+            candidates.append((index,False))
+    if len(candidates)==1 and candidates[0][1]: return candidates[0][0],False
+    return None,bool(candidates)
+
+def merge(existing,incoming,review=None,metrics=None):
     # Prefer individually verified manual records; update automatically managed sources.
     out=list(existing); ids={e.get('source_id'):i for i,e in enumerate(out) if e.get('source_id')}
     keys={event_key(e):i for i,e in enumerate(out)}
@@ -267,11 +353,32 @@ def merge(existing,incoming):
         idx=ids.get(e['source_id']) if e.get('source_id') else None
         if idx is None: idx=urlkeys.get((e.get('source_url'),e.get('date')))
         if idx is None: idx=keys.get(event_key(e))
+        ambiguous=False
+        if idx is None: idx,ambiguous=duplicate_match(out,e)
+        if ambiguous and review is not None:
+            review.append({'title':e['title'],'url':e['source_url'],'status':'pending_review','reason':'Possible duplicate; manual confirmation required','date':e['date']})
+            if metrics is not None: metrics['possible_duplicates']+=1
+            continue
+        if idx is not None:
+            if metrics is not None: metrics['matched_existing']+=1
+            if out[idx].get('source_url')!=e.get('source_url'):
+                old=out[idx]; urls=list(dict.fromkeys([*old.get('additional_sources',[]),e['source_url']]))
+                if urls!=old.get('additional_sources',[]):
+                    out[idx]={**old,'additional_sources':urls};updated+=1
         if idx is None:
+            e=dict(e)
+            if not e.get('id'):
+                stable=[e['source_url'],e['date'],e.get('time',''),e['title'].get('es','') if isinstance(e['title'],dict) else e['title']]
+                e['id']='qf-'+hashlib.sha256(json.dumps(stable,ensure_ascii=False).encode()).hexdigest()[:24]
             out.append(e); idx=len(out)-1; added+=1
         elif out[idx].get('source_id') and out[idx].get('source_id')==e.get('source_id'):
             # Preserve optional data if the public detail did not include it today.
             old=out[idx]; new={**old,**{k:v for k,v in e.items() if v is not None}}
+            if e.get('audience')=='unknown' and old.get('audience') not in (None,'unknown'): new['audience']=old['audience']
+            if old.get('id'): new['id']=old['id']
+            if old.get('scope')=='galicia_major':
+                new['source_url']=old['source_url']
+                if old.get('summary'): new['title']=old['title']
             if (new.get('date'),new.get('end_date'))!=(old.get('date'),old.get('end_date')):
                 for field in ('sessions','schedule_note'):
                     if field not in e: new.pop(field,None)
@@ -319,6 +426,19 @@ def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=Non
                     if not event.get('image_url'):
                         try: enrich_cultura_image(event,fetch(event['source_url']))
                         except Exception: pass  # lack of a photo must not unpublish a verified event
+            elif source['type']=='coruna_major':
+                events=[];review=[];seen=set()
+                for page in range(1,5):
+                    url=source['url']+('&argPag='+str(page) if page>1 else '')
+                    try: found,pending=parse_coruna_major(fetch(url),today);review.extend(pending)
+                    except Exception as ex:
+                        review.append({'url':url,'status':'pending_review','reason':str(ex)[:250]});continue
+                    for event in found:
+                        if event['source_id'] in seen: continue
+                        seen.add(event['source_id'])
+                        try: events.append(verify_coruna_major(event,fetch(event['source_url'])))
+                        except Exception as ex: review.append({'title':event['title']['es'],'url':event['source_url'],'status':'pending_review','reason':str(ex)[:250]})
+                if not events and review: raise ValueError('no detail-verified Coruña concerts; review required')
             elif source['type']=='uned_index':
                 roots=[source['url'],UNED+'/indice/idcentro/41']
                 first=fetch(roots[0]); doc=parse_html(first)
@@ -350,9 +470,11 @@ def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=Non
             info['review_examples']=review[:5]
         except Exception as ex: info['error']=str(ex)[:250]
         report['results'].append(info);print(json.dumps(info,ensure_ascii=False))
-    result,added,updated=merge(existing,incoming)
+    metrics={'matched_existing':0,'possible_duplicates':0}
+    incoming=[e for e in incoming if (e.get('end_date') or e['date'])>=today.isoformat()]
+    result,added,updated=merge(existing,incoming,review=queue,metrics=metrics)
     errors=validate(result)
-    report.update(added=added,updated=updated,total=len(result),validation_errors=errors)
+    report.update(added=added,updated=updated,total=len(result),active=sum((e.get('end_date') or e['date'])>=today.isoformat() for e in result),archived=sum((e.get('end_date') or e['date'])<today.isoformat() for e in result),**metrics,validation_errors=errors)
     if not dry_run:
         write_json(REPORT,report)
         old_review=json.loads(REVIEW.read_text(encoding='utf-8')) if REVIEW.exists() else []

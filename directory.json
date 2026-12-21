@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-20",
+  "updated_on": "2026-12-21",
   "description": {
     "gl": "Fontes para descubrir actividades. As ligazóns de directorio e redes son candidatas, non eventos confirmados.",
     "es": "Fuentes para descubrir actividades. Los enlaces de directorio y redes son candidatos, no eventos confirmados."
@@ -2191,6 +2191,83 @@
         "Verbenas"
       ],
       "channel": "secondary",
+      "status": "manual_review"
+    },
+    {
+      "name": "Concello da Coruña — axenda de concertos",
+      "url": "https://www.coruna.gal/cultura/es/agenda/proximos-eventos?argIdioma=es&categoriaID=1416881828804",
+      "kind": "public",
+      "area": "A Coruña",
+      "topics": [
+        "Grandes eventos"
+      ],
+      "channel": "official",
+      "status": "import_tested"
+    },
+    {
+      "name": "O Son do Camiño — web oficial",
+      "url": "https://osondocamino.es/",
+      "kind": "private",
+      "area": "Santiago de Compostela",
+      "topics": [
+        "Festivais"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "EMHU — programa oficial",
+      "url": "https://emhu.es/programa/",
+      "kind": "private",
+      "area": "A Coruña",
+      "topics": [
+        "Humor"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Resurrection Fest — web oficial",
+      "url": "https://www.resurrectionfest.es/",
+      "kind": "private",
+      "area": "Viveiro",
+      "topics": [
+        "Festivais"
+      ],
+      "channel": "official",
+      "status": "manual_review"
+    },
+    {
+      "name": "Ticketmaster — Vigo",
+      "url": "https://www.ticketmaster.es/discover/vigo",
+      "kind": "private",
+      "area": "Vigo",
+      "topics": [
+        "Concertos"
+      ],
+      "channel": "ticket",
+      "status": "manual_review"
+    },
+    {
+      "name": "El Progreso — axenda",
+      "url": "https://www.elprogreso.es/agenda/",
+      "kind": "directory",
+      "area": "Lugo",
+      "topics": [
+        "Axenda"
+      ],
+      "channel": "media",
+      "status": "manual_review"
+    },
+    {
+      "name": "La Voz de Galicia — Lugo",
+      "url": "https://www.lavozdegalicia.es/lugo/",
+      "kind": "directory",
+      "area": "Lugo",
+      "topics": [
+        "Axenda"
+      ],
+      "channel": "media",
       "status": "manual_review"
     }
   ]

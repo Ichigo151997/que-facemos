@@ -33,6 +33,24 @@ def main():
             if route.request.url==fail_url: route.abort()
             else: route.fulfill(status=200,content_type='image/webp',body=(ROOT/'dist/images/activities/craft.webp').read_bytes())
         page.route('https://www.cultura.gal/**',route_image)
+        # Auth and proposal UI contract test: avoid sending email or storing fake production rows.
+        mock_supabase = '''
+        window.qfMock={calls:[]};
+        window.supabase={createClient:()=>({
+          auth:{
+            onAuthStateChange:fn=>{window.qfMock.auth=fn;fn('INITIAL_SESSION',null)},
+            resetPasswordForEmail:async(email,options)=>{window.qfMock.calls.push({method:'reset',email,options});return {error:null}},
+            updateUser:async(data)=>{window.qfMock.calls.push({method:'update',data});return {error:null}},
+            signUp:async()=>({data:{session:null},error:null}),
+            signInWithPassword:async()=>({data:{session:null},error:null}),
+          },
+          from:name=>({
+            insert:async(row)=>{window.qfMock.calls.push({method:'insert',name,row});return {error:null}},
+            select:()=>({eq:async()=>({data:[],error:null})})
+          })
+        })};
+        '''
+        page.route('https://cdn.jsdelivr.net/npm/@supabase/**',lambda route:route.fulfill(content_type='application/javascript',body=mock_supabase))
         page.clock.install(time=datetime(2026,12,17,12,0))
         page.goto(url,wait_until='networkidle')
         page.wait_for_selector('#homeView .home-stat')
@@ -40,6 +58,18 @@ def main():
         assert page.locator('#viewNav button').all_inner_texts()[:3]==['Inicio','Para ti','Explorar']
         page.get_by_role('button',name='Para ti',exact=True).click()
         assert page.locator('#favoritesToggle').is_visible()
+        assert page.locator('.personal-group').count()>=3
+        assert page.locator('.personal-group[data-category=Cursos] article').count()<=3
+        page.locator('[data-personal-age=senior]').click()
+        assert page.evaluate("matchesAudience({audience:'all'},'senior') && !matchesAudience({audience:'kids'},'senior') && !matchesAudience({audience:'adult'},'all') && matchesAudience({audience:'adult'},'')")
+        page.locator('[data-personal-age=senior]').click()
+        page.locator('#homeHighlights .favorite-button').first.click()
+        page.locator('#favoritesToggle').click()
+        assert page.locator('#favoritesList .favorite-entry').count()==1
+        page.locator('#favoritesList button').first.click()
+        assert page.locator('#favoritesList .favorite-entry').count()==0
+        print('Personalized groups, age separation and guest favorites: PASS',flush=True)
+
         page.get_by_role('button',name='Explorar',exact=True).click()
         page.get_by_role('button',name='Calendario',exact=True).click()
         assert page.locator('#calendarView').is_visible()
@@ -66,6 +96,13 @@ def main():
         assert 'Cultura de Galicia · Xunta de Galicia' in credits,f'Expected Xunta credit absent; actual credits: {credits!r}'
         assert page.locator('#items .card-photo img[src="'+fail_url+'"]').count()==0
         assert page.locator('#items a.original-link').count()>=2
+        page.locator('#items .card-photo.original button').first.click()
+        poster=page.locator('dialog[open]')
+        assert poster.is_visible()
+        poster.get_by_role('button',name='Zoom +').click()
+        assert poster.get_by_role('button',name='Zoom −').is_visible()
+        poster.get_by_role('button',name='Pechar ×').click()
+        assert not poster.count()
         print('Original image priority and automatic fallback: PASS',flush=True)
         assert page.locator('#items .card-photo img').first.get_attribute('decoding')=='async'
         print(f'Activity photos: {all_cards} cards, {len(thumbs)} distinct topics, every image decoded',flush=True)
@@ -112,11 +149,28 @@ def main():
         page.get_by_role('button',name='Mi cuenta',exact=False).click()
         assert page.locator('#accountForm').is_visible()
         assert page.locator('#registerButton').is_visible()
+        page.locator('#accountEmail').fill('qa@example.invalid')
+        page.locator('#recoverButton').click()
+        assert page.evaluate("qfMock.calls.some(x=>x.method==='reset' && x.email==='qa@example.invalid')")
         page.locator('#closeAccount').click()
+        page.evaluate("qfMock.auth('PASSWORD_RECOVERY',{user:{id:'qa'}})")
+        page.wait_for_selector('#updatePassword',state='visible')
+        page.locator('#accountPassword').fill('test-password-123')
+        page.locator('#updatePassword').click()
+        assert page.evaluate("qfMock.calls.some(x=>x.method==='update')")
+        page.locator('#closeAccount').click()
+        page.get_by_role('button',name='Publicar actividad',exact=True).click()
+        for name,value in [('submitName','Prueba local'),('submitOrganizer','QA'),('submitTown','Lugo'),('submitDate','2027-01-21'),('submitUrl','https://example.invalid/'),('submitContact','qa@example.invalid')]:
+            page.locator('#'+name).fill(value)
+        page.locator('#submitButton').click()
+        assert page.evaluate("qfMock.calls.some(x=>x.method==='insert' && x.name==='activity_submissions')")
+        print('Mocked recovery request, password update and private submission: PASS',flush=True)
+
         assert not errors,errors
         print('Desktop: search, municipality, modality, calendar day/month, language persistence, source directory PASS',flush=True)
         mobile=b.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,device_scale_factor=1,timezone_id='Europe/Madrid')
         mobile.route('https://www.cultura.gal/**',route_image)
+        mobile.route('https://cdn.jsdelivr.net/npm/@supabase/**',lambda route:route.fulfill(content_type='application/javascript',body=mock_supabase))
         mobile.clock.install(time=datetime(2026,12,17,12,0));mobile.goto(url,wait_until='networkidle');mobile.wait_for_selector('#homeView .home-stat');mobile.get_by_role('button',name='Explorar',exact=True).click();mobile.get_by_role('button',name='Calendario',exact=True).click();mobile.wait_for_selector('.card')
         assert mobile.evaluate('document.documentElement.scrollWidth===document.documentElement.clientWidth')
         if os.getenv('SMOKE_SCREENSHOTS'):mobile.screenshot(path='/tmp/qf-mobile.png',full_page=False)

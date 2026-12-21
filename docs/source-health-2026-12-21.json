@@ -1,0 +1,1964 @@
+{
+  "checked_at": "2026-12-21T12:11:51.122922+01:00",
+  "results": [
+    {
+      "name": "Cultura de Galicia — RSS axenda",
+      "url": "https://www.cultura.gal/gl/rssaxenda",
+      "configured_status": "validated",
+      "status": "reachable_not_import_verified",
+      "bytes": 60963
+    },
+    {
+      "name": "UNED — índice oficial de actividades",
+      "url": "https://extension.uned.es/indice",
+      "configured_status": "validated",
+      "status": "reachable_not_import_verified",
+      "bytes": 455869,
+      "feed_hints": [
+        "https://extension.uned.es/ajax/ops.php?app=exportacion&op=accion&clase=News&funcion=RSS&var1=5"
+      ]
+    },
+    {
+      "name": "Viva Lugo — axenda cultural e ocio",
+      "url": "https://vivalugo.es/agenda/",
+      "configured_status": "official_site_reviewed",
+      "status": "reachable_not_import_verified",
+      "bytes": 1487658,
+      "feed_hints": []
+    },
+    {
+      "name": "Auditorio Gustavo Freire — axenda de espectáculos",
+      "url": "https://www.elespanol.com/quincemil/servicios/agenda/lugar/auditorio-municipal-gustavo-freire/22962",
+      "configured_status": "listing_identified",
+      "status": "reachable_not_import_verified",
+      "bytes": 426089,
+      "feed_hints": [
+        "https://www.elespanol.com/quincemil/feed"
+      ]
+    },
+    {
+      "name": "Auditorio Fuxan os Ventos — cartelera Ataquilla",
+      "url": "https://entradas.ataquilla.com/es/ventaentradas/recintos/827-auditorio-fuxan-os-ventos",
+      "configured_status": "official_ticket_listing_identified",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Axenda cultural municipal Lugo — concertos, teatro e humor",
+      "url": "https://concellodelugo.gal/gl/turismo/axenda-en-curso",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 56551,
+      "feed_hints": []
+    },
+    {
+      "name": "Auditorio Municipal Gustavo Freire — programación de espectáculos",
+      "url": "https://www.lugo.gal/",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 22497,
+      "feed_hints": []
+    },
+    {
+      "name": "Cántigas e Frores — cursos e obradoiros tradicionais",
+      "url": "https://www.cantigasefrores.gal/",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 92385,
+      "feed_hints": [
+        "https://cantigasefrores.gal/feed/",
+        "https://cantigasefrores.gal/comments/feed/"
+      ]
+    },
+    {
+      "name": "Tradescola — baile, canto, pandeireta, pandeiro e construción tradicional",
+      "url": "https://tradescola.agg.gal/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 691745,
+      "feed_hints": [
+        "/rss"
+      ]
+    },
+    {
+      "name": "Biblioteca Pública de Lugo — axenda oficial",
+      "url": "https://bibliotecas.xunta.gal/gl/lugo/axenda",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 91295,
+      "feed_hints": []
+    },
+    {
+      "name": "O Vello Cárcere — programación oficial",
+      "url": "https://ovellocarceredelugo.gal/programacion-especial-nadal-26-27/",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 102511,
+      "feed_hints": [
+        "https://ovellocarceredelugo.gal/feed/",
+        "https://ovellocarceredelugo.gal/comments/feed/",
+        "https://ovellocarceredelugo.gal/programacion-especial-nadal-26-27/feed/"
+      ]
+    },
+    {
+      "name": "Axenda Cultura Galicia",
+      "url": "https://www.cultura.gal/gl/rssaxenda",
+      "configured_status": "pending_feed_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 60963
+    },
+    {
+      "name": "Axenda Cultura Galicia - API pública documentada",
+      "url": null,
+      "configured_status": "documented_pending_integration",
+      "status": "manual_review"
+    },
+    {
+      "name": "Axenda Cultura Galicia - web oficial",
+      "url": "https://www.cultura.gal/gl/axenda",
+      "configured_status": "official_page_verified",
+      "status": "reachable_not_import_verified",
+      "bytes": 185478,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de Lugo - Axenda sociocultural",
+      "url": "https://concellodelugo.gal/gl/turismo/axenda-en-curso",
+      "configured_status": "official_page_verified",
+      "status": "reachable_not_import_verified",
+      "bytes": 56551,
+      "feed_hints": []
+    },
+    {
+      "name": "Registro municipal de asociaciones de Lugo",
+      "url": "https://concellodelugo.gal/es/actuaciones/registro-municipal-de-asociaciones",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 56507,
+      "feed_hints": []
+    },
+    {
+      "name": "Programa centros de convivencia Lugo",
+      "url": "https://concellodelugo.gal/gl/actuacions/programa-de-animacion-sociocultural",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 75867,
+      "feed_hints": []
+    },
+    {
+      "name": "Federación vecinal Lucus Augusti - directorio por investigar",
+      "url": "https://terrachaxa.com/es/news/la-federacion-de-asociaciones-vecinales-lucus-augusti-suma-siete-nuevas-entidades/125954/",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 50852,
+      "feed_hints": []
+    },
+    {
+      "name": "Sociedade Micolóxica Lucus",
+      "url": "https://www.smlucus.org",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 14525,
+      "feed_hints": []
+    },
+    {
+      "name": "Sociedad Filarmónica de Lugo",
+      "url": "https://www.filarmonicadelugo.com",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 112984,
+      "feed_hints": [
+        "https://filarmonicadelugo.com/feed/",
+        "https://filarmonicadelugo.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Grupo Fotocinematográfico Fonmiñá",
+      "url": "https://www.fonmiña.es",
+      "configured_status": "candidate_pending_validation",
+      "status": "error",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "Centro Social Madia Leva",
+      "url": "https://observatoriosaudepublica.sergas.gal/es/atopa-saude/centro-social-madia-leva",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 56434,
+      "feed_hints": []
+    },
+    {
+      "name": "O Vello Cárcere Lugo",
+      "url": "https://www.ovellocarceredelugo.gal",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 91535,
+      "feed_hints": [
+        "https://ovellocarceredelugo.gal/feed/",
+        "https://ovellocarceredelugo.gal/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Lugo — Xuventude",
+      "url": "https://concellodelugo.gal/gl/general-temas/xuventude",
+      "configured_status": "listing_access_verified_adapter_pending",
+      "status": "reachable_not_import_verified",
+      "bytes": 549977,
+      "feed_hints": [
+        "https://concellodelugo.gal/gl/taxonomy/term/142/all/feed"
+      ]
+    },
+    {
+      "name": "FADAS Lugo — Instagram",
+      "url": "https://www.instagram.com/fadaslugo/",
+      "configured_status": "candidate_pending_validation",
+      "status": "manual_review"
+    },
+    {
+      "name": "Asociación Ludus Gallaeciae — Instagram",
+      "url": "https://www.instagram.com/ludusgallaeciae/",
+      "configured_status": "candidate_pending_validation",
+      "status": "manual_review"
+    },
+    {
+      "name": "Bico de Leite — Instagram",
+      "url": "https://www.instagram.com/bicodeleite/",
+      "configured_status": "candidate_pending_validation",
+      "status": "manual_review"
+    },
+    {
+      "name": "GDR Comarca de Lugo — Instagram",
+      "url": "https://www.instagram.com/gdrcomarcadelugo/",
+      "configured_status": "candidate_pending_validation",
+      "status": "manual_review"
+    },
+    {
+      "name": "Asociaciones sociales Concello de Lugo",
+      "url": "https://concellodelugo.gal/es/general-temas/asociaciones-sociales",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 161972,
+      "feed_hints": [
+        "https://concellodelugo.gal/es/taxonomy/term/548/all/feed"
+      ]
+    },
+    {
+      "name": "Asociaciones culturales Lugo — directorio",
+      "url": "https://www.paxinasgalegas.es/grupos-y-asociaciones-culturales-lugo-2324ep_122ay.html",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 120047,
+      "feed_hints": []
+    },
+    {
+      "name": "UNED — actividades de extensión universitaria (todos los centros)",
+      "url": "https://extension.uned.es/",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 454870,
+      "feed_hints": [
+        "https://extension.uned.es/ajax/ops.php?app=exportacion&op=accion&clase=News&funcion=RSS&var1=5"
+      ]
+    },
+    {
+      "name": "UNED Lugo — centro asociado",
+      "url": "https://www.unedlugo.es/",
+      "configured_status": "candidate_pending_validation",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Vida Láctea / Lug Open Factory — actividades",
+      "url": "https://www.lugopenfactory.com/es/home/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 122648,
+      "feed_hints": [
+        "https://www.lugopenfactory.com/es/feed/",
+        "https://www.lugopenfactory.com/es/comments/feed/"
+      ]
+    },
+    {
+      "name": "A Volta do Agro",
+      "url": "https://www.instagram.com/avoltadoagro/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "manual_review"
+    },
+    {
+      "name": "Oxeito – Escola do Tradi",
+      "url": "https://oxeito.es/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 104767,
+      "feed_hints": []
+    },
+    {
+      "name": "Asociación Cultural Chaíño",
+      "url": "https://lugoxa.com/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 102317,
+      "feed_hints": []
+    },
+    {
+      "name": "COGAMI Lugo",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "ASPNAIS",
+      "url": "https://aspnais.org/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 159350,
+      "feed_hints": [
+        "https://aspnais.org/feed/",
+        "https://aspnais.org/comments/feed/"
+      ]
+    },
+    {
+      "name": "ASPACE Lugo",
+      "url": "https://aspacegalicia.org/aspace-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 120166,
+      "feed_hints": [
+        "https://aspacegalicia.org/feed/",
+        "https://aspacegalicia.org/comments/feed/",
+        "https://aspacegalicia.org/aspace-lugo/feed/"
+      ]
+    },
+    {
+      "name": "Down Lugo",
+      "url": "https://somosinclusion.gal/down-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "RAIOLAS",
+      "url": "https://www.raiolas.org/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 153733,
+      "feed_hints": [
+        "https://raiolas.org/feed/",
+        "https://raiolas.org/comments/feed/"
+      ]
+    },
+    {
+      "name": "ALUME",
+      "url": "https://alume.org/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 490519,
+      "feed_hints": [
+        "https://alume.org/feed/",
+        "https://alume.org/comments/feed/"
+      ]
+    },
+    {
+      "name": "AGORA",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "A Mariña-Cogami",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "Auxilia Monforte",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "ACADAR",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "ALUCEM",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "ALCER Lugo",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "AGADHEMO Lugo",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "AGFQ",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "ASOTRAME",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "AGL",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "Asociación Barrio de Paradai",
+      "url": "https://www.instagram.com/asociacionbarriodeparadai/",
+      "configured_status": "candidate_pending_event_validation",
+      "status": "manual_review"
+    },
+    {
+      "name": "Deputación de Lugo — axenda cultural provincial",
+      "url": "https://cultura.deputacionlugo.gal/",
+      "configured_status": "official_page_verified",
+      "status": "reachable_not_import_verified",
+      "bytes": 64973,
+      "feed_hints": []
+    },
+    {
+      "name": "Ribeira Sacra — calendario estacional de eventos",
+      "url": "https://turismo.ribeirasacra.org/es/noticias/eventos-otono-ribeira-sacra-2025",
+      "configured_status": "official_page_verified",
+      "status": "reachable_not_import_verified",
+      "bytes": 125921,
+      "feed_hints": []
+    },
+    {
+      "name": "Lugo Cultural — programación universitaria USC",
+      "url": "https://cultura.deputacionlugo.gal/es/node/83829",
+      "configured_status": "official_program_identified",
+      "status": "reachable_not_import_verified",
+      "bytes": 53937,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello da Coruña — axenda de concertos",
+      "url": "https://www.coruna.gal/cultura/es/agenda/proximos-eventos?argIdioma=es&categoriaID=1416881828804",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 97724,
+      "feed_hints": []
+    },
+    {
+      "name": "O Son do Camiño — web oficial",
+      "url": "https://osondocamino.es/",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 27346,
+      "feed_hints": []
+    },
+    {
+      "name": "EMHU — programa oficial",
+      "url": "https://emhu.es/programa/",
+      "configured_status": "candidate_pending_validation",
+      "status": "error",
+      "error": "robots.txt disallows URL"
+    },
+    {
+      "name": "Resurrection Fest — web oficial",
+      "url": "https://www.resurrectionfest.es/",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 294824,
+      "feed_hints": [
+        "https://www.resurrectionfest.es/feed/",
+        "https://www.resurrectionfest.es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Ticketmaster — Vigo",
+      "url": "https://www.ticketmaster.es/discover/vigo",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 700209,
+      "feed_hints": []
+    },
+    {
+      "name": "El Progreso — axenda",
+      "url": "https://www.elprogreso.es/agenda/",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 503471,
+      "feed_hints": [
+        "https://www.elprogreso.es/rss/"
+      ]
+    },
+    {
+      "name": "La Voz de Galicia — Lugo",
+      "url": "https://www.lavozdegalicia.es/lugo/",
+      "configured_status": "candidate_pending_validation",
+      "status": "reachable_not_import_verified",
+      "bytes": 238450,
+      "feed_hints": []
+    },
+    {
+      "name": "Xuventude Lugo",
+      "url": "https://concellodelugo.gal/gl/general-temas/xuventude",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 549977,
+      "feed_hints": [
+        "https://concellodelugo.gal/gl/taxonomy/term/142/all/feed"
+      ]
+    },
+    {
+      "name": "Vida Láctea / Lug Open Factory",
+      "url": "https://www.lugopenfactory.com/es/home/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 122648,
+      "feed_hints": [
+        "https://www.lugopenfactory.com/es/feed/",
+        "https://www.lugopenfactory.com/es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Escola Rural de Tempo Libre (ERTL)",
+      "url": "https://www.lugopenfactory.com/es/school/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 191712,
+      "feed_hints": [
+        "https://www.lugopenfactory.com/es/feed/",
+        "https://www.lugopenfactory.com/es/comments/feed/"
+      ]
+    },
+    {
+      "name": "UNED — extensión universitaria",
+      "url": "https://extension.uned.es/indice",
+      "configured_status": "import_tested",
+      "status": "reachable_not_import_verified",
+      "bytes": 455869,
+      "feed_hints": [
+        "https://extension.uned.es/ajax/ops.php?app=exportacion&op=accion&clase=News&funcion=RSS&var1=5"
+      ]
+    },
+    {
+      "name": "UNED Lugo e aulas",
+      "url": "https://extension.uned.es/indice/idcentro/41",
+      "configured_status": "import_tested",
+      "status": "reachable_not_import_verified",
+      "bytes": 438912,
+      "feed_hints": [
+        "https://extension.uned.es/ajax/ops.php?app=exportacion&op=accion&clase=News&funcion=RSS&var1=5"
+      ]
+    },
+    {
+      "name": "Cultura de Galicia",
+      "url": "https://www.cultura.gal/gl/axenda",
+      "configured_status": "import_tested",
+      "status": "reachable_not_import_verified",
+      "bytes": 185478,
+      "feed_hints": []
+    },
+    {
+      "name": "Turismo Lugo — Nadal 2026",
+      "url": "https://mapas.lugo.gal/es/navidad-2026",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 99594,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de Monforte — cultura",
+      "url": "https://www.monfortedelemos.es/es/cultura/actualidad",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 71681,
+      "feed_hints": [
+        "https://www.monfortedelemos.es/es/taxonomy/term/185/feed"
+      ]
+    },
+    {
+      "name": "Concello de Lugo — axenda",
+      "url": "https://concellodelugo.gal/gl/turismo/axenda-en-curso",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 56551,
+      "feed_hints": []
+    },
+    {
+      "name": "O Vello Cárcere",
+      "url": "https://www.ovellocarceredelugo.gal",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 91535,
+      "feed_hints": [
+        "https://ovellocarceredelugo.gal/feed/",
+        "https://ovellocarceredelugo.gal/comments/feed/"
+      ]
+    },
+    {
+      "name": "Biblioteca Pública de Lugo",
+      "url": "https://bibliotecas.xunta.gal/lugo/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 199375,
+      "feed_hints": []
+    },
+    {
+      "name": "USC Campus Terra",
+      "url": "https://www.usc.gal/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 76464,
+      "feed_hints": []
+    },
+    {
+      "name": "Escola de Arte Ramón Falcón",
+      "url": "https://concellodelugo.gal/es/localizaciones/escuela-de-arte-y-superior-de-diseno-ramon-falcon",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 49070,
+      "feed_hints": []
+    },
+    {
+      "name": "Centros de convivencia",
+      "url": "https://concellodelugo.gal/gl/actuacions/programa-de-animacion-sociocultural",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 75867,
+      "feed_hints": []
+    },
+    {
+      "name": "Registro municipal de asociacións",
+      "url": "https://concellodelugo.gal/es/actuaciones/registro-municipal-de-asociaciones",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 56507,
+      "feed_hints": []
+    },
+    {
+      "name": "Asociacións sociais Concello de Lugo",
+      "url": "https://concellodelugo.gal/es/general-temas/asociaciones-sociales",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 161972,
+      "feed_hints": [
+        "https://concellodelugo.gal/es/taxonomy/term/548/all/feed"
+      ]
+    },
+    {
+      "name": "Pangea — recursos sociais",
+      "url": "https://pangea.gal/asociacion-cultural-mil-cores",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 1472,
+      "feed_hints": []
+    },
+    {
+      "name": "Atopa Saúde — recursos de asociacións",
+      "url": "https://observatoriosaudepublica.sergas.gal/es/atopa-saude/asociacion-mil-colores",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 55812,
+      "feed_hints": []
+    },
+    {
+      "name": "Deputación de Lugo — guías e empresas turísticas",
+      "url": "https://turismo.deputacionlugo.gal/es/planifica/guiasturisticos",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 81525,
+      "feed_hints": []
+    },
+    {
+      "name": "Deputación de Lugo — turismo activo",
+      "url": "https://turismo.deputacionlugo.gal/es/desfruta/turismoactivoegolf",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 80073,
+      "feed_hints": []
+    },
+    {
+      "name": "AGETAN — empresas turismo activo",
+      "url": "https://turismodeaventuraengalicia.es/empresas/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 181048,
+      "feed_hints": [
+        "https://turismodeaventuraengalicia.es/feed/"
+      ]
+    },
+    {
+      "name": "Artesanía de Galicia — artesáns",
+      "url": "https://artesaniadegalicia.xunta.gal/gl/taxonomy/term/162",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 67213,
+      "feed_hints": [
+        "https://artesaniadegalicia.xunta.gal/gl/taxonomy/term/162/feed"
+      ]
+    },
+    {
+      "name": "Quod Fecit",
+      "url": "https://quodfecit.com/shop/17-talleres-y-cursos-presenciales",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 113008,
+      "feed_hints": []
+    },
+    {
+      "name": "Telarete Cerámica",
+      "url": "https://telareteceramica.com/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 171036,
+      "feed_hints": [
+        "https://telareteceramica.com/feed/",
+        "https://telareteceramica.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Pan de Plata",
+      "url": "https://www.pandeplata77.es/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 158803,
+      "feed_hints": [
+        "https://www.pandeplata77.es/feed/rss2",
+        "https://www.pandeplata77.es/feed/atom"
+      ]
+    },
+    {
+      "name": "Let's Dance Lugo",
+      "url": "https://letsdancelugo.es/",
+      "configured_status": "manual_review",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Gravitty",
+      "url": "https://gravitty.es/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 203055,
+      "feed_hints": [
+        "https://gravitty.es/feed/",
+        "https://gravitty.es/comments/feed/"
+      ]
+    },
+    {
+      "name": "É Ribeira Project",
+      "url": "https://www.instagram.com/eribeiraproject/",
+      "configured_status": "manual_review",
+      "status": "manual_review"
+    },
+    {
+      "name": "Regal Cerámica",
+      "url": "https://regalceramica-online.com/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 307111,
+      "feed_hints": [
+        "https://regalceramica-online.com/feed/",
+        "https://regalceramica-online.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Artesanía do Pasatempo",
+      "url": "https://www.artesaniadopasatempo.eu/actividades/",
+      "configured_status": "manual_review",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Clavicémbalo",
+      "url": "https://www.clavicembalo.gal/",
+      "configured_status": "manual_review",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Club Fluvial de Lugo",
+      "url": "https://ccnorte.com/",
+      "configured_status": "manual_review",
+      "status": "error",
+      "error": "robots.txt disallows URL"
+    },
+    {
+      "name": "AJE Lugo",
+      "url": "https://www.ajelugo.com/servicios/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 79707,
+      "feed_hints": [
+        "https://www.ajelugo.com/feed/",
+        "https://www.ajelugo.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Mil Cores",
+      "url": "https://www.facebook.com/Mil-Cores-697582586938319/",
+      "configured_status": "manual_review",
+      "status": "manual_review"
+    },
+    {
+      "name": "Hipócrita Teatro",
+      "url": "https://hipocritateatro.blogspot.com/p/quen-somos.html?m=1",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 37479,
+      "feed_hints": [
+        "https://hipocritateatro.blogspot.com/feeds/posts/default",
+        "https://hipocritateatro.blogspot.com/feeds/posts/default?alt=rss",
+        "https://www.blogger.com/feeds/148473768018875743/posts/default"
+      ]
+    },
+    {
+      "name": "ADEGA Lugo",
+      "url": "https://adega.gal/directorio.php?id=4&sec=4",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 120396,
+      "feed_hints": [
+        "https://adega.gal/feed/",
+        "https://adega.gal/comments/feed/"
+      ]
+    },
+    {
+      "name": "Sociedade Micolóxica Lucus",
+      "url": "https://www.smlucus.org",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 14525,
+      "feed_hints": []
+    },
+    {
+      "name": "Sociedad Filarmónica de Lugo",
+      "url": "https://www.filarmonicadelugo.com",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 112984,
+      "feed_hints": [
+        "https://filarmonicadelugo.com/feed/",
+        "https://filarmonicadelugo.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Fonmiñá",
+      "url": "https://www.fonmiña.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "Madia Leva",
+      "url": "https://observatoriosaudepublica.sergas.gal/es/atopa-saude/centro-social-madia-leva",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 56434,
+      "feed_hints": []
+    },
+    {
+      "name": "FADAS Lugo",
+      "url": "https://www.instagram.com/fadaslugo/",
+      "configured_status": "candidate",
+      "status": "manual_review"
+    },
+    {
+      "name": "Ludus Gallaeciae",
+      "url": "https://www.instagram.com/ludusgallaeciae/",
+      "configured_status": "candidate",
+      "status": "manual_review"
+    },
+    {
+      "name": "Bico de Leite",
+      "url": "https://www.instagram.com/bicodeleite/",
+      "configured_status": "candidate",
+      "status": "manual_review"
+    },
+    {
+      "name": "GDR Comarca de Lugo",
+      "url": "https://www.instagram.com/gdrcomarcadelugo/",
+      "configured_status": "candidate",
+      "status": "manual_review"
+    },
+    {
+      "name": "Roq Sport",
+      "url": "https://www.roqsport.com/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 99996,
+      "feed_hints": [
+        "https://www.roqsport.com/feed/",
+        "https://www.roqsport.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "La Guiateca",
+      "url": "https://www.escapalandia.com/laguiateca/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 313947,
+      "feed_hints": [
+        "https://www.escapalandia.com/feed/",
+        "https://www.escapalandia.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Señora María Turismo",
+      "url": "https://sramaria.com/es/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 220921,
+      "feed_hints": [
+        "https://sramaria.com/es/feed/",
+        "https://sramaria.com/es/comments/feed/"
+      ]
+    },
+    {
+      "name": "A paraxe da bolboreta",
+      "url": "https://aparaxedabolboreta.com/",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Guido Guía, guía oficial de turismo",
+      "url": "https://guidoalvarezparga.com/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 189926,
+      "feed_hints": [
+        "https://guidoguia.com/feed/",
+        "https://guidoguia.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Guías Lugo",
+      "url": "https://guiasbierzo.com/guias-lugo-turismo-y-visitas-guiadas-en-lugo/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 188301,
+      "feed_hints": [
+        "https://guiasbierzo.com/feed/",
+        "https://guiasbierzo.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Novas rutas",
+      "url": "https://www.novasrutas.com/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 215510,
+      "feed_hints": [
+        "https://novasrutas.com/feed/",
+        "https://novasrutas.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Sinte Lugo",
+      "url": "https://www.sintelugo.com/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 226617,
+      "feed_hints": [
+        "https://sintelugo.com/feed/",
+        "https://sintelugo.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Galsentur",
+      "url": "https://turismo.ribeirasacra.org/es/servicios/galsentur",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 99745,
+      "feed_hints": []
+    },
+    {
+      "name": "Siente Galicia",
+      "url": "https://www.sientegalicia.com/provincia/2/Lugo.html",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 58102,
+      "feed_hints": []
+    },
+    {
+      "name": "Naviaventours",
+      "url": "https://www.experienciasancaresburon.com/",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Tee Travel",
+      "url": "https://www.tee-travel.com/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 244508,
+      "feed_hints": []
+    },
+    {
+      "name": "Enoturismo Galicia",
+      "url": "https://www.enoturismogalicia.es/es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 50312,
+      "feed_hints": []
+    },
+    {
+      "name": "Monte da roda",
+      "url": "https://montedaroda.com/es/1312-2/",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Coureleando",
+      "url": "https://coureleando.com/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 120674,
+      "feed_hints": [
+        "https://coureleando.com/feed",
+        "https://coureleando.com/comments/feed"
+      ]
+    },
+    {
+      "name": "Sacra Activa",
+      "url": "https://www.sacraactiva.com/",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Abadín",
+      "url": "https://www.abadin.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 247652,
+      "feed_hints": [
+        "https://www.abadin.es/feed/",
+        "https://www.abadin.es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Alfoz do Castrodouro",
+      "url": "https://concellodealfoz.com",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Antas de Ulla",
+      "url": "https://www.concellodeantas.org",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "non-HTTPS redirect"
+    },
+    {
+      "name": "Concello de Baleira",
+      "url": "https://www.concellobaleira.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Baralla",
+      "url": "https://www.concellobaralla.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Barreiros",
+      "url": "https://www.concellodebarreiros.gal/gl",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 77619,
+      "feed_hints": [
+        "https://www.concellodebarreiros.gal/gl/rss.xml"
+      ]
+    },
+    {
+      "name": "Concello de Becerreá",
+      "url": "https://www.concellobecerrea.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Begonte",
+      "url": "https://www.concellodebegonte.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 86473,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de Bóveda",
+      "url": "https://www.boveda.gob.es/",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Burela",
+      "url": "https://www.burela.org",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 130616,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de Carballedo",
+      "url": "https://www.concellocarballedo.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Castro de Rei",
+      "url": "https://www.castroderei.gal/es/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 251545,
+      "feed_hints": [
+        "https://www.castroderei.gal/es/feed/",
+        "https://www.castroderei.gal/es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Castroverde",
+      "url": "https://concellodecastroverde.gal",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 248771,
+      "feed_hints": [
+        "https://concellodecastroverde.gal/feed/",
+        "https://concellodecastroverde.gal/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Cervantes",
+      "url": "https://www.concellocervantes.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 242764,
+      "feed_hints": [
+        "https://www.concellocervantes.es/feed/",
+        "https://www.concellocervantes.es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Cervo",
+      "url": "https://www.concellodecervo.com",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 77006,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de Chantada",
+      "url": "https://www.concellodechantada.org",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 361040,
+      "feed_hints": [
+        "https://www.concellodechantada.org/feed/",
+        "https://www.concellodechantada.org/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de O Corgo",
+      "url": "https://www.concellodocorgo.com/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 509804,
+      "feed_hints": [
+        "https://www.concellodocorgo.com/feed/",
+        "https://www.concellodocorgo.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Cospeito",
+      "url": "https://www.concellodecospeito.es/",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "The read operation timed out"
+    },
+    {
+      "name": "Concello de Folgoso do Courel",
+      "url": "https://www.folgosodocourel.com",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de A Fonsagrada",
+      "url": "https://es.afonsagrada.org/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 39561,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de Foz",
+      "url": "https://www.concellodefoz.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Friol",
+      "url": "https://www.concellodefriol.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Guitiriz",
+      "url": "https://www.concellodeguitiriz.com/gl",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Concello de Guntín",
+      "url": "https://www.concellodeguntin.es/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 68150,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de O Incio",
+      "url": "https://www.concellooincio.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Láncara",
+      "url": "https://www.concellodelancara.com/gl",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Lourenzá",
+      "url": "https://www.concellodelourenza.gal/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 38298,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de Lugo",
+      "url": "https://lugo.gal/",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Meira",
+      "url": "https://www.concellodemeira.com",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 440902,
+      "feed_hints": [
+        "https://concellodemeira.com/feed/",
+        "https://concellodemeira.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Mondoñedo",
+      "url": "https://www.concellomondonedo.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Monforte de Lemos",
+      "url": "https://www.monfortedelemos.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 87856,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de Monterroso",
+      "url": "https://www.monterroso.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 187549,
+      "feed_hints": [
+        "https://monterroso.es/feed/",
+        "https://monterroso.es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Muras",
+      "url": "https://muras.gal/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 49650,
+      "feed_hints": [
+        "https://muras.gal/feed/",
+        "https://muras.gal/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Navia de Suarna",
+      "url": "https://www.concellonaviadesuarna.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 50492,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de Negueira de Muñiz",
+      "url": "https://concellodenegueira.es/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 426807,
+      "feed_hints": [
+        "https://concellodenegueira.es/feed/",
+        "https://concellodenegueira.es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de As Nogais",
+      "url": "https://www.concelloasnogais.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 64115,
+      "feed_hints": [
+        "https://concelloasnogais.es/feed/",
+        "https://concelloasnogais.es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Ourol",
+      "url": "https://www.concellodeourol.es/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 265117,
+      "feed_hints": [
+        "https://concellodeourol.es/feed/",
+        "https://concellodeourol.es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Outeiro de Rei",
+      "url": "https://www.outeiroderei.org",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 282344,
+      "feed_hints": [
+        "https://outeiroderei.gal/feed/",
+        "https://outeiroderei.gal/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Palas de Rei",
+      "url": "https://www.concellopalasderei.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 38041,
+      "feed_hints": [
+        "http://www.concellopalasderei.es/rss.xml"
+      ]
+    },
+    {
+      "name": "Concello de Pantón",
+      "url": "https://www.concellodepanton.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 132934,
+      "feed_hints": [
+        "https://concellodepanton.es/feed/",
+        "https://concellodepanton.es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Paradela",
+      "url": "https://www.paradela.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 117823,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de O Páramo",
+      "url": "https://www.concellodeparamo.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Pastoriza",
+      "url": "https://www.concellodapastoriza.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Pedrafita do Cebreiro",
+      "url": "https://www.concellopedrafita.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de A Pobra do Brollón",
+      "url": "https://www.concellodapobradobrollon.gal/es/nova/la-nueva-web-del-ayuntamiento",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Concello de Pol",
+      "url": "https://www.concellopol.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de A Pontenova",
+      "url": "https://www.concellodapontenova.org",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 62163,
+      "feed_hints": [
+        "https://concellodapontenova.org/feed/",
+        "https://concellodapontenova.org/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Portomarín",
+      "url": "https://www.concellodeportomarin.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 194154,
+      "feed_hints": [
+        "https://concellodeportomarin.es/feed/",
+        "https://concellodeportomarin.es/comments/feed/",
+        "https://concellodeportomarin.es/sample-page/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Quiroga",
+      "url": "https://www.concellodequiroga.com",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 262547,
+      "feed_hints": [
+        "https://concellodequiroga.com/feed/",
+        "https://concellodequiroga.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Rábade",
+      "url": "https://www.concellorabade.es/",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Ribadeo",
+      "url": "https://ribadeo.gal/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 225697,
+      "feed_hints": [
+        "https://www.ribadeo.gal/feed/",
+        "https://www.ribadeo.gal/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Ribas de Sil",
+      "url": "https://www.concelloribasdesil.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de A Ribeira de Piquín",
+      "url": "https://www.ribeiradepiquin.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 228803,
+      "feed_hints": [
+        "https://www.ribeiradepiquin.es/feed/",
+        "https://www.ribeiradepiquin.es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Riotorto",
+      "url": "https://www.concelloderiotorto.gal/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 40798,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de Samos",
+      "url": "https://www.concellosamos.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Sarria",
+      "url": "https://www.sarria.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de O Saviñao",
+      "url": "https://www.xn--concellodosaviao-kub.com/es/category/ayuntamiento/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 306992,
+      "feed_hints": [
+        "https://www.xn--concellodosaviao-kub.com/es/feed/",
+        "https://www.xn--concellodosaviao-kub.com/es/comments/feed/",
+        "https://www.xn--concellodosaviao-kub.com/es/category/ayuntamiento/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Sober",
+      "url": "https://www.concellodesober.com",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 171371,
+      "feed_hints": [
+        "https://concellodesober.com/feed/",
+        "https://concellodesober.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Taboada",
+      "url": "https://www.concellotaboada.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Trabada",
+      "url": "https://www.trabada.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Triacastela",
+      "url": "https://www.concellotriacastela.es",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de O Valadouro",
+      "url": "https://www.valadouro.org",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 148634,
+      "feed_hints": [
+        "https://www.valadouro.gal/feed/",
+        "https://www.valadouro.gal/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de O Vicedo",
+      "url": "https://www.concellodovicedo.org",
+      "configured_status": "candidate",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Concello de Vilalba",
+      "url": "https://www.vilalba.gal/es/",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 235775,
+      "feed_hints": [
+        "https://www.vilalba.gal/es/feed/",
+        "https://www.vilalba.gal/es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Viveiro",
+      "url": "https://www.viveiro.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 282973,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello de Xermade",
+      "url": "https://www.xermade.org",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 201282,
+      "feed_hints": [
+        "https://www.xermade.org/feed/",
+        "https://www.xermade.org/comments/feed/"
+      ]
+    },
+    {
+      "name": "Concello de Xove",
+      "url": "https://www.xove.es",
+      "configured_status": "candidate",
+      "status": "reachable_not_import_verified",
+      "bytes": 140479,
+      "feed_hints": []
+    },
+    {
+      "name": "A Volta do Agro",
+      "url": "https://www.instagram.com/avoltadoagro/",
+      "configured_status": "manual_review",
+      "status": "manual_review"
+    },
+    {
+      "name": "Cántigas e Frores",
+      "url": "https://www.cantigasefrores.com/",
+      "configured_status": "manual_review",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "Oxeito – Escola do Tradi",
+      "url": "https://oxeito.es/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 104767,
+      "feed_hints": []
+    },
+    {
+      "name": "Asociación Cultural Chaíño",
+      "url": "https://lugoxa.com/news/a-asociacion-chaino-de-castro-de-rei-organiza-dous-obradoiros-de-musica-e-baile-tradicional-o-dia-12/142403/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 51139,
+      "feed_hints": []
+    },
+    {
+      "name": "COGAMI Lugo",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "ASPNAIS",
+      "url": "https://aspnais.org/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 159350,
+      "feed_hints": [
+        "https://aspnais.org/feed/",
+        "https://aspnais.org/comments/feed/"
+      ]
+    },
+    {
+      "name": "ASPACE Lugo",
+      "url": "https://aspacegalicia.org/aspace-lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 120166,
+      "feed_hints": [
+        "https://aspacegalicia.org/feed/",
+        "https://aspacegalicia.org/comments/feed/",
+        "https://aspacegalicia.org/aspace-lugo/feed/"
+      ]
+    },
+    {
+      "name": "Down Lugo",
+      "url": "https://somosinclusion.gal/down-lugo/",
+      "configured_status": "manual_review",
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "RAIOLAS",
+      "url": "https://www.raiolas.org/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 153733,
+      "feed_hints": [
+        "https://raiolas.org/feed/",
+        "https://raiolas.org/comments/feed/"
+      ]
+    },
+    {
+      "name": "ALUME",
+      "url": "https://alume.org/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 490519,
+      "feed_hints": [
+        "https://alume.org/feed/",
+        "https://alume.org/comments/feed/"
+      ]
+    },
+    {
+      "name": "AGORA",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "A Mariña-Cogami",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "Auxilia Monforte",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "ACADAR",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "ALUCEM",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "ALCER Lugo",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "AGADHEMO Lugo",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "AGFQ",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "ASOTRAME",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "AGL",
+      "url": "https://www.cogami.gal/entidades-membro/asociacions-membro-directo-de-cogami/cogami-lugo-federacion-de-asociacions-de-persoas-con-discapacidade-de-lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 57962,
+      "feed_hints": []
+    },
+    {
+      "name": "Asociación Barrio de Paradai",
+      "url": "https://www.instagram.com/asociacionbarriodeparadai/",
+      "configured_status": "manual_review",
+      "status": "manual_review"
+    },
+    {
+      "name": "Sala Jagger",
+      "url": "https://salajagger.com/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 156121,
+      "feed_hints": [
+        "https://salajagger.com/feed/",
+        "https://salajagger.com/comments/feed/"
+      ]
+    },
+    {
+      "name": "Sala Tebras",
+      "url": "https://salatebras.com/agenda/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 84058,
+      "feed_hints": []
+    },
+    {
+      "name": "VivaLugo — axenda cultural",
+      "url": "https://vivalugo.es/agenda/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 1487658,
+      "feed_hints": []
+    },
+    {
+      "name": "Club Cultural Valle-Inclán",
+      "url": "https://clubvalleinclan.org/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 30621,
+      "feed_hints": []
+    },
+    {
+      "name": "Orquestas de Galicia — festas e verbenas",
+      "url": "https://www.orquestasdegalicia.es/fiestas",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 165701,
+      "feed_hints": []
+    },
+    {
+      "name": "París de Noia — axenda oficial",
+      "url": "https://www.parisdenoia.es/eventos",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 627,
+      "feed_hints": []
+    },
+    {
+      "name": "Panorama — calendario de actuacións",
+      "url": "https://www.orquestasdegalicia.es/formaciones/orquesta/panorama/fechas",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 44744,
+      "feed_hints": []
+    },
+    {
+      "name": "Los Satélites — web oficial",
+      "url": "https://lossatelites.es/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 77463,
+      "feed_hints": [
+        "https://lossatelites.es/feed/",
+        "https://lossatelites.es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Los Satélites — datas de actuación",
+      "url": "https://www.orquestasdegalicia.es/formaciones/orquesta/los-satelites/fechas",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 49267,
+      "feed_hints": []
+    },
+    {
+      "name": "Concello da Coruña — axenda de concertos",
+      "url": "https://www.coruna.gal/cultura/es/agenda/proximos-eventos?argIdioma=es&categoriaID=1416881828804",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 97724,
+      "feed_hints": []
+    },
+    {
+      "name": "O Son do Camiño — web oficial",
+      "url": "https://osondocamino.es/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 27346,
+      "feed_hints": []
+    },
+    {
+      "name": "EMHU — programa oficial",
+      "url": "https://emhu.es/programa/",
+      "configured_status": "manual_review",
+      "status": "error",
+      "error": "robots.txt disallows URL"
+    },
+    {
+      "name": "Resurrection Fest — web oficial",
+      "url": "https://www.resurrectionfest.es/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 294824,
+      "feed_hints": [
+        "https://www.resurrectionfest.es/feed/",
+        "https://www.resurrectionfest.es/comments/feed/"
+      ]
+    },
+    {
+      "name": "Ticketmaster — Vigo",
+      "url": "https://www.ticketmaster.es/discover/vigo",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 700209,
+      "feed_hints": []
+    },
+    {
+      "name": "El Progreso — axenda",
+      "url": "https://www.elprogreso.es/agenda/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 503471,
+      "feed_hints": [
+        "https://www.elprogreso.es/rss/"
+      ]
+    },
+    {
+      "name": "La Voz de Galicia — Lugo",
+      "url": "https://www.lavozdegalicia.es/lugo/",
+      "configured_status": "manual_review",
+      "status": "reachable_not_import_verified",
+      "bytes": 238450,
+      "feed_hints": []
+    }
+  ],
+  "unique_urls_checked": 162
+}

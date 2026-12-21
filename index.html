@@ -6,11 +6,11 @@
   <meta name="theme-color" content="#48234f">
   <meta name="description" content="Axenda de actividades, obradoiros e cursos na provincia de Lugo.">
   <title>Que Facemos? · Lugo</title>
-  <link rel="stylesheet" href="style.css?v=20261218-home">
-  <script src="app.js?v=20261220-review4" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261221-quality">
+  <script src="app.js?v=20261221-quality" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
-  <script src="community.js?v=20261220-confirmation" defer></script>
-  <script src="home.js?v=20261220-review4" defer></script>
+  <script src="community.js?v=20261221-quality" defer></script>
+  <script src="home.js?v=20261221-quality" defer></script>
 </head>
 <body>
 <header>
@@ -30,14 +30,14 @@
     <h2 id="filterTitle" data-i18n="filterTitle">Atopa o teu próximo plan</h2>
     <div class="filter-grid">
       <label class="search-field"><span data-i18n="search">Buscar</span><input id="q" type="search" placeholder="Buscar actividades"></label>
-      <label><span data-i18n="town">Concello</span><select id="town"></select></label>
+      <label><span data-i18n="province">Provincia</span><select id="province"></select></label><label><span data-i18n="town">Concello</span><select id="town"></select></label>
       <label><span data-i18n="category">Categoría</span><select hidden id="kind" aria-describedby="categoryHelp"></select><small id="categoryHelp" data-i18n="categoryHelp">Podes marcar varias categorías.</small></label>
       <label><span data-i18n="Deporte">Deportes</span><select id="sportMode"></select></label><label><span data-i18n="age">Idade</span><select id="audience"></select></label>
       <label><span data-i18n="mode">Modalidade</span><select id="modality"></select></label>
       <label><span data-i18n="price">Prezo</span><select id="price"></select></label>
       <label><span data-i18n="accessibility">Accesibilidade</span><select id="accessibility"></select></label>
     </div>
-    <div class="filter-actions"><div class="chips" id="chips"></div><button class="subtle" id="reset" data-i18n="clear" type="button">Limpar filtros</button></div>
+    <div id="ageChips" class="chips age-chips" aria-label="Idades"></div><div class="filter-actions"><div class="chips" id="chips"></div><button class="subtle" id="reset" data-i18n="clear" type="button">Limpar filtros</button></div>
   </section>
   <div id="calendarView"><div class="calendar-nav">
     <div><p class="eyebrow dark" data-i18n="agenda">AXENDA</p><h2 id="calendarTitle"></h2></div>

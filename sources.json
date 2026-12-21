@@ -15,6 +15,14 @@
       "status": "validated",
       "scope": "Lugo in-person; online courses from all centers",
       "notes": "Official open-registration listings plus detail cross-check. Local campus always; national centers rotate daily."
+    },
+    {
+      "name": "Concello da Coruña — axenda de concertos",
+      "url": "https://www.coruna.gal/cultura/es/agenda/proximos-eventos?argIdioma=es&categoriaID=1416881828804",
+      "type": "coruna_major",
+      "status": "validated",
+      "scope": "A Coruña: Coliseum major concerts",
+      "notes": "Live municipal listing plus Kase.O detail checked 2026-12-21; strict venue, city, date and time validation; unknown ages stay unknown; possible cancellations and ambiguous events require review."
     }
   ],
   "candidates": [
@@ -520,6 +528,54 @@
       "integration_strategy": "find_current_official_program_and_verify_each_event",
       "publish_policy": "manual_verification",
       "notes": "Programa do Campus Terra con concertos, teatro, danza, fotografía e encontros culturais. Ligazón de referencia á presentación 2026; localizar axenda actualizada antes de publicar."
+    },
+    {
+      "name": "O Son do Camiño — web oficial",
+      "url": "https://osondocamino.es/",
+      "type": "agenda",
+      "status": "candidate_pending_validation",
+      "scope": "Santiago de Compostela",
+      "notes": "Official source/editorial discovery only; automatic publication requires adapter and live test."
+    },
+    {
+      "name": "EMHU — programa oficial",
+      "url": "https://emhu.es/programa/",
+      "type": "agenda",
+      "status": "candidate_pending_validation",
+      "scope": "A Coruña",
+      "notes": "Official source/editorial discovery only; automatic publication requires adapter and live test."
+    },
+    {
+      "name": "Resurrection Fest — web oficial",
+      "url": "https://www.resurrectionfest.es/",
+      "type": "agenda",
+      "status": "candidate_pending_validation",
+      "scope": "Viveiro",
+      "notes": "Official source/editorial discovery only; automatic publication requires adapter and live test."
+    },
+    {
+      "name": "Ticketmaster — Vigo",
+      "url": "https://www.ticketmaster.es/discover/vigo",
+      "type": "agenda",
+      "status": "candidate_pending_validation",
+      "scope": "Vigo",
+      "notes": "Official source/editorial discovery only; automatic publication requires adapter and live test."
+    },
+    {
+      "name": "El Progreso — axenda",
+      "url": "https://www.elprogreso.es/agenda/",
+      "type": "agenda",
+      "status": "candidate_pending_validation",
+      "scope": "Lugo",
+      "notes": "Secondary source; contrast with organizer before publication."
+    },
+    {
+      "name": "La Voz de Galicia — Lugo",
+      "url": "https://www.lavozdegalicia.es/lugo/",
+      "type": "agenda",
+      "status": "candidate_pending_validation",
+      "scope": "Lugo",
+      "notes": "Secondary source; contrast with organizer before publication."
     }
   ],
   "discovery_strategy": {

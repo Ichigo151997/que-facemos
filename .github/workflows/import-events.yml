@@ -10,6 +10,7 @@ on:
       - .github/workflows/import-events.yml
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: que-facemos-data-update
   cancel-in-progress: false
@@ -44,8 +45,15 @@ jobs:
           if-no-files-found: warn
       - name: Gardar novos eventos e rexistro
         if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add events.json review.json import-report.json
-          git diff --cached --quiet || (git commit -m "Actualizar eventos verificados automaticamente" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualizar eventos verificados automaticamente"
+            git push
+            # GITHUB_TOKEN pushes alone do not trigger Pages.
+            gh workflow run deploy-pages.yml --ref main
+          fi

@@ -32,6 +32,22 @@ class ImportTests(unittest.TestCase):
         self.assertEqual((added,updated,len(rows)),(2,0,3))
     def test_reject_invalid_dates_and_unverified(self):
         self.assertTrue(validate([{**sample(),'date':'2027-02-30','verified':False}]))
+    def test_cross_language_duplicate_and_ambiguous_match(self):
+        old={**sample('Concerto: Música das estrelas'),'title':{'gl':'Concerto: Música das estrelas','es':'Concierto: Música de las estrellas'},'id':'qf-'+'a'*24}
+        incoming={**sample('Música das estrelas'),'source_url':'https://example.net/another'}
+        rows,added,updated=imp.merge([old],[incoming],review=[],metrics={'matched_existing':0,'possible_duplicates':0})
+        self.assertEqual(added,0);self.assertEqual(rows[0]['id'],old['id']);self.assertIn(incoming['source_url'],rows[0]['additional_sources'])
+        other={**incoming,'time':'11:00'}
+        rows,added,_=imp.merge([old],[other]);self.assertEqual(added,1)
+    def test_coruna_major_requires_details_and_skips_cancellations(self):
+        markup='''<li class="listadoEvento"><header><h1 property="name"><a href="/cultura/es/suceso/42">Gira Nacional</a></h1></header><meta property="startDate" content="2027-01-16 00:00:00"/><meta property="endDate" content="2027-01-16 00:00:00"/><p property="location"><span property="name">Coliseum</span><span property="addressLocality">A Coruña</span></p><section class="horario"><div property="duration"><p>21.00 h</p></div></section></li>'''
+        events,review=imp.parse_coruna_major('<ul>'+markup+'</ul>',TODAY)
+        self.assertEqual(len(events),1);self.assertEqual(events[0]['audience'],'unknown');self.assertEqual(events[0]['province'],'A Coruña')
+        doc=markup.replace('<h1 property="name"><a href="/cultura/es/suceso/42">Gira Nacional</a></h1>','<h1 property="name">Gira Nacional</h1>')
+        self.assertEqual(imp.verify_coruna_major(events[0],doc)['time'],'21:00')
+        with self.assertRaises(ValueError):imp.verify_coruna_major(events[0],doc.replace('21.00','20.00'))
+        events,review=imp.parse_coruna_major('<ul>'+markup.replace('Gira Nacional','Aplazamiento Gira Nacional')+'</ul>',TODAY)
+        self.assertFalse(events);self.assertEqual(len(review),1)
     def test_date_formats(self):
         for s,expected in [('del 11 al 14 de enero de 2027',('2027-01-11','2027-01-14')),('del 17 de diciembre de 2026 al 4 de febrero de 2027',('2026-12-17','2027-02-04')),('18 de diciembre de 2026',('2026-12-18','2026-12-18'))]:
             self.assertEqual(tuple(d.isoformat() for d in imp.parse_uned_date(s)),expected)

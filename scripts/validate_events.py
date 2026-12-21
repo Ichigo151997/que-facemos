@@ -9,8 +9,8 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
-CATEGORIES = {'Cultura','Talleres','Ceramica','Artesania','Terapias','Cursos','Natureza','Deporte','Familia','Gastronomia','Tecnoloxia','Outros'}
-AUDIENCES = {'adult','kids','family','youth','senior','all'}
+CATEGORIES = {'Cultura','Talleres','Ceramica','Artesania','Terapias','Cursos','Natureza','Deporte','Familia','Gastronomia','Tecnoloxia','Outros','Concertos','Teatro','Improvisacion','Cine','Festas','Competicions','Exposicions','Libros','Artes'}
+AUDIENCES = {'adult','kids','family','youth','senior','all','unknown'}
 MODALITIES = {'presencial','online','mixta'}
 
 def normalized(value):
@@ -37,7 +37,7 @@ def parse_day(s):
     return date.fromisoformat(s)
 
 def validate(records):
-    errors=[]; seen=set(); source_seen=set()
+    errors=[]; seen=set(); source_seen=set(); ids=set()
     if not isinstance(records,list): return ['events.json must contain an array']
     for i,e in enumerate(records):
         if not isinstance(e,dict): errors.append(f'event[{i}]: not an object'); continue
@@ -92,6 +92,9 @@ def validate(records):
             if 'club_logo_url' in e and not safe_https(e['club_logo_url']): fail('invalid club logo URL')
         if e.get('verified') is not True: fail('not verified')
         if e.get('category') not in CATEGORIES: fail('invalid category')
+        if e.get('scope')=='galicia_major' and e.get('province') not in {'Lugo','A Coruña','Ourense','Pontevedra'}: fail('missing Galician province')
+        if 'summary' in e and (not isinstance(e['summary'],dict) or not all(isinstance(e['summary'].get(k),str) and e['summary'][k].strip() for k in ('gl','es'))): fail('invalid bilingual summary')
+        if 'additional_sources' in e and (not isinstance(e['additional_sources'],list) or not all(safe_https(url) for url in e['additional_sources'])): fail('invalid additional source')
         if e.get('audience') not in AUDIENCES: fail('invalid audience')
         if e.get('modality') not in MODALITIES: fail('invalid modality')
         for field in ('time','end_time'):
@@ -101,6 +104,10 @@ def validate(records):
         key=event_key(e)
         if key in seen: fail('duplicate title/town/date/time')
         seen.add(key)
+        if 'id' in e:
+            if not isinstance(e['id'],str) or not re.fullmatch(r'qf-[a-f0-9]{24}',e['id']): fail('invalid persistent event id')
+            elif e['id'] in ids: fail('duplicate persistent event id')
+            else: ids.add(e['id'])
         uid=e.get('source_id')
         if uid:
             if uid in source_seen: fail('duplicate source identifier')

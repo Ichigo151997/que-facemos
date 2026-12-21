@@ -30,7 +30,8 @@
         "start": "2027-01-06",
         "end": "2027-01-06"
       }
-    ]
+    ],
+    "id": "qf-6f622bf6fd3c9bfc273290c1"
   },
   {
     "title": {
@@ -49,7 +50,8 @@
     "verified_on": "2026-12-17",
     "organizer": "UNED Gran Canaria",
     "source_id": "uned:56025",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56025"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56025",
+    "id": "qf-1bba65d4c8ae66b682498f13"
   },
   {
     "title": {
@@ -87,7 +89,8 @@
         "time": "16:00",
         "end_time": "19:00"
       }
-    ]
+    ],
+    "id": "qf-d24201be5b24defa529f4cbb"
   },
   {
     "title": {
@@ -114,7 +117,8 @@
     "schedule_note": {
       "es": "Los jueves, de 10:00 a 14:00, según el programa oficial.",
       "gl": "Os xoves, de 10:00 a 14:00, segundo o programa oficial."
-    }
+    },
+    "id": "qf-b8bf8f04b5b8a4b515fb3543"
   },
   {
     "title": {
@@ -137,7 +141,8 @@
     },
     "time": "17:30",
     "end_time": "18:30",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-4176c934d6a99db18c8cfcf7"
   },
   {
     "title": {
@@ -158,7 +163,8 @@
     "source_id": "uned:56351",
     "time": "18:00",
     "end_time": "20:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56351"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56351",
+    "id": "qf-8730819d4bf36c83886f95a4"
   },
   {
     "title": {
@@ -183,7 +189,8 @@
     "time": "18:30",
     "end_time": "20:30",
     "registration_url": "https://formulario.xuventudelugo.gal/",
-    "organizer": "Xuventude Lugo"
+    "organizer": "Xuventude Lugo",
+    "id": "qf-eeea9d5f10cf6a298c8b403c"
   },
   {
     "title": {
@@ -204,7 +211,8 @@
     "source_id": "uned:56801",
     "time": "19:00",
     "end_time": "20:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56801"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56801",
+    "id": "qf-f1e9a5815988ce64b1f98918"
   },
   {
     "title": {
@@ -221,7 +229,8 @@
     "organizer": "Concello de Ribadeo",
     "modality": "presencial",
     "verified": true,
-    "verified_on": "2026-12-18"
+    "verified_on": "2026-12-18",
+    "id": "qf-18c99e7e35342674121d41a8"
   },
   {
     "title": {
@@ -289,7 +298,8 @@
         "time": "16:00",
         "end_time": "21:00"
       }
-    ]
+    ],
+    "id": "qf-ac1549c695ecc4c1e03bdd58"
   },
   {
     "title": {
@@ -332,7 +342,8 @@
         "time": "12:00",
         "end_time": "14:00"
       }
-    ]
+    ],
+    "id": "qf-c630c10851952763f8ab80f2"
   },
   {
     "title": {
@@ -351,7 +362,8 @@
     "verified_on": "2026-12-17",
     "organizer": "UNED Ponferrada",
     "source_id": "uned:55373",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55373"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55373",
+    "id": "qf-db844b0ca249bde8c2717b63"
   },
   {
     "title": {
@@ -370,7 +382,8 @@
     "verified_on": "2026-12-17",
     "organizer": "UNED Tudela",
     "source_id": "uned:55845",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55845"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55845",
+    "id": "qf-87b6950b60a684a7c4a66a13"
   },
   {
     "title": {
@@ -391,7 +404,8 @@
     "source_id": "uned:56355",
     "time": "10:00",
     "end_time": "12:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56355"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56355",
+    "id": "qf-49a7f9257030b1f46db6720b"
   },
   {
     "title": {
@@ -415,7 +429,8 @@
     "schedule_note": {
       "gl": "11–14 e 17–21 h; 24 e 31 só de mañá; pechado 25/12 e 1/1.",
       "es": "11–14 y 17–21 h; 24 y 31 solo de mañana; cerrado 25/12 y 1/1."
-    }
+    },
+    "id": "qf-3426a5448ba56dbe81daddcb"
   },
   {
     "title": {
@@ -436,7 +451,8 @@
     "source_id": "uned:56357",
     "time": "12:00",
     "end_time": "14:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56357"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56357",
+    "id": "qf-6f0f0f1bcdde2bc220647e2e"
   },
   {
     "title": {
@@ -460,7 +476,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-df92e62f597ff24a2cb57c44"
   },
   {
     "title": {
@@ -481,7 +498,8 @@
     "source_id": "uned:56805",
     "time": "17:00",
     "end_time": "19:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56805"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56805",
+    "id": "qf-e9c9f3eda8305772c09921db"
   },
   {
     "title": {
@@ -502,7 +520,8 @@
     "source_id": "uned:56641",
     "time": "17:00",
     "end_time": "18:45",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56641"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56641",
+    "id": "qf-61fc0f17cd4aefec1031e20e"
   },
   {
     "title": {
@@ -521,7 +540,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Organización da actividade",
-    "original_image_url": "https://vivalugo.es/wp-content/uploads/2026/12/solsticio-de-inverno-de-soan.jpg"
+    "original_image_url": "https://vivalugo.es/wp-content/uploads/2026/12/solsticio-de-inverno-de-soan.jpg",
+    "id": "qf-42060e6366d8076982ed2f1a"
   },
   {
     "title": {
@@ -539,7 +559,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "time": "20:00",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-bc7e077f7c93ff10e5389a25"
   },
   {
     "title": {
@@ -569,7 +590,8 @@
     "image_alt": {
       "gl": "Cartel do pasarrúas de Tambukda & Escola",
       "es": "Cartel del pasacalles de Tambukda & Escola"
-    }
+    },
+    "id": "qf-722202358bbb2786e9f693ff"
   },
   {
     "title": {
@@ -592,7 +614,8 @@
     "image_url": "https://www.cultura.gal/sites/default/files/images/evento/11zon_eres_sombra_web.jpg",
     "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/11zon_eres_sombra_web.jpg",
     "image_credit": "Cultura de Galicia · Xunta de Galicia",
-    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-cb06cef4006833ccfa523480"
   },
   {
     "title": {
@@ -615,7 +638,8 @@
       "es": "Plazas limitadas; confirmar disponibilidad con la organización."
     },
     "registration_url": "https://formulario.xuventudelugo.gal/",
-    "organizer": "Xuventude Lugo"
+    "organizer": "Xuventude Lugo",
+    "id": "qf-9a22a6c0fa9a9f3667fdab75"
   },
   {
     "title": {
@@ -632,7 +656,8 @@
     "source_url": "https://concellodeguitiriz.com/guitiriz-presenta-unha-variada-programacion-de-nadal-con-mais-dunha-vintena-de-actividades/",
     "verified": true,
     "verified_on": "2026-12-19",
-    "modality": "presencial"
+    "modality": "presencial",
+    "id": "qf-50efdaa56718e64015bec8ab"
   },
   {
     "title": {
@@ -653,7 +678,8 @@
       "gl": "Horario 10:00–14:00 e 17:00–20:30.",
       "es": "Horario 10:00–14:00 y 17:00–20:30."
     },
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-d575b41154985080a3119462"
   },
   {
     "title": {
@@ -672,7 +698,8 @@
     "verified_on": "2026-12-17",
     "time": "11:00",
     "end_time": "13:00",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-a6347b8bce6a2a21ec8cf4e9"
   },
   {
     "title": {
@@ -690,7 +717,8 @@
     "modality": "presencial",
     "verified": true,
     "verified_on": "2026-12-18",
-    "time": "11:00"
+    "time": "11:00",
+    "id": "qf-fe79037f9c6e7e4a4450dd14"
   },
   {
     "title": {
@@ -710,7 +738,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
-    "registration_info": "8–15 anos; 20 prazas por sesión; inscrición: oficinacinenarua@gmail.com"
+    "registration_info": "8–15 anos; 20 prazas por sesión; inscrición: oficinacinenarua@gmail.com",
+    "id": "qf-9f6f0d5bd68d54e300d7bd85"
   },
   {
     "title": {
@@ -729,7 +758,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Museo Universitario Domus do Mitreo",
-    "registration_info": "Reserva: museomitreo.lugo@fundacionusc.gal. Incluído na entrada."
+    "registration_info": "Reserva: museomitreo.lugo@fundacionusc.gal. Incluído na entrada.",
+    "id": "qf-66bd891f7323175654cc243e"
   },
   {
     "title": {
@@ -752,7 +782,8 @@
     "image_url": "https://www.cultura.gal/sites/default/files/images/evento/taller_postais_lettering.jpg",
     "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/taller_postais_lettering.jpg",
     "image_credit": "Cultura de Galicia · Xunta de Galicia",
-    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-6c300227d82b1ff592094ea5"
   },
   {
     "title": {
@@ -776,7 +807,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-69b9913301f4649a73c2a2e1"
   },
   {
     "title": {
@@ -796,7 +828,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
-    "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e"
+    "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e",
+    "id": "qf-bc2cd181fb362b498761c84d"
   },
   {
     "title": {
@@ -814,7 +847,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-b469a3db0ec969e12fe5afb6"
   },
   {
     "title": {
@@ -833,7 +867,8 @@
     "verified_on": "2026-12-17",
     "time": "18:30",
     "end_time": "19:30",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-40cff2a5fa88534bbf2f9adb"
   },
   {
     "title": {
@@ -851,7 +886,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "time": "19:00",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-9fe622e6f0fe24fc338250f5"
   },
   {
     "title": {
@@ -871,7 +907,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
-    "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e"
+    "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e",
+    "id": "qf-1fbdbe57f5d65af3d4792c79"
   },
   {
     "title": {
@@ -889,7 +926,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "time": "20:30",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-5df907cd9a68972d2139fe1a"
   },
   {
     "title": {
@@ -908,7 +946,8 @@
     "verified_on": "2026-12-17",
     "price_type": "from",
     "time": "20:30",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-b7973eb51ff073f6ec446c18"
   },
   {
     "title": {
@@ -929,7 +968,8 @@
       "gl": "Horario 10:00–14:00 e 17:00–20:30.",
       "es": "Horario 10:00–14:00 y 17:00–20:30."
     },
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-7cf366ea36954c73e4b5ed23"
   },
   {
     "verified": true,
@@ -950,7 +990,8 @@
     "description": {
       "gl": "Actividade interxeracional de repostería. Consultar horario e prazas coa entidade.",
       "es": "Actividad intergeneracional de repostería. Consultar horario y plazas con la entidad."
-    }
+    },
+    "id": "qf-79be06236cf1636f7ca58f87"
   },
   {
     "title": {
@@ -971,7 +1012,8 @@
     "source_url": "https://deportes.concellodeguitiriz.com/mc-events/tenis-de-mesa-iii-torneo-de-tenis-de-mesa-concello-de-guitiriz/",
     "verified": true,
     "verified_on": "2026-12-19",
-    "modality": "presencial"
+    "modality": "presencial",
+    "id": "qf-21bba80cd6887851bfc7dd23"
   },
   {
     "title": {
@@ -994,7 +1036,8 @@
     "source_url": "https://concellodeguitiriz.com/o-guitiriz-en-ruta-despedira-a-sua-oitava-edicion-cunha-andaina-entre-parga-e-san-alberte/",
     "verified": true,
     "verified_on": "2026-12-19",
-    "modality": "presencial"
+    "modality": "presencial",
+    "id": "qf-3ddd68f1701b5eab7a33fb78"
   },
   {
     "title": {
@@ -1014,7 +1057,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
-    "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e"
+    "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e",
+    "id": "qf-63c11ac6704682495e619a04"
   },
   {
     "title": {
@@ -1036,7 +1080,8 @@
     "description": {
       "gl": "Obradoiros infantís, pasarrúas, cantos de Nadal e música tradicional.",
       "es": "Talleres infantiles, pasacalles, cantos navideños y música tradicional."
-    }
+    },
+    "id": "qf-5f893c40ee0ad244480c575e"
   },
   {
     "title": {
@@ -1060,7 +1105,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-e810ed92b66f8e4a12a7c57a"
   },
   {
     "title": {
@@ -1078,7 +1124,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/xove-orquestra-de-lugo-terra-nova-ofrecera-o-seu-concerto-de-nadal-este-domingo-no-auditorio",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-6d716b9cbd0e8a23632c817d"
   },
   {
     "title": {
@@ -1096,7 +1143,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "time": "19:30",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-3cac069364cdb901007b0880"
   },
   {
     "verified": true,
@@ -1117,7 +1165,8 @@
     "description": {
       "gl": "Elaboración de minipanettones, roscóns e galletas. Consultar horario e prazas.",
       "es": "Elaboración de minipanettones, roscones y galletas. Consultar horario y plazas."
-    }
+    },
+    "id": "qf-3a909fd15c041eb894566373"
   },
   {
     "title": {
@@ -1142,7 +1191,8 @@
     "time": "16:30",
     "end_time": "18:30",
     "registration_url": "https://formulario.xuventudelugo.gal/",
-    "organizer": "Xuventude Lugo"
+    "organizer": "Xuventude Lugo",
+    "id": "qf-6aff89c6e758eb5bd0fcf9da"
   },
   {
     "title": {
@@ -1167,7 +1217,8 @@
     "time": "20:30",
     "end_time": "21:30",
     "registration_url": "https://formulario.xuventudelugo.gal/",
-    "organizer": "Xuventude Lugo"
+    "organizer": "Xuventude Lugo",
+    "id": "qf-2488b4e08a5f8ea8dbd523d2"
   },
   {
     "title": {
@@ -1185,7 +1236,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-53c6314e9abd0fd5f7a90281"
   },
   {
     "title": {
@@ -1207,7 +1259,8 @@
     "description": {
       "gl": "Obradoiro infantil de Nadal na biblioteca.",
       "es": "Taller infantil de Navidad en la biblioteca."
-    }
+    },
+    "id": "qf-2f32de17e3fe7593bb5cd04d"
   },
   {
     "title": {
@@ -1227,7 +1280,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
-    "registration_info": "8–15 anos; 20 prazas por sesión; inscrición: oficinacinenarua@gmail.com"
+    "registration_info": "8–15 anos; 20 prazas por sesión; inscrición: oficinacinenarua@gmail.com",
+    "id": "qf-61965e7db4d2257918bc6d0d"
   },
   {
     "title": {
@@ -1246,7 +1300,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Museo Universitario Domus do Mitreo",
-    "registration_info": "Reserva: museomitreo.lugo@fundacionusc.gal. Incluído na entrada."
+    "registration_info": "Reserva: museomitreo.lugo@fundacionusc.gal. Incluído na entrada.",
+    "id": "qf-3f1a008315560cd2830acd32"
   },
   {
     "title": {
@@ -1269,7 +1324,8 @@
     },
     "time": "16:30",
     "end_time": "17:30",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-469d8fc27a8c642e9dd9becf"
   },
   {
     "title": {
@@ -1293,7 +1349,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-12bf8d443d1801aa2c3ed9ab"
   },
   {
     "title": {
@@ -1313,7 +1370,8 @@
     "age_range": "55+ / 5+",
     "time": "17:00",
     "end_time": "18:30",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-bdf6644d70bbf39b21ea22f0"
   },
   {
     "title": {
@@ -1336,7 +1394,8 @@
     },
     "time": "17:30",
     "end_time": "18:30",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-f643a373f64621000af9b308"
   },
   {
     "title": {
@@ -1355,7 +1414,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Organización da actividade",
-    "registration_info": "Contacto: clubdelecturalugo@gmail.com"
+    "registration_info": "Contacto: clubdelecturalugo@gmail.com",
+    "id": "qf-b4d3b898a9400ca3b2fc23a2"
   },
   {
     "title": {
@@ -1373,7 +1433,8 @@
     "source_url": "https://vivalugo.es/agenda/page/2/",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Organización da actividade"
+    "organizer": "Organización da actividade",
+    "id": "qf-7aafa357a89f0a61b3225145"
   },
   {
     "title": {
@@ -1391,7 +1452,8 @@
     "modality": "presencial",
     "verified": true,
     "verified_on": "2026-12-18",
-    "time": "19:00"
+    "time": "19:00",
+    "id": "qf-67366fd038bf6e0801b913e5"
   },
   {
     "title": {
@@ -1414,7 +1476,8 @@
     "image_url": "https://www.cultura.gal/sites/default/files/images/evento/cartel_orfeon_lucense_web_1.jpg",
     "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/cartel_orfeon_lucense_web_1.jpg",
     "image_credit": "Cultura de Galicia · Xunta de Galicia",
-    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-17d1225f9d549b648f243015"
   },
   {
     "title": {
@@ -1437,7 +1500,8 @@
     "organizer": "Cultura de Galicia",
     "image_url": "https://www.cultura.gal/sites/default/files/images/evento/nacernadoson_2026_600x400.jpg",
     "image_credit": "Cultura de Galicia · Xunta de Galicia",
-    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-3fcf4347f214c03d3a93c5fb"
   },
   {
     "title": {
@@ -1455,7 +1519,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-42b444be604c14efe67e9dd1"
   },
   {
     "title": {
@@ -1475,7 +1540,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
-    "registration_info": "8–15 anos; 20 prazas por sesión; inscrición: oficinacinenarua@gmail.com"
+    "registration_info": "8–15 anos; 20 prazas por sesión; inscrición: oficinacinenarua@gmail.com",
+    "id": "qf-a7a3cbf8bd15cd195a721ccc"
   },
   {
     "title": {
@@ -1499,7 +1565,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-ebabe52b601920612b9d108b"
   },
   {
     "title": {
@@ -1524,7 +1591,8 @@
     "time": "17:00",
     "end_time": "19:00",
     "registration_url": "https://formulario.xuventudelugo.gal/",
-    "organizer": "Xuventude Lugo"
+    "organizer": "Xuventude Lugo",
+    "id": "qf-a6ecc34f3ece9750f515da89"
   },
   {
     "title": {
@@ -1549,7 +1617,8 @@
     "time": "17:00",
     "end_time": "19:00",
     "registration_url": "https://formulario.xuventudelugo.gal/",
-    "organizer": "Xuventude Lugo"
+    "organizer": "Xuventude Lugo",
+    "id": "qf-8df778056f7c1f944325c420"
   },
   {
     "title": {
@@ -1568,7 +1637,8 @@
     "verified_on": "2026-12-17",
     "time": "17:00",
     "end_time": "19:00",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-b333e71611843b999c260b20"
   },
   {
     "title": {
@@ -1586,7 +1656,8 @@
     "source_url": "https://mapas.lugo.gal/gl/nadal-2026/resource/obradoiros-e-contos-de-nadal-no-vello-carcere",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-40465d6fbe86463e230efa6b"
   },
   {
     "title": {
@@ -1609,7 +1680,8 @@
     },
     "time": "17:30",
     "end_time": "18:30",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-d3707e88434645fd5ac8ed23"
   },
   {
     "title": {
@@ -1631,7 +1703,8 @@
     "description": {
       "gl": "Chocolate con churros de balde, recollida de cartas, música, baile e panxoliñas.",
       "es": "Chocolate con churros gratis, recogida de cartas, música, baile y villancicos."
-    }
+    },
+    "id": "qf-a1f2cc9e6b78447f97182c36"
   },
   {
     "title": {
@@ -1654,7 +1727,8 @@
     "image_url": "https://www.cultura.gal/sites/default/files/images/evento/tone-martinez-600x400.png",
     "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/tone-martinez-600x400.png",
     "image_credit": "Cultura de Galicia · Xunta de Galicia",
-    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-9e2eef34caaeb8c5e91f6921"
   },
   {
     "title": {
@@ -1675,7 +1749,8 @@
     "organizer": "Concello de Monforte de Lemos",
     "tags": [
       "Concertos"
-    ]
+    ],
+    "id": "qf-60151f638b91a6754ea18f8a"
   },
   {
     "title": {
@@ -1700,7 +1775,8 @@
     "time": "20:30",
     "end_time": "21:30",
     "registration_url": "https://formulario.xuventudelugo.gal/",
-    "organizer": "Xuventude Lugo"
+    "organizer": "Xuventude Lugo",
+    "id": "qf-ce2855a68edf4484c2163bad"
   },
   {
     "title": {
@@ -1718,7 +1794,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-2a7bd58a6579af7a2dd4e407"
   },
   {
     "title": {
@@ -1737,7 +1814,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-7547f239fb109aad9dd05c0d"
   },
   {
     "title": {
@@ -1760,7 +1838,8 @@
     },
     "time": "17:00",
     "end_time": "18:00",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-e03c21dd5593721c5b3f427d"
   },
   {
     "title": {
@@ -1778,7 +1857,8 @@
     "source_url": "https://mapas.lugo.gal/gl/nadal-2026/resource/obradoiros-e-contos-de-nadal-no-vello-carcere",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-88447e06a32f432895e8e471"
   },
   {
     "title": {
@@ -1796,7 +1876,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "registration_url": "https://xuventudelugo.gal/",
-    "organizer": "Xuventude Lugo"
+    "organizer": "Xuventude Lugo",
+    "id": "qf-9fd603a039f2dfdfe6ac3921"
   },
   {
     "title": {
@@ -1815,7 +1896,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-0368bb1833804237f088aa2a"
   },
   {
     "title": {
@@ -1838,7 +1920,8 @@
     },
     "time": "11:00",
     "end_time": "12:30",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-01e7bcac884b4bbd4bff3df6"
   },
   {
     "title": {
@@ -1857,7 +1940,8 @@
     "verified_on": "2026-12-17",
     "time": "11:00",
     "end_time": "13:00",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-03d7a41f0bc001b759a2dda4"
   },
   {
     "title": {
@@ -1880,7 +1964,8 @@
     },
     "time": "12:30",
     "end_time": "14:00",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-349813974e26f12a98734bb5"
   },
   {
     "title": {
@@ -1904,7 +1989,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-17073578f9ae10189d7e31ce"
   },
   {
     "title": {
@@ -1927,7 +2013,8 @@
     "image_url": "https://www.cultura.gal/sites/default/files/images/evento/aiele-de-nadal-600x400.png",
     "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/aiele-de-nadal-600x400.png",
     "image_credit": "Cultura de Galicia · Xunta de Galicia",
-    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-66c2f66cb54b7f8f1446c956"
   },
   {
     "title": {
@@ -1950,7 +2037,8 @@
     "image_url": "https://www.cultura.gal/sites/default/files/images/evento/cris-de-caldas-600x400.png",
     "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/cris-de-caldas-600x400.png",
     "image_credit": "Cultura de Galicia · Xunta de Galicia",
-    "image_permission_url": "https://www.cultura.gal/es/aviso-legal"
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-31ba6a27f0942fb1895fabb3"
   },
   {
     "title": {
@@ -1969,7 +2057,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Programación musical de Lugo",
-    "original_image_url": "https://vivalugo.es/wp-content/uploads/2026/12/ivansan-en-concierto.jpg"
+    "original_image_url": "https://vivalugo.es/wp-content/uploads/2026/12/ivansan-en-concierto.jpg",
+    "id": "qf-c7610165f904ae468785c854"
   },
   {
     "title": {
@@ -1987,7 +2076,8 @@
     "source_url": "https://vivalugo.es/evento/xabier-diaz-adufeiras-de-salitre-en-concerto/",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Programación musical de Lugo"
+    "organizer": "Programación musical de Lugo",
+    "id": "qf-cb978f1a9a65fbbbfbcf7600"
   },
   {
     "title": {
@@ -2005,7 +2095,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "time": "20:30",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-85a03fdee9fdce681596d45f"
   },
   {
     "title": {
@@ -2023,7 +2114,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "registration_url": "https://xuventudelugo.gal/",
-    "organizer": "Xuventude Lugo"
+    "organizer": "Xuventude Lugo",
+    "id": "qf-ccb71922e901636a6cf093b6"
   },
   {
     "title": {
@@ -2042,7 +2134,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-dc13cef92592a1cdef926390"
   },
   {
     "title": {
@@ -2065,7 +2158,8 @@
     },
     "time": "11:00",
     "end_time": "12:30",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-979b41f811511b78408d48e8"
   },
   {
     "title": {
@@ -2089,7 +2183,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-1bc6c4a17abaae4aa8e28f74"
   },
   {
     "title": {
@@ -2107,7 +2202,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "time": "18:00",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-066c4ecdd104c6cd6e4a2012"
   },
   {
     "verified": true,
@@ -2147,7 +2243,8 @@
     "description": {
       "gl": "Actividade infantil da Reserva da Biosfera Ancares Lucenses. 15 prazas ofertadas; consultar dispoñibilidade no 982 227 813.",
       "es": "Actividad infantil de la Reserva de la Biosfera Ancares Lucenses. 15 plazas ofertadas; consultar disponibilidad en el 982 227 813."
-    }
+    },
+    "id": "qf-08477eb9190f87eec15a9961"
   },
   {
     "title": {
@@ -2168,7 +2265,8 @@
     "source_id": "uned:56679",
     "time": "10:00",
     "end_time": "12:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56679"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56679",
+    "id": "qf-c8b330b5a8515e1f6059d778"
   },
   {
     "title": {
@@ -2187,7 +2285,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-4e81fa4b07a3cd3e25d2ae0b"
   },
   {
     "title": {
@@ -2208,7 +2307,8 @@
     "source_id": "uned:56681",
     "time": "12:00",
     "end_time": "14:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56681"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56681",
+    "id": "qf-94307cd4cd541a38de496216"
   },
   {
     "title": {
@@ -2228,7 +2328,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
-    "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e"
+    "registration_url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e",
+    "id": "qf-22524481a9166cccf9818461"
   },
   {
     "title": {
@@ -2252,7 +2353,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-af92f839cf3b5638834095f7"
   },
   {
     "title": {
@@ -2270,7 +2372,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "time": "18:00",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-9de3656d57a9434a0d9e32a6"
   },
   {
     "title": {
@@ -2288,7 +2391,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-c1cbbfa0f6a7ba28edb876b3"
   },
   {
     "title": {
@@ -2307,7 +2411,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-fdacaf56c4f99124ef6a1790"
   },
   {
     "title": {
@@ -2331,7 +2436,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-40c184e58f732996004fb07d"
   },
   {
     "title": {
@@ -2349,7 +2455,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "time": "20:00",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-776da3065eaeef7ace2b4819"
   },
   {
     "title": {
@@ -2367,7 +2474,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-15553a32c5ba654e186bc25b"
   },
   {
     "title": {
@@ -2386,7 +2494,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-2a4c596d8119d81d3db7ba78"
   },
   {
     "title": {
@@ -2410,7 +2519,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-2609fbbe274c277572543348"
   },
   {
     "title": {
@@ -2429,7 +2539,8 @@
     "verified_on": "2026-12-17",
     "time": "17:00",
     "end_time": "19:00",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-5a1e9dd949d30f5efb75b902"
   },
   {
     "title": {
@@ -2447,7 +2558,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "time": "18:00",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-3719a45c1df23c3a7ed61c1b"
   },
   {
     "title": {
@@ -2465,7 +2577,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-fe402c26d6f76f4ab7c2d71c"
   },
   {
     "title": {
@@ -2483,7 +2596,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-260ab6f79fea49944288d7ed"
   },
   {
     "title": {
@@ -2498,7 +2612,8 @@
     "source_url": "https://concellodeguitiriz.com/guitiriz-presenta-unha-variada-programacion-de-nadal-con-mais-dunha-vintena-de-actividades/",
     "verified": true,
     "verified_on": "2026-12-19",
-    "modality": "presencial"
+    "modality": "presencial",
+    "id": "qf-2b99c6c46947add85b970e2c"
   },
   {
     "title": {
@@ -2518,7 +2633,8 @@
     "registration_deadline": "2026-12-27",
     "time": "16:35",
     "registration_url": "https://ccnorte.com/",
-    "organizer": "Club Fluvial de Lugo"
+    "organizer": "Club Fluvial de Lugo",
+    "id": "qf-5c4a06c855c14ab9722f5f51"
   },
   {
     "title": {
@@ -2538,7 +2654,8 @@
     "registration_deadline": "2026-12-27",
     "time": "16:45",
     "registration_url": "https://ccnorte.com/",
-    "organizer": "Club Fluvial de Lugo"
+    "organizer": "Club Fluvial de Lugo",
+    "id": "qf-b96d5cd0848b19881cb779be"
   },
   {
     "title": {
@@ -2558,7 +2675,8 @@
     "registration_deadline": "2026-12-27",
     "time": "17:05",
     "registration_url": "https://ccnorte.com/",
-    "organizer": "Club Fluvial de Lugo"
+    "organizer": "Club Fluvial de Lugo",
+    "id": "qf-095550e41d2c193af13b6751"
   },
   {
     "title": {
@@ -2582,7 +2700,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-c5a8d4cb6d4f63a866722585"
   },
   {
     "title": {
@@ -2603,7 +2722,8 @@
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
     "source_id": "ataquilla:x3an04yy-alabama-gospel-choir",
-    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/gospel/827-auditorio-fuxan-os-ventos/x3an04yy-alabama-gospel-choir"
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/gospel/827-auditorio-fuxan-os-ventos/x3an04yy-alabama-gospel-choir",
+    "id": "qf-48ff73f609ad727c9f36c929"
   },
   {
     "title": {
@@ -2621,7 +2741,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "registration_url": "https://xuventudelugo.gal/",
-    "organizer": "Xuventude Lugo"
+    "organizer": "Xuventude Lugo",
+    "id": "qf-6f247a1dfe1bf0ba54395d7b"
   },
   {
     "title": {
@@ -2640,7 +2761,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-05cdeca9b3fb94b1c2565fda"
   },
   {
     "title": {
@@ -2663,7 +2785,8 @@
     },
     "time": "11:00",
     "end_time": "12:30",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-dc53580ae3c9f1a8539ddcfb"
   },
   {
     "title": {
@@ -2682,7 +2805,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "organizer": "Museo Universitario Domus do Mitreo",
-    "registration_info": "Reserva: museomitreo.lugo@fundacionusc.gal. Incluído na entrada."
+    "registration_info": "Reserva: museomitreo.lugo@fundacionusc.gal. Incluído na entrada.",
+    "id": "qf-98b122a53a45a8a55c685b3e"
   },
   {
     "title": {
@@ -2705,7 +2829,8 @@
     },
     "time": "12:30",
     "end_time": "14:00",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-cf8e72f631324751e02e9e96"
   },
   {
     "title": {
@@ -2729,7 +2854,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-e2426d70bb9cb46754cb322c"
   },
   {
     "title": {
@@ -2747,7 +2873,8 @@
     "modality": "presencial",
     "verified": true,
     "verified_on": "2026-12-18",
-    "time": "19:00"
+    "time": "19:00",
+    "id": "qf-5b85474efc05c831ec0b7af1"
   },
   {
     "title": {
@@ -2765,7 +2892,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "registration_url": "https://xuventudelugo.gal/",
-    "organizer": "Xuventude Lugo"
+    "organizer": "Xuventude Lugo",
+    "id": "qf-d731df24716f2aadc6e4500f"
   },
   {
     "title": {
@@ -2784,7 +2912,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-1585130eb18f132940eed3be"
   },
   {
     "title": {
@@ -2807,7 +2936,8 @@
     },
     "time": "11:00",
     "end_time": "12:30",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-01cf127ae5f724f2f249a03f"
   },
   {
     "title": {
@@ -2830,7 +2960,8 @@
     },
     "time": "12:30",
     "end_time": "14:00",
-    "organizer": "O Vello Cárcere"
+    "organizer": "O Vello Cárcere",
+    "id": "qf-2a2654029adb375329ed3cc9"
   },
   {
     "title": {
@@ -2854,7 +2985,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-960bee6edf1830920589512e"
   },
   {
     "title": {
@@ -2872,7 +3004,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "time": "18:00",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-428fdae5004f9f9d8fcfce64"
   },
   {
     "title": {
@@ -2891,7 +3024,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-197c89a8f09e0ea1d173f17d"
   },
   {
     "title": {
@@ -2915,7 +3049,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-f34ea0e799a61166cc7dc579"
   },
   {
     "title": {
@@ -2933,7 +3068,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "time": "20:00",
-    "organizer": "Concello de Monforte de Lemos"
+    "organizer": "Concello de Monforte de Lemos",
+    "id": "qf-df63af8330dfb8988a46b526"
   },
   {
     "title": {
@@ -2954,7 +3090,8 @@
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
     "source_id": "ataquilla:x3amm345-galicia-magic-fest-viveiro",
-    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/festivales_magia/568-teatro-pastor-diaz/x3amm345-galicia-magic-fest-viveiro"
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/festivales_magia/568-teatro-pastor-diaz/x3amm345-galicia-magic-fest-viveiro",
+    "id": "qf-1b2672325aed386593a1660f"
   },
   {
     "title": {
@@ -2972,7 +3109,8 @@
     "source_url": "https://concellodelugo.gal/gl/novas/o-concello-achega-o-nadal-aos-barrios-de-lugo-con-propostas-para-gozar-en-familia-e-apoiar-o",
     "verified": true,
     "verified_on": "2026-12-17",
-    "organizer": "Concello de Lugo"
+    "organizer": "Concello de Lugo",
+    "id": "qf-c2b6ba6f0c24379de5a570c3"
   },
   {
     "title": {
@@ -2990,7 +3128,8 @@
     "verified": true,
     "verified_on": "2026-12-17",
     "registration_url": "https://xuventudelugo.gal/",
-    "organizer": "Xuventude Lugo"
+    "organizer": "Xuventude Lugo",
+    "id": "qf-a4553214b0237862b96d3ccd"
   },
   {
     "title": {
@@ -3014,7 +3153,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-3bf8f2bb7aec71c19a84e8ef"
   },
   {
     "title": {
@@ -3035,7 +3175,8 @@
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
     "source_id": "ataquilla:x3an03cx-johann-strauss",
-    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_clasica/827-auditorio-fuxan-os-ventos/x3an03cx-johann-strauss-gran-concierto-de-ano-nuevo"
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_clasica/827-auditorio-fuxan-os-ventos/x3an03cx-johann-strauss-gran-concierto-de-ano-nuevo",
+    "id": "qf-435fdd8ddec49bf305173f62"
   },
   {
     "title": {
@@ -3059,7 +3200,8 @@
     "description": {
       "gl": "Entrada 9 €. Bono de grupo de 10 persoas 80 €, válido para un só día. Servizo de cafetaría e festas de aniversario.",
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
-    }
+    },
+    "id": "qf-53c06043414ce27588e651a2"
   },
   {
     "title": {
@@ -3080,7 +3222,8 @@
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
     "source_id": "ataquilla:x3an0hmt-galicia-magic",
-    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/infantil_espectaculo-de-magia/827-auditorio-fuxan-os-ventos/x3an0hmt-galicia-magic-fest-lugo"
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/infantil_espectaculo-de-magia/827-auditorio-fuxan-os-ventos/x3an0hmt-galicia-magic-fest-lugo",
+    "id": "qf-18de56502b5da810267015f7"
   },
   {
     "title": {
@@ -3303,7 +3446,8 @@
         "time": "16:00",
         "end_time": "20:00"
       }
-    ]
+    ],
+    "id": "qf-ec66b40945b04f46b0ebe428"
   },
   {
     "title": {
@@ -3348,7 +3492,8 @@
         "time": "16:30",
         "end_time": "19:30"
       }
-    ]
+    ],
+    "id": "qf-d9a96cb69334dd1486796edc"
   },
   {
     "title": {
@@ -3393,7 +3538,8 @@
         "time": "17:00",
         "end_time": "19:30"
       }
-    ]
+    ],
+    "id": "qf-fbedf4b3f1ff90608b0b938a"
   },
   {
     "title": {
@@ -3433,7 +3579,8 @@
     ],
     "time": "18:45",
     "end_time": "20:15",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56157"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56157",
+    "id": "qf-528e0a931f25dbea7976ae59"
   },
   {
     "title": {
@@ -3450,7 +3597,8 @@
     "source_url": "https://www.cultura.gal/gl/nova/129281",
     "verified": true,
     "verified_on": "2026-12-19",
-    "modality": "presencial"
+    "modality": "presencial",
+    "id": "qf-61057207abee64a6b760b1a1"
   },
   {
     "title": {
@@ -3471,7 +3619,8 @@
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
     "source_id": "ataquilla:x3an6bgj-retranca",
-    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/humor_monologos/827-auditorio-fuxan-os-ventos/x3an6bgj-xvii-noites-de-retranca"
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/humor_monologos/827-auditorio-fuxan-os-ventos/x3an6bgj-xvii-noites-de-retranca",
+    "id": "qf-496734210a58765381e9ca49"
   },
   {
     "title": {
@@ -3492,7 +3641,8 @@
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
     "source_id": "ataquilla:x3an05eq-lago",
-    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/danza/827-auditorio-fuxan-os-ventos/x3an05eq-el-lago-de-los-cisnes"
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/danza/827-auditorio-fuxan-os-ventos/x3an05eq-el-lago-de-los-cisnes",
+    "id": "qf-72420ec73d1bccad67610c53"
   },
   {
     "title": {
@@ -3513,7 +3663,8 @@
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
     "source_id": "ataquilla:x3amnq15-siglo",
-    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/infantil-familiar_musical-infantil/224-auditorio-municipal-gustavo-freire/x3amnq15-un-siglo-de-magia-"
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/infantil-familiar_musical-infantil/224-auditorio-municipal-gustavo-freire/x3amnq15-un-siglo-de-magia-",
+    "id": "qf-e27248e8223686046b7b5d93"
   },
   {
     "title": {
@@ -3534,7 +3685,8 @@
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
     "source_id": "ataquilla:x3amnp8n-donde",
-    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/teatro_musical/224-auditorio-municipal-gustavo-freire/x3amnp8n-donde-estabas-entonces-"
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/teatro_musical/224-auditorio-municipal-gustavo-freire/x3amnp8n-donde-estabas-entonces-",
+    "id": "qf-2ed44caadee768f81fd369d2"
   },
   {
     "title": {
@@ -3555,7 +3707,8 @@
     "source_id": "uned:56979",
     "time": "17:00",
     "end_time": "19:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56979"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56979",
+    "id": "qf-31acdff4543f2c1efdc4a1ba"
   },
   {
     "title": {
@@ -3576,7 +3729,8 @@
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
     "source_id": "ataquilla:x3an08hy-john",
-    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_clasica/827-auditorio-fuxan-os-ventos/x3an08hy-john-williams-26-hans-zimmer"
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_clasica/827-auditorio-fuxan-os-ventos/x3an08hy-john-williams-26-hans-zimmer",
+    "id": "qf-543f988945498ae7627b81fc"
   },
   {
     "title": {
@@ -3597,7 +3751,8 @@
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
     "source_id": "ataquilla:x3an07kj-carmina",
-    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_opera/827-auditorio-fuxan-os-ventos/x3an07kj-carmina-burana2c-orff-26-concierto-de-aranjuez2c-rodrigo"
+    "original_image_url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos_opera/827-auditorio-fuxan-os-ventos/x3an07kj-carmina-burana2c-orff-26-concierto-de-aranjuez2c-rodrigo",
+    "id": "qf-0afcf8e21244a5242909653f"
   },
   {
     "title": {
@@ -3672,7 +3827,8 @@
     ],
     "time": "10:00",
     "end_time": "12:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56395"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56395",
+    "id": "qf-c0a1baedebcb6deb93719760"
   },
   {
     "title": {
@@ -3717,7 +3873,8 @@
         "time": "18:00",
         "end_time": "20:30"
       }
-    ]
+    ],
+    "id": "qf-632a13974c56999b5fe294ea"
   },
   {
     "title": {
@@ -3762,7 +3919,8 @@
     ],
     "time": "17:00",
     "end_time": "20:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57197"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57197",
+    "id": "qf-084a429e9bf4011cd36c5b23"
   },
   {
     "title": {
@@ -3812,7 +3970,8 @@
     ],
     "time": "17:00",
     "end_time": "19:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57179"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57179",
+    "id": "qf-78d3f5a868a72f11e1939815"
   },
   {
     "title": {
@@ -3855,7 +4014,8 @@
         "end_time": "14:00"
       }
     ],
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54239"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54239",
+    "id": "qf-cfd36544ade8b21584fee8fd"
   },
   {
     "title": {
@@ -3905,7 +4065,8 @@
         "time": "17:00",
         "end_time": "19:00"
       }
-    ]
+    ],
+    "id": "qf-bfcbe8b95a54f6eaa3f59270"
   },
   {
     "title": {
@@ -3926,7 +4087,8 @@
     "verified_on": "2026-12-17",
     "organizer": "Programación en Ataquilla",
     "source_id": "ataquilla:x3am7dcn-zigarros",
-    "original_image_url": "https://entradas.ataquilla.com/en/ventaentradas/conciertos_rock/548-sala-tebras/x3am7dcn-los-zigarros-concierto-lugo"
+    "original_image_url": "https://entradas.ataquilla.com/en/ventaentradas/conciertos_rock/548-sala-tebras/x3am7dcn-los-zigarros-concierto-lugo",
+    "id": "qf-ff389189141031c2f1531d59"
   },
   {
     "title": {
@@ -3969,7 +4131,8 @@
         "end_time": "19:30"
       }
     ],
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57447"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57447",
+    "id": "qf-7b48731c9687a560ce84de7f"
   },
   {
     "title": {
@@ -3988,7 +4151,8 @@
     "verified_on": "2026-12-19",
     "organizer": "UNED Lugo",
     "source_id": "uned:57579",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57579"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57579",
+    "id": "qf-8600350f5b4d7ded047a0f88"
   },
   {
     "title": {
@@ -4023,7 +4187,8 @@
     ],
     "time": "16:00",
     "end_time": "20:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55237"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55237",
+    "id": "qf-f45ba289fa2289f6fea957e1"
   },
   {
     "title": {
@@ -4068,7 +4233,8 @@
     ],
     "time": "17:00",
     "end_time": "20:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57455"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57455",
+    "id": "qf-1c789b94dcdd1f894b568d55"
   },
   {
     "title": {
@@ -4153,7 +4319,8 @@
     ],
     "time": "09:30",
     "end_time": "11:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54843"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54843",
+    "id": "qf-7224e8b778d66bfbbc160346"
   },
   {
     "title": {
@@ -4238,7 +4405,8 @@
     ],
     "time": "12:00",
     "end_time": "13:30",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54801"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54801",
+    "id": "qf-38ef9f417374beb8fdd952fa"
   },
   {
     "title": {
@@ -4298,7 +4466,8 @@
     ],
     "time": "10:00",
     "end_time": "12:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56381"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56381",
+    "id": "qf-f388087fe96c39daef9e9f7b"
   },
   {
     "title": {
@@ -4343,7 +4512,8 @@
         "time": "17:00",
         "end_time": "19:30"
       }
-    ]
+    ],
+    "id": "qf-82acb51fe05df9ceb1e46626"
   },
   {
     "title": {
@@ -4388,7 +4558,8 @@
         "time": "15:30",
         "end_time": "20:30"
       }
-    ]
+    ],
+    "id": "qf-321083fc9dc6ca15e52b7ff4"
   },
   {
     "title": {
@@ -4431,7 +4602,8 @@
         "end_time": "20:30"
       }
     ],
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57451"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57451",
+    "id": "qf-815d0ca1fd7eebf2da2ef4f5"
   },
   {
     "title": {
@@ -4452,7 +4624,8 @@
     "source_id": "uned:56839",
     "time": "19:00",
     "end_time": "20:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56839"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56839",
+    "id": "qf-597060ef92f5ee441bec5793"
   },
   {
     "title": {
@@ -4475,7 +4648,8 @@
     "date_type": "range",
     "time": "10:00",
     "end_time": "12:30",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56821"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56821",
+    "id": "qf-aa73c427f10a156f1883aa74"
   },
   {
     "title": {
@@ -4540,7 +4714,8 @@
     ],
     "time": "10:00",
     "end_time": "12:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56939"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56939",
+    "id": "qf-8798ce43208d63c72fa44c94"
   },
   {
     "title": {
@@ -4580,7 +4755,8 @@
     ],
     "time": "16:30",
     "end_time": "20:30",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55685"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55685",
+    "id": "qf-4b0169deb353e4d0df17c0cc"
   },
   {
     "title": {
@@ -4615,7 +4791,8 @@
     ],
     "time": "16:00",
     "end_time": "21:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55043"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55043",
+    "id": "qf-ccbd068cea2c17ecc948f917"
   },
   {
     "title": {
@@ -4650,7 +4827,8 @@
     ],
     "time": "16:00",
     "end_time": "21:00",
-    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57543"
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57543",
+    "id": "qf-4d2c295012d7985f24b3f40c"
   },
   {
     "title": {
@@ -4670,7 +4848,8 @@
     "price": null,
     "tags": [
       "Festas"
-    ]
+    ],
+    "id": "qf-eb213f4d2e5a67140bda3485"
   },
   {
     "title": {
@@ -4695,7 +4874,8 @@
     "description": {
       "gl": "Sesión DJ. Terceiro tramo de venda desde o 15 de decembro.",
       "es": "Sesión DJ. Tercer tramo de venta desde el 15 de diciembre."
-    }
+    },
+    "id": "qf-eece02ba03ce190034c67fbc"
   },
   {
     "title": {
@@ -4721,7 +4901,8 @@
       "gl": "Rock e indie. Horario anunciado pola sala; confirma a hora do comezo.",
       "es": "Rock e indie. Horario anunciado por la sala; confirma la hora de comienzo."
     },
-    "price_type": "from"
+    "price_type": "from",
+    "id": "qf-ff8ddd70d6db109f0d480889"
   },
   {
     "title": {
@@ -4746,7 +4927,8 @@
     "description": {
       "gl": "Metal alternativo e hip hop galego.",
       "es": "Metal alternativo y hip hop gallego."
-    }
+    },
+    "id": "qf-6f4a36e76d3a398bcbd28887"
   },
   {
     "title": {
@@ -4772,7 +4954,8 @@
       "gl": "Folk e rock. Entrada anticipada 24 €; billeteira 28 €.",
       "es": "Folk y rock. Entrada anticipada 24 €; taquilla 28 €."
     },
-    "price_type": "from"
+    "price_type": "from",
+    "id": "qf-1a716b37e98691cea342344d"
   },
   {
     "title": {
@@ -4798,7 +4981,8 @@
       "gl": "Post-punk e rock. Entrada anticipada 16 €; billeteira 20 €.",
       "es": "Post-punk y rock. Entrada anticipada 16 €; taquilla 20 €."
     },
-    "price_type": "from"
+    "price_type": "from",
+    "id": "qf-b2533af99471faeb17140e9f"
   },
   {
     "title": {
@@ -4823,7 +5007,8 @@
     "description": {
       "gl": "Con Antón Reixa, Lois Pérez e Nuno Pico.",
       "es": "Con Antón Reixa, Lois Pérez y Nuno Pico."
-    }
+    },
+    "id": "qf-5231f11676d129b6a08f8d6f"
   },
   {
     "title": {
@@ -4844,7 +5029,8 @@
     "organizer": "Club Clavicémbalo",
     "tags": [
       "Teatro"
-    ]
+    ],
+    "id": "qf-f5789552db4e1f3d9336ba36"
   },
   {
     "title": {
@@ -4865,7 +5051,8 @@
     "organizer": "Club Clavicémbalo",
     "tags": [
       "Concertos"
-    ]
+    ],
+    "id": "qf-b63a65cc00ce4c69e30c7fb6"
   },
   {
     "title": {
@@ -4889,7 +5076,8 @@
       "gl": "Sesión DJ para maiores de 18 anos; noite do 31 de decembro ao 1 de xaneiro.",
       "es": "Sesión DJ para mayores de 18 años; noche del 31 de diciembre al 1 de enero."
     },
-    "price_type": "from"
+    "price_type": "from",
+    "id": "qf-fec95bff7651b33287b7aee6"
   },
   {
     "title": {
@@ -4915,7 +5103,8 @@
       "gl": "Tributo a Los Suaves. Apertura ás 21:00.",
       "es": "Tributo a Los Suaves. Apertura a las 21:00."
     },
-    "price_type": "from"
+    "price_type": "from",
+    "id": "qf-db660cc45fba410f43171f4d"
   },
   {
     "title": {
@@ -4941,7 +5130,8 @@
       "gl": "Loita libre en directo. Apertura ás 20:30.",
       "es": "Lucha libre en directo. Apertura a las 20:30."
     },
-    "price_type": "from"
+    "price_type": "from",
+    "id": "qf-f9818088d37ae7ada1f5a5cd"
   },
   {
     "title": {
@@ -4967,7 +5157,8 @@
     "description": {
       "gl": "Verbena anunciada no cartel da comisión para a Festa de Santo Estevo. Hai sesión vermú anunciada; a formación e o horario non están confirmados.",
       "es": "Verbena anunciada en el cartel de la comisión para la Fiesta de San Esteban. Se anuncia sesión vermú; formación y horario sin confirmar."
-    }
+    },
+    "id": "qf-b5494180bf73932ec89f1191"
   },
   {
     "title": {
@@ -4992,7 +5183,8 @@
       "gl": "Anxo Moure co Apalpador, Os Quinquilláns («Velada Rosaliana»), Bico da Balouta, Os de Armando da Baña e Xílgaros de Andaina, Iolanda Aldrei, Iria Rei, Carmel & Denis, Eladio e Curra e Xosé Mosqueira. Trae algo para compartir na merenda-cea.",
       "es": "Anxo Moure con el Apalpador, Os Quinquilláns («Velada Rosaliana»), Bico da Balouta, Os de Armando da Baña y Xílgaros de Andaina, Iolanda Aldrei, Iria Rei, Carmel & Denis, Eladio y Curra y Xosé Mosqueira. Lleva algo para compartir en la merienda-cena."
     },
-    "source_id": "manual:nadal2026:Agolada:solsticio-de-inverno-na-eira-2026:2026-12-21"
+    "source_id": "manual:nadal2026:Agolada:solsticio-de-inverno-na-eira-2026:2026-12-21",
+    "id": "qf-d8da234085fcb1b1bc15512b"
   },
   {
     "title": {
@@ -5017,7 +5209,8 @@
       "gl": "Conversa de Sara Meijide coa xornalista vilalbesa María Lamela.",
       "es": "Conversación de Sara Meijide con la periodista de Vilalba María Lamela."
     },
-    "source_id": "manual:nadal2026:Lugo:muller-e-television-conversa-con-maria-lamela:2026-12-21"
+    "source_id": "manual:nadal2026:Lugo:muller-e-television-conversa-con-maria-lamela:2026-12-21",
+    "id": "qf-9925288b0ad29a9042782e74"
   },
   {
     "title": {
@@ -5343,7 +5536,8 @@
       "gl": "Casetas, obradoiros e espectáculos. Pechado 25 de decembro e 1 de xaneiro; algunhas casetas poden ampliar o horario.",
       "es": "Casetas, talleres y espectáculos. Cerrado el 25 de diciembre y el 1 de enero; algunas casetas pueden ampliar el horario."
     },
-    "source_id": "manual:nadal2026:Lugo:mercado-de-nadal:2026-12-04"
+    "source_id": "manual:nadal2026:Lugo:mercado-de-nadal:2026-12-04",
+    "id": "qf-f0053b953489a5dc95b01301"
   },
   {
     "title": {
@@ -5385,7 +5579,8 @@
         "end_time": "14:00"
       }
     ],
-    "source_id": "manual:nadal2026:Lugo:visita-do-apalpador:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:visita-do-apalpador:2026-12-20",
+    "id": "qf-bdfa1c1b24ed017d97b447d4"
   },
   {
     "title": {
@@ -5432,7 +5627,8 @@
         "end_time": "14:00"
       }
     ],
-    "source_id": "manual:nadal2026:Lugo:visita-de-papa-noel:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:visita-de-papa-noel:2026-12-20",
+    "id": "qf-6efae02fb769e223ded98215"
   },
   {
     "title": {
@@ -5504,7 +5700,8 @@
         "end_time": "20:00"
       }
     ],
-    "source_id": "manual:nadal2026:Lugo:visita-do-emisario-real:2026-12-26"
+    "source_id": "manual:nadal2026:Lugo:visita-do-emisario-real:2026-12-26",
+    "id": "qf-4213155c00bfd5a2631f7d1c"
   },
   {
     "title": {
@@ -5541,7 +5738,8 @@
         "end_time": "20:00"
       }
     ],
-    "source_id": "manual:nadal2026:Lugo:chocolatada-solidaria:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:chocolatada-solidaria:2026-12-20",
+    "id": "qf-134eb77c95415779540a8f9a"
   },
   {
     "title": {
@@ -5583,7 +5781,8 @@
         "end_time": "12:00"
       }
     ],
-    "source_id": "manual:nadal2026:Lugo:xogos-tradicionais:2026-12-26"
+    "source_id": "manual:nadal2026:Lugo:xogos-tradicionais:2026-12-26",
+    "id": "qf-95e69a2e38c111e3e5f0c32c"
   },
   {
     "title": {
@@ -5624,7 +5823,8 @@
       "gl": "Música apagada, luces fixas e entrada reducida.",
       "es": "Música apagada, luces fijas y aforo reducido."
     },
-    "source_id": "manual:nadal2026:Lugo:mercado-de-nadal-horario-de-baixo-estimulo-sensorial:2026-12-23"
+    "source_id": "manual:nadal2026:Lugo:mercado-de-nadal-horario-de-baixo-estimulo-sensorial:2026-12-23",
+    "id": "qf-65e50b52852f891673d195da"
   },
   {
     "title": {
@@ -5654,7 +5854,8 @@
         "time": "12:00"
       }
     ],
-    "source_id": "manual:nadal2026:Lugo:obradoiro-grilanda-de-flores-secas:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:obradoiro-grilanda-de-flores-secas:2026-12-20",
+    "id": "qf-fd06c2072683eb05dd548790"
   },
   {
     "title": {
@@ -5684,7 +5885,8 @@
         "time": "12:00"
       }
     ],
-    "source_id": "manual:nadal2026:Lugo:obradoiro-galletas-de-nadal-sen-comida-:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:obradoiro-galletas-de-nadal-sen-comida-:2026-12-20",
+    "id": "qf-a15e3164d1db5c521d1cb356"
   },
   {
     "title": {
@@ -5718,7 +5920,8 @@
         "time": "12:00"
       }
     ],
-    "source_id": "manual:nadal2026:Lugo:obradoiro-arbore-de-pinas:2026-12-21"
+    "source_id": "manual:nadal2026:Lugo:obradoiro-arbore-de-pinas:2026-12-21",
+    "id": "qf-00aeb8750af1d45d2f409e06"
   },
   {
     "title": {
@@ -5752,7 +5955,8 @@
         "time": "12:00"
       }
     ],
-    "source_id": "manual:nadal2026:Lugo:obradoiro-adornos-de-carton:2026-12-22"
+    "source_id": "manual:nadal2026:Lugo:obradoiro-adornos-de-carton:2026-12-22",
+    "id": "qf-b31a57aaf4145eafc92f1ffe"
   },
   {
     "title": {
@@ -5771,7 +5975,8 @@
     "verified_on": "2026-12-20",
     "organizer": "Concello de Lugo",
     "source_id": "manual:nadal2026:Lugo:obradoiro-coroa-de-rolos-de-carton:2026-12-24",
-    "time": "12:00"
+    "time": "12:00",
+    "id": "qf-ba30fd648a26de1028f7f1ce"
   },
   {
     "title": {
@@ -5790,7 +5995,8 @@
     "verified_on": "2026-12-20",
     "organizer": "Concello de Lugo",
     "source_id": "manual:nadal2026:Lugo:obradoiro-marcapaxinas:2026-12-26",
-    "time": "12:00"
+    "time": "12:00",
+    "id": "qf-868b4138de107010a1a0a293"
   },
   {
     "title": {
@@ -5809,7 +6015,8 @@
     "verified_on": "2026-12-20",
     "organizer": "Concello de Lugo",
     "source_id": "manual:nadal2026:Lugo:obradoiro-postais-de-nadal:2026-12-27",
-    "time": "12:00"
+    "time": "12:00",
+    "id": "qf-d6b30f1f40994df40ca80fc4"
   },
   {
     "title": {
@@ -5839,7 +6046,8 @@
         "time": "17:00"
       }
     ],
-    "source_id": "manual:nadal2026:Lugo:obradoiro-reno-con-pinzas:2026-12-28"
+    "source_id": "manual:nadal2026:Lugo:obradoiro-reno-con-pinzas:2026-12-28",
+    "id": "qf-79cdf22b85c6625316593cc3"
   },
   {
     "title": {
@@ -5858,7 +6066,8 @@
     "verified_on": "2026-12-20",
     "organizer": "Concello de Lugo",
     "source_id": "manual:nadal2026:Lugo:obradoiro-estampacion-natural:2026-12-29",
-    "time": "12:00"
+    "time": "12:00",
+    "id": "qf-7dfbb7e9b5759e12a12ace77"
   },
   {
     "title": {
@@ -5877,7 +6086,8 @@
     "verified_on": "2026-12-20",
     "organizer": "Concello de Lugo",
     "source_id": "manual:nadal2026:Lugo:obradoiro-adornos-reciclados:2026-12-30",
-    "time": "12:00"
+    "time": "12:00",
+    "id": "qf-b18846fe840502c9a6d63e6c"
   },
   {
     "title": {
@@ -5896,7 +6106,8 @@
     "verified_on": "2026-12-20",
     "organizer": "Concello de Lugo",
     "source_id": "manual:nadal2026:Lugo:obradoiro-portafotos:2026-12-31",
-    "time": "12:00"
+    "time": "12:00",
+    "id": "qf-a177ee51cc3f9c97aa3105c4"
   },
   {
     "title": {
@@ -5915,7 +6126,8 @@
     "verified_on": "2026-12-20",
     "organizer": "Concello de Lugo",
     "source_id": "manual:nadal2026:Lugo:obradoiro-arbore-de-carton:2027-01-02",
-    "time": "12:00"
+    "time": "12:00",
+    "id": "qf-f34a8c211e0bf6ac3948bb52"
   },
   {
     "title": {
@@ -5947,7 +6159,8 @@
         "end_time": "18:30"
       }
     ],
-    "source_id": "manual:nadal2026:Lugo:espazo-para-asociacions:2026-12-21"
+    "source_id": "manual:nadal2026:Lugo:espazo-para-asociacions:2026-12-21",
+    "id": "qf-ba00ce4cf0a5ca1383e66f25"
   },
   {
     "title": {
@@ -5966,7 +6179,8 @@
     "verified_on": "2026-12-20",
     "organizer": "Concello de Lugo",
     "time": "18:30",
-    "source_id": "manual:nadal2026:Lugo:teatro-didi-e-o-roubo-do-nadal:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:teatro-didi-e-o-roubo-do-nadal:2026-12-20",
+    "id": "qf-2457dd64cd7d0b220612b754"
   },
   {
     "title": {
@@ -5985,7 +6199,8 @@
     "verified_on": "2026-12-20",
     "organizer": "Concello de Lugo",
     "time": "19:00",
-    "source_id": "manual:nadal2026:Lugo:contacontos-a-historia-do-4-rei-mago:2026-12-28"
+    "source_id": "manual:nadal2026:Lugo:contacontos-a-historia-do-4-rei-mago:2026-12-28",
+    "id": "qf-b03bd091398074f9a4625dea"
   },
   {
     "title": {
@@ -6004,7 +6219,8 @@
     "verified_on": "2026-12-20",
     "organizer": "Concello de Lugo",
     "time": "18:30",
-    "source_id": "manual:nadal2026:Lugo:contacontos-don-nevado-e-os-copitos:2026-12-30"
+    "source_id": "manual:nadal2026:Lugo:contacontos-don-nevado-e-os-copitos:2026-12-30",
+    "id": "qf-b563360235a2ac99ffeee449"
   },
   {
     "title": {
@@ -6027,7 +6243,8 @@
     "tags": [
       "Concertos"
     ],
-    "source_id": "manual:nadal2026:Lugo:concerto-de-juan-emilio-padron:2027-01-02"
+    "source_id": "manual:nadal2026:Lugo:concerto-de-juan-emilio-padron:2027-01-02",
+    "id": "qf-6733e83aba8e3cabd93795c6"
   },
   {
     "title": {
@@ -6057,7 +6274,8 @@
         "time": "18:30"
       }
     ],
-    "source_id": "manual:nadal2026:Lugo:maxia-mago-deimi:2026-12-29"
+    "source_id": "manual:nadal2026:Lugo:maxia-mago-deimi:2026-12-29",
+    "id": "qf-953be06d1a836cf8018ff3ee"
   },
   {
     "title": {
@@ -6263,7 +6481,8 @@
       "gl": "Entradas gratuítas en comercios e hostalaría colaboradores coas compras ou consumicións e no quiosco da Praza Maior. Baixo estímulo de 12 a 13 h os días 21, 23, 26, 28 e 30 de decembro e 2 e 4 de xaneiro. Pecha 25/12 e 1/1.",
       "es": "Entradas gratuitas en comercios y hostelería colaboradores con compras o consumiciones y en el quiosco de la Plaza Mayor. Baja estimulación de 12 a 13 h los días 21, 23, 26, 28 y 30 de diciembre y 2 y 4 de enero. Cerrado 25/12 y 1/1."
     },
-    "source_id": "manual:nadal2026:Lugo:carrusel-de-nadal-praza-do-ferrol:2026-12-18"
+    "source_id": "manual:nadal2026:Lugo:carrusel-de-nadal-praza-do-ferrol:2026-12-18",
+    "id": "qf-694ce7312e3f4cf144f830e8"
   },
   {
     "title": {
@@ -6469,7 +6688,8 @@
       "gl": "Entradas gratuítas en comercios e hostalaría colaboradores coas compras ou consumicións e no quiosco da Praza Maior. Baixo estímulo de 12 a 13 h os días 21, 23, 26, 28 e 30 de decembro e 2 e 4 de xaneiro. Pecha 25/12 e 1/1.",
       "es": "Entradas gratuitas en comercios y hostelería colaboradores con compras o consumiciones y en el quiosco de la Plaza Mayor. Baja estimulación de 12 a 13 h los días 21, 23, 26, 28 y 30 de diciembre y 2 y 4 de enero. Cerrado 25/12 y 1/1."
     },
-    "source_id": "manual:nadal2026:Lugo:carrusel-de-nadal-praza-da-milagrosa:2026-12-18"
+    "source_id": "manual:nadal2026:Lugo:carrusel-de-nadal-praza-da-milagrosa:2026-12-18",
+    "id": "qf-f0dd58c6e9cd1ef4a55058a2"
   },
   {
     "title": {
@@ -6675,7 +6895,8 @@
       "gl": "Sen reserva nin tickets; acceso por orde de chegada con dous monitores. Pechado 25/12 e 1/1.",
       "es": "Sin reserva ni entradas; acceso por orden de llegada con dos monitores. Cerrado 25/12 y 1/1."
     },
-    "source_id": "manual:nadal2026:Lugo:trencino-recreativo-de-nadal:2026-12-18"
+    "source_id": "manual:nadal2026:Lugo:trencino-recreativo-de-nadal:2026-12-18",
+    "id": "qf-d6c9a44510c90d64b300e9e4"
   },
   {
     "title": {
@@ -6699,7 +6920,8 @@
       "gl": "Percorrido a pé de 2,25 km con catro escenarios, contos e letras para formar LUGO; dispoñible todo o día.",
       "es": "Recorrido a pie de 2,25 km con cuatro escenarios, cuentos y letras para formar LUGO; disponible todo el día."
     },
-    "source_id": "manual:nadal2026:Lugo:ruta-l-u-g-o-de-nadal:2026-12-04"
+    "source_id": "manual:nadal2026:Lugo:ruta-l-u-g-o-de-nadal:2026-12-04",
+    "id": "qf-b3609adb1fb3eb8d678e5639"
   },
   {
     "title": {
@@ -6723,7 +6945,8 @@
       "gl": "Programación diaria gratuíta: contacontos, obradoiros, espectáculos familiares e concertos de corais. Consulta o programa para horarios.",
       "es": "Programación diaria gratuita: cuentacuentos, talleres, espectáculos familiares y conciertos de corales. Consulta el programa para horarios."
     },
-    "source_id": "manual:nadal2026:Lugo:carpa-interxeracional-conto-de-nadal-:2026-12-19"
+    "source_id": "manual:nadal2026:Lugo:carpa-interxeracional-conto-de-nadal-:2026-12-19",
+    "id": "qf-3e28cec6f9bb1381e2301c82"
   },
   {
     "title": {
@@ -6749,7 +6972,8 @@
       "gl": "Conciliación: 21–23 decembro e 28 decembro–5 xaneiro. 1.ª quenda 3,09 €, 2.ª quenda 5,15 €. Inscrición presencial do 9 ao 11 de decembro.",
       "es": "Conciliación: 21–23 diciembre y 28 diciembre–5 enero. Primer turno 3,09 €, segundo turno 5,15 €. Inscripción presencial del 9 al 11 de diciembre."
     },
-    "source_id": "manual:nadal2026:Lugo:aulas-abertas-de-nadal:2026-12-21"
+    "source_id": "manual:nadal2026:Lugo:aulas-abertas-de-nadal:2026-12-21",
+    "id": "qf-ce2d967a1dbf8db8216a28ba"
   },
   {
     "title": {
@@ -6773,7 +6997,8 @@
       "gl": "Escaparates visibles do 23 de decembro ao 6 de xaneiro.",
       "es": "Escaparates visibles del 23 de diciembre al 6 de enero."
     },
-    "source_id": "manual:nadal2026:Lugo:concurso-de-escaparates-de-nadal:2026-12-23"
+    "source_id": "manual:nadal2026:Lugo:concurso-de-escaparates-de-nadal:2026-12-23",
+    "id": "qf-fdd991410c592f0029ab14bc"
   },
   {
     "title": {
@@ -6797,7 +7022,8 @@
       "gl": "Luns a venres 08:00–20:00; sábados 08:30–14:30.",
       "es": "Lunes a viernes 08:00–20:00; sábados 08:30–14:30."
     },
-    "source_id": "manual:nadal2026:Lugo:belen-de-playmobil:2026-12-04"
+    "source_id": "manual:nadal2026:Lugo:belen-de-playmobil:2026-12-04",
+    "id": "qf-3523a2b6a6e4baf16b280903"
   },
   {
     "title": {
@@ -6821,7 +7047,8 @@
       "gl": "10:00–14:00 e 16:30–19:30. Exposición xa en curso; consulta festivos.",
       "es": "10:00–14:00 y 16:30–19:30. Exposición ya en curso; consulta festivos."
     },
-    "source_id": "manual:nadal2026:Lugo:exposicion-universo-peripatetico-de-alberte-pereira:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:exposicion-universo-peripatetico-de-alberte-pereira:2026-12-20",
+    "id": "qf-06d8aa8ef2ae7af4a3b0fd82"
   },
   {
     "title": {
@@ -6845,7 +7072,8 @@
       "gl": "10:00–14:00 e 16:30–19:30. Exposición xa en curso; consulta festivos.",
       "es": "10:00–14:00 y 16:30–19:30. Exposición ya en curso; consulta festivos."
     },
-    "source_id": "manual:nadal2026:Lugo:exposicion-wallace-e-a-orixe-das-especies:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:exposicion-wallace-e-a-orixe-das-especies:2026-12-20",
+    "id": "qf-a9e9a397f97a49ba009e6941"
   },
   {
     "title": {
@@ -6869,7 +7097,8 @@
       "gl": "11:00–14:00 e 16:00–20:00. Exposición xa en curso; consulta festivos.",
       "es": "11:00–14:00 y 16:00–20:00. Exposición ya en curso; consulta festivos."
     },
-    "source_id": "manual:nadal2026:Lugo:exposicion-historias-de-rua-do-colectivo-ruando:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:exposicion-historias-de-rua-do-colectivo-ruando:2026-12-20",
+    "id": "qf-e93af1a5b17550e036044058"
   },
   {
     "title": {
@@ -6894,7 +7123,8 @@
       "es": "Cata de vinos gallegos y aperitivos con José Luis Pardo e Isabel Lozano. Mayores de 18 años, 25 plazas, inscripción previa."
     },
     "source_id": "manual:nadal2026:Lugo:harmonias-as-cegas-gran-cata-antes-da-noiteboa:2026-12-20",
-    "registration_info": "Inscrición previa a través do programa «Luces de Inverno»."
+    "registration_info": "Inscrición previa a través do programa «Luces de Inverno».",
+    "id": "qf-ccddbf31ad5eca909d2b5f72"
   },
   {
     "title": {
@@ -6918,7 +7148,8 @@
       "gl": "Obradoiro gratuíto de animación con Fernando Cortizo. Inscrición previa por correo.",
       "es": "Taller gratuito de animación con Fernando Cortizo. Inscripción previa por correo."
     },
-    "source_id": "manual:nadal2026:Lugo:obradoiro-de-animacion-stop-motion-con-fernando-cortizo:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:obradoiro-de-animacion-stop-motion-con-fernando-cortizo:2026-12-20",
+    "id": "qf-05d335af08fffa778d9259b7"
   },
   {
     "title": {
@@ -6942,7 +7173,8 @@
       "gl": "Moda vintage, arte e creacións únicas.",
       "es": "Moda vintage, arte y creaciones únicas."
     },
-    "source_id": "manual:nadal2026:Lugo:mercado-de-nadal-craft-tea:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:mercado-de-nadal-craft-tea:2026-12-20",
+    "id": "qf-edc5cef4192aeeb7023c99d3"
   },
   {
     "title": {
@@ -6964,7 +7196,8 @@
     "tags": [
       "Libros"
     ],
-    "source_id": "manual:nadal2026:Lugo:presentacion-e-sinatura-de-libros-de-raquel-arbeteta-e-cristina-prieto:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:presentacion-e-sinatura-de-libros-de-raquel-arbeteta-e-cristina-prieto:2026-12-20",
+    "id": "qf-356f727cdce06edd0d363795"
   },
   {
     "title": {
@@ -6982,7 +7215,8 @@
     "verified": true,
     "verified_on": "2026-12-20",
     "time": "17:00",
-    "source_id": "manual:nadal2026:Lugo:festa-de-nadal-das-gandaras:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:festa-de-nadal-das-gandaras:2026-12-20",
+    "id": "qf-e1fdc94cdebf12bcb15cc830"
   },
   {
     "title": {
@@ -7003,7 +7237,8 @@
     "tags": [
       "Libros"
     ],
-    "source_id": "manual:nadal2026:Lugo:presentacion-de-mas-alla-de-un-internado-de-samuel-martinez-fandino:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:presentacion-de-mas-alla-de-un-internado-de-samuel-martinez-fandino:2026-12-20",
+    "id": "qf-500b4e04c432d1f1f349b370"
   },
   {
     "title": {
@@ -7029,7 +7264,8 @@
       "gl": "Xunto ao coro de nenos da Banda Filharmónica.",
       "es": "Junto al coro infantil de la Banda Filarmónica."
     },
-    "source_id": "manual:nadal2026:Lugo:concerto-de-nadal-do-orfeon-lucense:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:concerto-de-nadal-do-orfeon-lucense:2026-12-20",
+    "id": "qf-7b26c8634fc9b50b5a07dc7f"
   },
   {
     "title": {
@@ -7051,7 +7287,8 @@
     "tags": [
       "Concertos"
     ],
-    "source_id": "manual:nadal2026:Lugo:alma-selene-cantos-de-navidad:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:alma-selene-cantos-de-navidad:2026-12-20",
+    "id": "qf-4c34855a2689889a3db50fc4"
   },
   {
     "title": {
@@ -7072,7 +7309,8 @@
     "tags": [
       "Concertos"
     ],
-    "source_id": "manual:nadal2026:Lugo:dancing-machine-tributo-a-michael-jackson:2026-12-20"
+    "source_id": "manual:nadal2026:Lugo:dancing-machine-tributo-a-michael-jackson:2026-12-20",
+    "id": "qf-4676978f656b57e6d181990c"
   },
   {
     "title": {
@@ -7093,7 +7331,8 @@
     "description": {
       "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
       "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
-    }
+    },
+    "id": "qf-b57aae20da4c322a3fa2698c"
   },
   {
     "title": {
@@ -7114,7 +7353,8 @@
     "description": {
       "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
       "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
-    }
+    },
+    "id": "qf-175e5ecc87daec7b4cbbd2d9"
   },
   {
     "title": {
@@ -7135,7 +7375,8 @@
     "description": {
       "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
       "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
-    }
+    },
+    "id": "qf-65dbf4c16f3501d7fc82e6eb"
   },
   {
     "title": {
@@ -7161,7 +7402,8 @@
     "schedule_note": {
       "gl": "Data de inicio anunciada; horario, fin e data do exame por confirmar.",
       "es": "Fecha de inicio anunciada; horario, fin y fecha del examen por confirmar."
-    }
+    },
+    "id": "qf-638b8f387538d4590f5add4e"
   },
   {
     "title": {
@@ -7187,7 +7429,8 @@
     "schedule_note": {
       "gl": "Data de inicio anunciada; horario, fin e data do exame por confirmar.",
       "es": "Fecha de inicio anunciada; horario, fin y fecha del examen por confirmar."
-    }
+    },
+    "id": "qf-2673e08e828bca912f9755ad"
   },
   {
     "title": {
@@ -7208,7 +7451,8 @@
     "description": {
       "gl": "Actuación da Coral Polifónica de Ribadeo e do Coro Sagrado Corazón.",
       "es": "Actuación de la Coral Polifónica de Ribadeo y el Coro Sagrado Corazón."
-    }
+    },
+    "id": "qf-aabd0e285abf94830baefe37"
   },
   {
     "title": {
@@ -7219,8 +7463,7 @@
     "venue": "Coliseum da Coruña",
     "date": "2027-01-29",
     "time": "21:00",
-    "end_time": "22:30",
-    "category": "Conciertos",
+    "category": "Concertos",
     "audience": "all",
     "modality": "presencial",
     "price": 33,
@@ -7237,6 +7480,308 @@
       "gl": "Viaxe musical polas mitoloxías de Grecia, Roma, Persia, India e o mundo celta. Abraham Cupeiro recupera instrumentos antigos nun concerto coa Orquestra Sinfónica de Galicia. Menores de 16 anos: acompañamento dunha persoa adulta responsable e autorización asinada.",
       "es": "Viaje musical por las mitologías de Grecia, Roma, Persia, India y el mundo celta. Abraham Cupeiro recupera instrumentos antiguos en un concierto con la Orquesta Sinfónica de Galicia. Menores de 16 años: acompañamiento de una persona adulta responsable y autorización firmada."
     },
-    "original_image_url": "https://www.visitcoruna.com/turismo/es/agenda/evento/abraham-cupeiro-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas/suceso/1453922981874?argIdioma=es"
+    "original_image_url": "https://www.visitcoruna.com/turismo/es/agenda/evento/abraham-cupeiro-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas/suceso/1453922981874?argIdioma=es",
+    "scope": "galicia_major",
+    "province": "A Coruña",
+    "price_type": "from",
+    "summary": {
+      "gl": "Concerto sinfónico que explora mitoloxías a través de instrumentos antigos.",
+      "es": "Concierto sinfónico que explora mitologías a través de instrumentos antiguos."
+    },
+    "additional_sources": [
+      "https://www.coruna.gal/informacionjuvenil/es/suceso/abraham-cupeiro-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas/suceso/1453922981874?argIdioma=es"
+    ],
+    "source_id": "coruna:1453922981874",
+    "id": "qf-a5c8848dd682fbe1c40db71e"
+  },
+  {
+    "title": {
+      "gl": "Kase.O — Camisa de Fuerza",
+      "es": "Kase.O — Camisa de Fuerza"
+    },
+    "date": "2027-01-16",
+    "town": "A Coruña",
+    "venue": "Coliseum",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "category": "Concertos",
+    "audience": "all",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "price": 40,
+    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/kase-o-camisa-de-fuerza/suceso/1453920276696?argIdioma=es",
+    "summary": {
+      "gl": "Presentación en directo do seu álbum de rap Camisa de Fuerza.",
+      "es": "Presentación en directo de su álbum de rap Camisa de Fuerza."
+    },
+    "time": "21:00",
+    "organizer": "Promociones Musicales Get In",
+    "source_id": "coruna:1453920276696",
+    "price_type": "from",
+    "id": "qf-4b51c3e8777f27f9165a2e71"
+  },
+  {
+    "title": {
+      "gl": "Sergio Dalma — Ritorno a Via Dalma",
+      "es": "Sergio Dalma — Ritorno a Via Dalma"
+    },
+    "date": "2027-01-23",
+    "town": "A Coruña",
+    "venue": "Coliseum",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "category": "Concertos",
+    "audience": "all",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "price": 45,
+    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/concierto-de-sergio-dalma-tour-ritorno-a-via-dalma/suceso/1453930285844?argIdioma=es",
+    "summary": {
+      "gl": "Xira de grandes éxitos da música italiana.",
+      "es": "Gira de grandes éxitos de la música italiana."
+    },
+    "time": "21:00",
+    "registration_url": "https://sergiodalma.es/tour-sergio-dalma/",
+    "source_id": "coruna:1453930285844",
+    "price_type": "from",
+    "price_note": {
+      "gl": "Máis gastos de xestión.",
+      "es": "Más gastos de gestión."
+    },
+    "id": "qf-5baec18d33e6f21def330eb6"
+  },
+  {
+    "title": {
+      "gl": "Scorpions — Love, Peace & Rock N Roll Tour",
+      "es": "Scorpions — Love, Peace & Rock N Roll Tour"
+    },
+    "date": "2027-05-02",
+    "town": "A Coruña",
+    "venue": "Coliseum",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "category": "Concertos",
+    "audience": "all",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "price": null,
+    "source_url": "https://www.coruna.gal/cultura/gl/axenda/historico/detalle-asset/concerto-de-scorpions-love-peace-rock-n-roll-tour-2027/suceso/1453933326716?argIdioma=es",
+    "summary": {
+      "gl": "Concerto da xira internacional de rock de Scorpions.",
+      "es": "Concierto de la gira internacional de rock de Scorpions."
+    },
+    "time": "21:30",
+    "source_id": "coruna:1453933326716",
+    "id": "qf-301471185bc8219fbb713214"
+  },
+  {
+    "title": {
+      "gl": "Dani Martín — 25 P*T*S años",
+      "es": "Dani Martín — 25 P*T*S años"
+    },
+    "date": "2027-06-26",
+    "town": "A Coruña",
+    "venue": "Coliseum",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "category": "Concertos",
+    "audience": "unknown",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "price": null,
+    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/dani-martin-gira-25-p-t-s-anos/suceso/1453934874403",
+    "summary": {
+      "gl": "Concerto de despedida da xira dos 25 anos de carreira.",
+      "es": "Concierto de despedida de la gira de los 25 años de carrera."
+    },
+    "time": "22:00",
+    "source_id": "coruna:1453934874403",
+    "id": "qf-5630d0b3553d6ea3910f98cf"
+  },
+  {
+    "title": {
+      "gl": "Take That — Dreamers European Tour",
+      "es": "Take That — Dreamers European Tour"
+    },
+    "date": "2027-07-15",
+    "town": "A Coruña",
+    "venue": "Coliseum",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "category": "Concertos",
+    "audience": "unknown",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "price": null,
+    "source_url": "https://www.coruna.gal/web/es/actualidad/agenda/agenda-eventos/evento/concierto-de-take-that-dreamers-european-tour-2027/suceso/1453936986110",
+    "summary": {
+      "gl": "Parada galega da xira europea de Take That.",
+      "es": "Parada gallega de la gira europea de Take That."
+    },
+    "source_id": "coruna:1453936986110",
+    "id": "qf-36b3281dfee1bf76a0b04bbb"
+  },
+  {
+    "title": {
+      "gl": "O Son do Camiño 2027",
+      "es": "O Son do Camiño 2027"
+    },
+    "date": "2027-06-17",
+    "town": "Santiago de Compostela",
+    "venue": "Monte do Gozo",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "category": "Concertos",
+    "audience": "unknown",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "price": null,
+    "source_url": "https://osondocamino.es/o-son-do-camino-2027-primeras-confirmaciones-de-a/",
+    "summary": {
+      "gl": "Festival de tres días con Robbie Williams, Morat, Queens of the Stone Age e máis artistas.",
+      "es": "Festival de tres días con Robbie Williams, Morat, Queens of the Stone Age y más artistas."
+    },
+    "end_date": "2027-06-19",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-06-17"
+      },
+      {
+        "date": "2027-06-18"
+      },
+      {
+        "date": "2027-06-19"
+      }
+    ],
+    "id": "qf-0234291edc0dbafa278daac9"
+  },
+  {
+    "title": {
+      "gl": "Camilo — Para Cuando Sean Mayores Tour",
+      "es": "Camilo — Para Cuando Sean Mayores Tour"
+    },
+    "date": "2027-06-25",
+    "town": "Vigo",
+    "venue": "Muelle de Transatlánticos",
+    "province": "Pontevedra",
+    "scope": "galicia_major",
+    "category": "Concertos",
+    "audience": "unknown",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "price": null,
+    "source_url": "https://www.ticketmaster.es/event/camilo-entradas/1445730370",
+    "summary": {
+      "gl": "Concerto da xira española de Camilo.",
+      "es": "Concierto de la gira española de Camilo."
+    },
+    "time": "21:30",
+    "source_id": "ticketmaster:1445730370",
+    "id": "qf-4e3f4bcd038af44cb2c78ef3"
+  },
+  {
+    "title": {
+      "gl": "EMHU — Encuentro Mundial de Humorismo",
+      "es": "EMHU — Encuentro Mundial de Humorismo"
+    },
+    "date": "2027-04-22",
+    "town": "A Coruña",
+    "venue": "Varios recintos",
+    "province": "A Coruña",
+    "scope": "galicia_major",
+    "category": "Teatro",
+    "audience": "unknown",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "price": null,
+    "source_url": "https://emhu.es/programa/",
+    "summary": {
+      "gl": "Festival de humor con monólogos e espectáculos en distintos recintos.",
+      "es": "Festival de humor con monólogos y espectáculos en distintos recintos."
+    },
+    "end_date": "2027-05-02",
+    "date_type": "range",
+    "schedule_note": {
+      "gl": "Consulta as datas de cada espectáculo e a dispoñibilidade no programa oficial.",
+      "es": "Consulta las fechas de cada espectáculo y la disponibilidad en el programa oficial."
+    },
+    "id": "qf-f9cfbeab417cc5b9448b9b42"
+  },
+  {
+    "title": {
+      "gl": "Resurrection Fest 2027",
+      "es": "Resurrection Fest 2027"
+    },
+    "town": "Viveiro",
+    "venue": "Viveiro",
+    "province": "Lugo",
+    "scope": "galicia_major",
+    "date": "2027-06-30",
+    "end_date": "2027-07-03",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-06-30"
+      },
+      {
+        "date": "2027-07-01"
+      },
+      {
+        "date": "2027-07-02"
+      },
+      {
+        "date": "2027-07-03"
+      }
+    ],
+    "category": "Concertos",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_url": "https://www.resurrectionfest.es/",
+    "summary": {
+      "gl": "Festival internacional de rock e metal en Viveiro.",
+      "es": "Festival internacional de rock y metal en Viveiro."
+    },
+    "id": "qf-17509cc6892f82b3642dbcca"
+  },
+  {
+    "title": {
+      "gl": "Tadeo Jones y la Lámpara maravillosa — musical",
+      "es": "Tadeo Jones y la Lámpara maravillosa — musical"
+    },
+    "date": "2026-12-26",
+    "town": "Santiago de Compostela",
+    "province": "A Coruña",
+    "venue": "Teatro Compostela (antiguo Teatro La Salle)",
+    "time": "18:00",
+    "scope": "galicia_major",
+    "category": "Teatro",
+    "audience": "family",
+    "modality": "presencial",
+    "price": 22,
+    "price_type": "from",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_url": "https://www.cultura.gal/gl/evento/127557/13/156189",
+    "additional_sources": [
+      "https://entradas.ataquilla.com/es/ventaentradas/agenda"
+    ],
+    "summary": {
+      "gl": "Musical familiar de aventuras inspirado en Tadeo Jones.",
+      "es": "Musical familiar de aventuras inspirado en Tadeo Jones."
+    },
+    "source_id": "cultura:156189",
+    "id": "qf-f2004a61facba3495c02c6b9"
   }
 ]

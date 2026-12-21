@@ -12,10 +12,10 @@
  document.querySelector('main').append(section);
  let show=false;
  const client=window.supabase?.createClient('https://ordewmewrmlrylnzfqkd.supabase.co','sb_publishable_ReZgtBTT9FYTJoTqPapJCQ_bkiEJNX1');
- let user=null, ready=false, busy=false, submissionBusy=false, submissionState='';
+ let user=null, ready=false, busy=false, submissionBusy=false, submissionState='',recovery=false;
  const account=document.createElement('button');account.type='button';document.querySelector('.top-actions').append(account);
  const dialog=document.createElement('dialog');dialog.style.cssText='width:min(90vw,420px);border:0;border-radius:16px;padding:24px;color:inherit;background:white;color:#48234f';
- dialog.innerHTML='<form id="accountForm" style="display:grid;gap:12px"><h2 id="accountTitle"></h2><label id="emailLabel"></label><input id="accountEmail" type="email" autocomplete="email" required><label id="passwordLabel"></label><input id="accountPassword" type="password" autocomplete="current-password" minlength="8" required><button id="loginButton" type="submit"></button><button id="registerButton" type="button"></button><button id="resendButton" type="button"></button><button id="logoutButton" type="button"></button><button id="closeAccount" type="button"></button><p id="accountStatus" role="status"></p></form>';
+ dialog.innerHTML='<form id="accountForm" style="display:grid;gap:12px"><h2 id="accountTitle"></h2><label id="emailLabel"></label><input id="accountEmail" type="email" autocomplete="email" required><label id="passwordLabel"></label><input id="accountPassword" type="password" autocomplete="current-password" minlength="8" required><button id="loginButton" type="submit"></button><button id="registerButton" type="button"></button><button id="resendButton" type="button"></button><button id="recoverButton" type="button"></button><button id="updatePassword" type="button" hidden></button><button id="logoutButton" type="button"></button><button id="closeAccount" type="button"></button><p id="accountStatus" role="status"></p></form>';
  document.body.append(dialog);
  const a=id=>document.getElementById(id);
  const status=s=>a('accountStatus').textContent=s;
@@ -23,10 +23,13 @@
 
  function accountUI(){
  account.textContent=label('👤 A miña conta','👤 Mi cuenta');
- for(const [id,gl,es] of [['accountTitle','A miña conta','Mi cuenta'],['emailLabel','Correo electrónico','Correo electrónico'],['passwordLabel','Contrasinal (mín. 8 caracteres)','Contraseña (mín. 8 caracteres)'],['loginButton','Iniciar sesión','Iniciar sesión'],['registerButton','Crear conta','Crear cuenta'],['resendButton','Reenviar correo de confirmación','Reenviar correo de confirmación'],['logoutButton','Pechar sesión','Cerrar sesión'],['closeAccount','Pechar','Cerrar']])a(id).textContent=label(gl,es);
- for(const id of ['emailLabel','passwordLabel','accountEmail','accountPassword','loginButton','registerButton','resendButton'])a(id).hidden=!!user;
- a('logoutButton').hidden=!user;
- a('accountEmail').required=!user;a('accountPassword').required=!user;
+ for(const [id,gl,es] of [['accountTitle','A miña conta','Mi cuenta'],['emailLabel','Correo electrónico','Correo electrónico'],['passwordLabel','Contrasinal (mín. 8 caracteres)','Contraseña (mín. 8 caracteres)'],['loginButton','Iniciar sesión','Iniciar sesión'],['registerButton','Crear conta','Crear cuenta'],['resendButton','Reenviar correo de confirmación','Reenviar correo de confirmación'],['recoverButton','Esqueciches o contrasinal?','¿Olvidaste la contraseña?'],['updatePassword','Gardar novo contrasinal','Guardar nueva contraseña'],['logoutButton','Pechar sesión','Cerrar sesión'],['closeAccount','Pechar','Cerrar']])a(id).textContent=label(gl,es);
+ for(const id of ['emailLabel','accountEmail','loginButton','registerButton','resendButton','recoverButton'])a(id).hidden=!!user||recovery;
+ for(const id of ['passwordLabel','accountPassword'])a(id).hidden=!!user&&!recovery;
+ a('logoutButton').hidden=!user||recovery;a('updatePassword').hidden=!recovery;
+ a('accountEmail').required=!user&&!recovery;a('accountPassword').required=!user||recovery;
+ if(recovery){a('accountTitle').textContent=label('Novo contrasinal','Nueva contraseña');a('passwordLabel').textContent=label('Novo contrasinal (mín. 8 caracteres)','Nueva contraseña (mín. 8 caracteres)');}
+ a('accountPassword').autocomplete=recovery?'new-password':'current-password';
  }
  account.onclick=()=>{accountUI();status(user?user.email:client?'':label('Servizo non dispoñible','Servicio no disponible'));dialog.showModal()};
  a('closeAccount').onclick=()=>dialog.close();
@@ -38,13 +41,16 @@
  a('accountPassword').value='';status(register&&!result.data.session?label('Revisa o correo para confirmar a conta.','Revisa tu correo para confirmar la cuenta.'):label('Sesión iniciada','Sesión iniciada'));
  }catch(e){status(authError(e))}finally{busy=false}
  }
- a('accountForm').onsubmit=e=>{e.preventDefault();authenticate(false)};
+ a('accountForm').onsubmit=e=>{e.preventDefault();if(recovery)a('updatePassword').click();else authenticate(false)};
+ a('recoverButton').onclick=async()=>{if(!client||busy||!a('accountEmail').reportValidity())return;busy=true;a('recoverButton').disabled=true;try{const {error}=await client.auth.resetPasswordForEmail(a('accountEmail').value.trim(),{redirectTo:'https://ichigo151997.github.io/que-facemos/'});if(error)throw error;status(label('Se o correo está rexistrado, recibirás unha ligazón para restablecer o contrasinal.','Si el correo está registrado, recibirás un enlace para restablecer la contraseña.'))}catch(e){status(authError(e))}finally{busy=false;a('recoverButton').disabled=false}};
+ a('updatePassword').onclick=async()=>{if(!client||!recovery||busy||!a('accountPassword').reportValidity())return;busy=true;try{const {error}=await client.auth.updateUser({password:a('accountPassword').value});if(error)throw error;recovery=false;a('accountPassword').value='';accountUI();status(label('Contrasinal actualizado.','Contraseña actualizada.'))}catch(e){status(authError(e))}finally{busy=false}};
  a('registerButton').onclick=()=>authenticate(true);
  a('resendButton').onclick=async()=>{if(!client||busy||!a('accountEmail').reportValidity())return;busy=true;a('resendButton').disabled=true;try{const {error}=await client.auth.resend({type:'signup',email:a('accountEmail').value.trim(),options:{emailRedirectTo:'https://ichigo151997.github.io/que-facemos/'}});if(error)throw error;status(label('Se a conta está pendente de confirmar, revisa o correo e o spam.','Si la cuenta está pendiente de confirmar, revisa el correo y el spam.'));}catch(e){status(authError(e))}finally{busy=false;a('resendButton').disabled=false}};
 
  a('logoutButton').onclick=async()=>{if(client){const {error}=await client.auth.signOut();status(error?error.message:label('Sesión pechada','Sesión cerrada'))}};
  accountUI();
- if(client)client.auth.onAuthStateChange((_event,session)=>{setTimeout(async()=>{
+ if(client)client.auth.onAuthStateChange((event,session)=>{setTimeout(async()=>{
+ if(event==='PASSWORD_RECOVERY'){recovery=true;accountUI();status(label('Introduce o teu novo contrasinal.','Introduce tu nueva contraseña.'));if(!dialog.open)dialog.showModal();}
  const next=session?.user||null;if(ready&&next?.id===user?.id)return;
  user=next;ready=false;
  if(user){saved=[];const id=user.id;const {data,error}=await client.from('favorites').select('event_id').eq('user_id',id);if(user?.id!==id)return;if(error){status(error.message);refresh();return}saved=data.map(x=>x.event_id)}
@@ -60,8 +66,11 @@
  }catch(e){alert(e.message)}finally{busy=false}
  }
 
- const getCards=()=>[...document.querySelectorAll('#items article.card')];
- const cardKey=card=>card.querySelector('.buttons a[href]')?.href||null;
+ const getCards=()=>[...document.querySelectorAll('#items article.card,#homeHighlights article.card')];
+ const cardKey=card=>card.dataset.eventId||card.dataset.sourceUrl||null;
+ const legacyKey=card=>card.dataset.sourceUrl;
+ const savedKey=card=>saved.includes(cardKey(card))?cardKey(card):saved.includes(legacyKey(card))?legacyKey(card):null;
+ const displayEvent=e=>typeof e.title==='object'?(e.title[lang()]||e.title.es||e.title.gl):e.title;
  function refresh(){
   accountUI();
   document.getElementById('communityTitle').textContent=label('A túa comunidade','Tu comunidad');
@@ -75,12 +84,15 @@
   a('submitNote').textContent=label('O envío é gratuíto, sen rexistro e queda pendente de revisión. O correo só se usa para consultar a proposta e non se publica. Que Facemos? é unha iniciativa de difusión sen ánimo de lucro.','El envío es gratuito, sin registro y queda pendiente de revisión. El correo solo se usa para consultar la propuesta y no se publica. Que Facemos? es una iniciativa de difusión sin ánimo de lucro.');
   const list=document.getElementById('favoritesList');list.replaceChildren();
   list.hidden=!show;
-  if(show){for(const url of saved){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=url;list.append(a)}}
+  if(show){for(const k of saved){const matching=events.filter(e=>eventIdentity(e)===k||e.source_url===k);const wrap=document.createElement('div');wrap.className='source-item favorite-entry';const title=document.createElement('div');
+ for(const e of matching){const entry=document.createElement('p'),a=document.createElement('a');a.href=e.source_url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=displayEvent(e)+' · '+dateLabel(e.date)+' · '+e.town;entry.append(a);title.append(entry)}
+ if(!matching.length){const a=document.createElement('span');a.textContent=label('Actividade non dispoñible ou pasada','Actividad no disponible o pasada');title.append(a);if(k.startsWith('https://')){const link=document.createElement('a');link.href=k;link.textContent=label('Fonte gardada','Fuente guardada');link.target='_blank';link.rel='noopener noreferrer';title.append(link)}}
+ const remove=document.createElement('button');remove.type='button';remove.textContent=label('Quitar','Quitar');remove.onclick=()=>toggle(k);wrap.append(title,remove);list.append(wrap)}}
   for(const card of getCards()){
    const url=cardKey(card);if(!url)continue;
    let b=card.querySelector('.favorite-button');
-   if(!b){b=document.createElement('button');b.type='button';b.className='subtle favorite-button';b.style.fontSize='1.5rem';b.style.color='#9b397c';b.style.minWidth='44px';b.style.minHeight='44px';card.querySelector('.buttons')?.append(b);b.addEventListener('click',()=>{const k=cardKey(card);if(!k)return;toggle(k)})}
-   const active=saved.includes(url);b.textContent=active?'♥':'♡';b.setAttribute('aria-label',active?label('Quitar dos favoritos','Quitar de favoritos'):label('Gardar nos favoritos','Guardar en favoritos'));b.title=b.getAttribute('aria-label');b.setAttribute('aria-pressed',String(active));
+   if(!b){b=document.createElement('button');b.type='button';b.className='subtle favorite-button';b.style.fontSize='1.5rem';b.style.color='#9b397c';b.style.minWidth='44px';b.style.minHeight='44px';card.querySelector('.buttons')?.append(b);b.addEventListener('click',()=>{const k=savedKey(card)||cardKey(card);if(!k)return;toggle(k)})}
+   const active=!!savedKey(card);b.textContent=active?'♥':'♡';b.setAttribute('aria-label',active?label('Quitar dos favoritos','Quitar de favoritos'):label('Gardar nos favoritos','Guardar en favoritos'));b.title=b.getAttribute('aria-label');b.setAttribute('aria-pressed',String(active));
   }
  }
  document.getElementById('favoritesToggle').addEventListener('click',()=>{show=!show;refresh()});
@@ -95,7 +107,7 @@
   if(!client){submissionState='unavailable';refreshSubmissionStatus();return;}
   if(v('submitWebsite'))return;
   if(!v('submitUrl').startsWith('https://')||(v('submitPoster')&&!v('submitPoster').startsWith('https://'))){submissionState='url';refreshSubmissionStatus();return;}
-  if(v('submitEnd')&&v('submitEnd')<v('submitDate')){submissionState='dates';refreshSubmissionStatus();return;}
+  if(v('submitDate')<todayISO||(v('submitEnd')&&v('submitEnd')<v('submitDate'))){submissionState='dates';refreshSubmissionStatus();return;}
   if(v('submitPoster')&&!a('submitPosterPermission').checked){submissionState='permission';refreshSubmissionStatus();return;}
   submissionBusy=true;submissionState='';refreshSubmissionStatus();
   try{
@@ -108,6 +120,6 @@
  const cards=document.getElementById('items');
  const observer=new MutationObserver(()=>{observer.disconnect();refresh();observer.observe(cards,{childList:true})});
  observer.observe(cards,{childList:true});
- document.getElementById('lang').addEventListener('click',()=>queueMicrotask(refresh));
+ document.getElementById('lang').addEventListener('click',()=>queueMicrotask(refresh));document.addEventListener('qf:cards',()=>queueMicrotask(refresh));
  refresh();
 })();

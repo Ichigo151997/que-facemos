@@ -12,3 +12,13 @@
 - Segunda execución en directo, 17/12/2026, `--dry-run --center-limit 0`: Cultura 4 fichas, UNED 22 fichas comprobadas, 4 pendentes sen matrícula pública; 91 rexistros totais e 0 erros de validación.
 - Descubrimento en directo: 25 candidatos de Xuventude, 1 de Lug Open Factory, 25 de Turismo Lugo; Monforte accesible sen novas ligazóns compatibles co patrón. Candidatos só para revisión.
 
+
+## Comprobación 21/12/2026
+
+- Inventario: 164 entidades (67 concellos), 63 entradas no manifesto de importación (3 adaptadores validados e 60 candidatos). Os medios son fontes de descubrimento, non fontes que publiquen sós.
+- Comprobación real de 162 URLs únicas, incluíndo as webs municipais: 119 accesibles, 43 con erros de rede/HTTP/robots; 15 rexistros (9 URLs distintas ou sen URL) requiren revisión manual. Véxase o resultado detallado `source-health-2026-12-21.json`. Unha web accesible non implica importación autorizada nin fiable.
+- A Coruña: novo adaptador municipal de concertos do Coliseum. A páxina real da listaxe e a ficha individual de Kase.O concordan en data, recinto, concello e hora. Só citas grandes no Coliseum con sinais de concerto/xira; datas dubidosas, aprazamentos e posibles cancelacións pasan a revisión. Non se asume idade cando a fonte non a facilita.
+- Importación real en modo seco Cultura + UNED: 5 e 13 fichas verificadas respectivamente; 16 coincidencias con existentes, 2 novas potenciais, 0 erros de esquema. O RSS tamén descubriu o musical de Tadeo Jones, contrastado con Ataquilla antes de engadilo. As respostas HTTP poden variar entre execucións.
+- A detección de duplicados compara títulos bilingües e normalizados, concello, recinto, data e hora; as coincidencias ambiguas pasan a revisión. Non se eliminan eventos históricos. Os IDs persistentes manteñen os favoritos.
+- Xeografía: `scope: galicia_major` e provincia separan grandes citas galegas das recomendacións locais. A importación RSS deixa os eventos externos con indicios de gran evento en revisión, non os publica sen confirmación. A Coruña si ten un adaptador probado.
+- O fluxo de saúde rota fontes cada día e conserva o informe como artefacto. A publicación automática despacha explicitamente GitHub Pages cando hai cambios de datos, xa que os pushes de GITHUB_TOKEN non activan o workflow de Pages.
