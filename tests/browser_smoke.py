@@ -81,6 +81,7 @@ def main():
         all_cards=page.locator('#items article').count()
         assert page.locator('#items .card-photo img').count()==all_cards
         assert page.locator('#items .activity-summary').count()==all_cards
+        assert page.evaluate("priceLabel({price:null}) === 'Consultar prezo' && t('unknown') === 'Idade sen confirmar'")
         thumbs=page.locator('#items .card-photo img').evaluate_all(
             "(imgs) => [...new Set(imgs.map(img => img.getAttribute('src')))]"
         )

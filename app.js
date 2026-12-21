@@ -37,8 +37,8 @@ function categoryMatches(e,cat){const title=norm(typeof e.title==='object'?[e.ti
 const categoryGroups=[[{gl:'Cultura e lecer',es:'Cultura y ocio'},['Concertos','Festas','Artes','Teatro','Cine','Exposicions','Libros','Cultura']],[{gl:'Aprendizaxe e creatividade',es:'Aprendizaje y creatividad'},['Talleres','Ceramica','Artesania','Cursos','Tecnoloxia']],[{gl:'Actividade e benestar',es:'Actividad y bienestar'},['Deporte','Natureza','Terapias']],[{gl:'Outros plans',es:'Otros planes'},['Familia','Gastronomia','Outros']]];
 const cats=categoryGroups.flatMap(([,members])=>members);
 const audiences=['kids','youth','adult','senior','family','all','unknown'];
-Object.assign(tr.gl,{unknown:'Idade sen confirmar',allAges:'Sen filtro de idade',province:'Provincia',allProvinces:'Todas as provincias',featuredGalicia:'Grandes eventos en Galicia',showMore:'Ver descrición',noSummary:'Consulta a fonte para máis detalles.',otherSources:'Outras fontes'});
-Object.assign(tr.es,{unknown:'Edad sin confirmar',allAges:'Sin filtro de edad',province:'Provincia',allProvinces:'Todas las provincias',featuredGalicia:'Grandes eventos en Galicia',showMore:'Ver descripción',noSummary:'Consulta la fuente para más detalles.',otherSources:'Otras fuentes'});
+Object.assign(tr.gl,{unknown:'Idade sen confirmar',unknownPrice:'Consultar prezo',allAges:'Sen filtro de idade',province:'Provincia',allProvinces:'Todas as provincias',featuredGalicia:'Grandes eventos en Galicia',showMore:'Ver descrición',noSummary:'Consulta a fonte para máis detalles.',otherSources:'Outras fontes'});
+Object.assign(tr.es,{unknown:'Edad sin confirmar',unknownPrice:'Consultar precio',allAges:'Sin filtro de edad',province:'Provincia',allProvinces:'Todas las provincias',featuredGalicia:'Grandes eventos en Galicia',showMore:'Ver descripción',noSummary:'Consulta la fuente para más detalles.',otherSources:'Otras fuentes'});
 const nearbyProvinces={'Agolada':'Pontevedra','A Coruña':'A Coruña','Santiago de Compostela':'A Coruña','Vigo':'Pontevedra','Pontevedra':'Pontevedra','Ourense':'Ourense','Ferrol':'A Coruña'};
 const provinceOf=e=>e.province||(norm(e.town)==='online'?'':nearbyProvinces[e.town]||'Lugo');
 const locationLabel=e=>[e.town,provinceOf(e)&&provinceOf(e)!==e.town?provinceOf(e):'',e.venue===e.town?'':e.venue].filter(Boolean).join(' · ');
@@ -144,7 +144,7 @@ function drawCalendar(rows){
  }
  return {start,end};
 }
-function priceLabel(e){if(e.price===0)return t('free');if(typeof e.price==='number')return (e.price_type==='from'?t('from')+' ':'')+new Intl.NumberFormat(locale(),{style:'currency',currency:'EUR'}).format(e.price);return t('unknown')}
+function priceLabel(e){if(e.price===0)return t('free');if(typeof e.price==='number')return (e.price_type==='from'?t('from')+' ':'')+new Intl.NumberFormat(locale(),{style:'currency',currency:'EUR'}).format(e.price);return t('unknownPrice')}
 function link(label,url,primary=false){const safe=safeLink(url);if(!safe)return null;const a=el('a',primary?'primary':null,label);a.href=safe;a.target='_blank';a.rel='noopener noreferrer';return a}
 // Local, AI-generated illustrative thumbnails. Titles take priority over broad categories.
 const photoRules=[
