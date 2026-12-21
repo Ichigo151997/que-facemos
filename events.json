@@ -2909,6 +2909,82 @@
   },
   {
     "title": {
+      "gl": "Mercado de Nadal de Sarria",
+      "es": "Mercado de Navidad de Sarria"
+    },
+    "town": "Sarria",
+    "province": "Lugo",
+    "venue": "Praza de Abastos",
+    "date": "2026-12-21",
+    "end_date": "2027-01-04",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-21",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "17:00",
+        "end_time": "20:00"
+      }
+    ],
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "organizer": "Concello de Sarria",
+    "summary": {
+      "gl": "Mercado de Nadal na Praza de Abastos, coa participación anunciada por Luscofusco.",
+      "es": "Mercado de Navidad en la Praza de Abastos, con participación anunciada por Luscofusco."
+    },
+    "description": {
+      "gl": "O cartel de Sarria Cultura anuncia oito xornadas de mercado de 17:00 a 20:00. Luscofusco Residencia Canina confirmou a súa participación nunha historia de Instagram na que menciona a APA Huellas de Sarria.",
+      "es": "El cartel de Sarria Cultura anuncia ocho jornadas de mercado de 17:00 a 20:00. Luscofusco Residencia Canina confirmó su participación en una historia de Instagram en la que menciona a APA Huellas de Sarria."
+    },
+    "source_url": "https://www.instagram.com/sarriacultura/",
+    "additional_sources": [
+      "https://www.instagram.com/luscofusco_residencia_canina/",
+      "https://www.instagram.com/apahuellasdesarria/"
+    ],
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_id": "manual:nadal2026:Sarria:mercado-de-nadal:2026-12-21",
+    "id": "qf-2dbac7ca423c8d5a693fa00b"
+  },
+  {
+    "title": {
       "gl": "Obradoiro: Adornos de cartón",
       "es": "Taller: Adornos de cartón"
     },
@@ -6066,7 +6142,7 @@
     "category": "Cursos",
     "audience": "adult",
     "modality": "online",
-    "price": 53.0,
+    "price": 53,
     "verified": true,
     "verified_on": "2026-12-21",
     "organizer": "UNED Pontevedra",
@@ -6676,7 +6752,7 @@
     "category": "Cursos",
     "audience": "adult",
     "modality": "mixta",
-    "price": 0.0,
+    "price": 0,
     "verified": true,
     "verified_on": "2026-12-21",
     "organizer": "UNED Lugo",
