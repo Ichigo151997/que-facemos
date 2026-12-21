@@ -7136,5 +7136,57 @@
       "gl": "Reservas abertas. Consulta o horario e o prezo coa organización.",
       "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
     }
+  },
+  {
+    "title": {
+      "gl": "Técnicas administrativas básicas de oficina (MF0969_1)",
+      "es": "Técnicas administrativas básicas de oficina (MF0969_1)"
+    },
+    "town": "Lugo",
+    "venue": "Femxa · Ronda da Muralla, 52 (exame presencial)",
+    "date": "2027-01-28",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "mixta",
+    "price": 0,
+    "source_url": "https://www.cursosfemxa.es/certificados-profesionalidad-desempleados-galicia",
+    "registration_url": "https://www.cursosfemxa.es/certificados-profesionalidad-desempleados-galicia",
+    "organizer": "Femxa",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "description": {
+      "gl": "Formación oficial de grao B para persoas desempregadas, de 150 horas, en liña con exame presencial en Lugo.",
+      "es": "Formación oficial de grado B para personas desempleadas, de 150 horas, online con examen presencial en Lugo."
+    },
+    "schedule_note": {
+      "gl": "Data de inicio anunciada; horario, fin e data do exame por confirmar.",
+      "es": "Fecha de inicio anunciada; horario, fin y fecha del examen por confirmar."
+    }
+  },
+  {
+    "title": {
+      "gl": "Xestión das operacións de almacenaxe (MF1015_2)",
+      "es": "Gestión de las operaciones de almacenaje (MF1015_2)"
+    },
+    "town": "Lugo",
+    "venue": "Femxa · Ronda da Muralla, 52 (exame presencial)",
+    "date": "2027-01-28",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "mixta",
+    "price": 0,
+    "source_url": "https://www.cursosfemxa.es/certificados-profesionalidad-desempleados-galicia",
+    "registration_url": "https://www.cursosfemxa.es/certificados-profesionalidad-desempleados-galicia",
+    "organizer": "Femxa",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "description": {
+      "gl": "Formación oficial de grao B para persoas desempregadas, de 110 horas, en liña con exame presencial en Lugo.",
+      "es": "Formación oficial de grado B para personas desempleadas, de 110 horas, online con examen presencial en Lugo."
+    },
+    "schedule_note": {
+      "gl": "Data de inicio anunciada; horario, fin e data do exame por confirmar.",
+      "es": "Fecha de inicio anunciada; horario, fin y fecha del examen por confirmar."
+    }
   }
 ]
