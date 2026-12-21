@@ -490,6 +490,36 @@
       "priority": "high",
       "publish_policy": "manual_verification",
       "notes": "Actividades veciñais e familiares en Lugo."
+    },
+    {
+      "name": "Deputación de Lugo — axenda cultural provincial",
+      "url": "https://cultura.deputacionlugo.gal/",
+      "type": "provincial_cultural_calendar",
+      "status": "official_page_verified",
+      "priority": "high",
+      "integration_strategy": "daily_discovery_verify_event_detail_and_deduplicate",
+      "publish_policy": "manual_verification_until_parser_tested",
+      "notes": "Axenda e novas de cultura da Deputación: corais, foliadas, obradoiros, eventos da Rede Museística e programación por concellos. Verificar cada evento coa ficha e a data antes de publicar."
+    },
+    {
+      "name": "Ribeira Sacra — calendario estacional de eventos",
+      "url": "https://turismo.ribeirasacra.org/es/noticias/eventos-otono-ribeira-sacra-2025",
+      "type": "regional_tourism_calendar",
+      "status": "official_page_verified",
+      "priority": "high",
+      "integration_strategy": "seasonal_discovery_filter_lugo_municipalities_verify_primary_organizer",
+      "publish_policy": "manual_verification_until_parser_tested",
+      "notes": "Calendario actualizado con actividades de Nadal e eventos de Chantada, Pantón, Sober, Quiroga, O Saviñao e outros. Inclúe tamén concellos de Ourense: filtrar por provincia de Lugo ou criterios xeográficos aprobados; comprobar datas e evitar duplicados."
+    },
+    {
+      "name": "Lugo Cultural — programación universitaria USC",
+      "url": "https://cultura.deputacionlugo.gal/es/node/83829",
+      "type": "university_cultural_program",
+      "status": "official_program_identified",
+      "priority": "medium",
+      "integration_strategy": "find_current_official_program_and_verify_each_event",
+      "publish_policy": "manual_verification",
+      "notes": "Programa do Campus Terra con concertos, teatro, danza, fotografía e encontros culturais. Ligazón de referencia á presentación 2026; localizar axenda actualizada antes de publicar."
     }
   ],
   "discovery_strategy": {
