@@ -7209,5 +7209,34 @@
       "gl": "Actuación da Coral Polifónica de Ribadeo e do Coro Sagrado Corazón.",
       "es": "Actuación de la Coral Polifónica de Ribadeo y el Coro Sagrado Corazón."
     }
+  },
+  {
+    "title": {
+      "gl": "MYTHOS. Unha viaxe ás estrelas — Abraham Cupeiro e Orquestra Sinfónica de Galicia",
+      "es": "MYTHOS. Un viaje a las estrellas — Abraham Cupeiro y Orquesta Sinfónica de Galicia"
+    },
+    "town": "A Coruña",
+    "venue": "Coliseum da Coruña",
+    "date": "2027-01-29",
+    "time": "21:00",
+    "end_time": "22:30",
+    "category": "Conciertos",
+    "audience": "all",
+    "modality": "presencial",
+    "price": 33,
+    "price_note": {
+      "gl": "Entradas entre 33 e 40 € máis posibles gastos de xestión.",
+      "es": "Entradas entre 33 y 40 € más posibles gastos de gestión."
+    },
+    "source_url": "https://www.visitcoruna.com/turismo/es/agenda/evento/abraham-cupeiro-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas/suceso/1453922981874?argIdioma=es",
+    "registration_url": "https://entradas.ataquilla.com/gl/ventaentradas/conciertos/85-coliseum/x3ama23e-abraham-cupeiro-26-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas",
+    "organizer": "Abraham Cupeiro e Orquestra Sinfónica de Galicia",
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "description": {
+      "gl": "Viaxe musical polas mitoloxías de Grecia, Roma, Persia, India e o mundo celta. Abraham Cupeiro recupera instrumentos antigos nun concerto coa Orquestra Sinfónica de Galicia. Menores de 16 anos: acompañamento dunha persoa adulta responsable e autorización asinada.",
+      "es": "Viaje musical por las mitologías de Grecia, Roma, Persia, India y el mundo celta. Abraham Cupeiro recupera instrumentos antiguos en un concierto con la Orquesta Sinfónica de Galicia. Menores de 16 años: acompañamiento de una persona adulta responsable y autorización firmada."
+    },
+    "original_image_url": "https://www.visitcoruna.com/turismo/es/agenda/evento/abraham-cupeiro-orquestra-sinfonica-de-galicia-mythos-unha-viaxe-as-estrelas/suceso/1453922981874?argIdioma=es"
   }
 ]
