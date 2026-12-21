@@ -356,7 +356,7 @@ def merge(existing,incoming,review=None,metrics=None):
         ambiguous=False
         if idx is None: idx,ambiguous=duplicate_match(out,e)
         if ambiguous and review is not None:
-            review.append({'title':e['title'],'url':e['source_url'],'status':'pending_review','reason':'Possible duplicate; manual confirmation required','date':e['date']})
+            review.append({'title':e['title'].get('es') or e['title'].get('gl') if isinstance(e['title'],dict) else e['title'],'url':e['source_url'],'status':'pending_review','reason':'Possible duplicate; manual confirmation required','date':e['date']})
             if metrics is not None: metrics['possible_duplicates']+=1
             continue
         if idx is not None:
@@ -479,7 +479,7 @@ def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=Non
         write_json(REPORT,report)
         old_review=json.loads(REVIEW.read_text(encoding='utf-8')) if REVIEW.exists() else []
         # Preserve manual candidates; replace repeated automatic issues by URL + reason.
-        unique={(x.get('url'),x.get('reason'),x.get('title')):x for x in old_review+queue}
+        unique={(x.get('url'),x.get('reason'),json.dumps(x.get('title'),ensure_ascii=False,sort_keys=True)):x for x in old_review+queue}
         write_json(REVIEW,list(unique.values()))
         if not errors and (added or updated): write_json(EVENTS,result)
     if report_path: write_json(Path(report_path),report)

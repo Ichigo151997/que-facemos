@@ -111,7 +111,7 @@ def main():
         # A nonconsecutive course exposes all scheduled days and no invented session.
         page.locator('#q').fill('Bienestar Físico y Emocional')
         page.locator('#nextMonth').click()
-        schedule=page.locator('.card .activity-schedule').first
+        schedule=page.locator('#items .card .activity-schedule').first
         assert '4 días confirmados' in schedule.inner_text()
         assert '11 de xaneiro de 2027' in schedule.inner_text() and '15 de xaneiro de 2027' in schedule.inner_text()
         assert '13 de xaneiro de 2027' not in schedule.inner_text()
@@ -122,7 +122,7 @@ def main():
         page.locator('#prevMonth').click()
         page.locator('#reset').click()
         page.locator('#q').fill('Xuvenlugo')
-        all_dates=page.locator('.card .session-details').first
+        all_dates=page.locator('#items .card .session-details').first
         assert '16 días confirmados' in all_dates.locator('summary').inner_text()
         all_dates.locator('summary').click()
         assert all_dates.locator('.session-list li').count()==16
@@ -137,7 +137,7 @@ def main():
         page.locator('#q').fill('galletas');assert page.locator('#items article').count()>=2
         page.locator('#reset').click();page.locator('#town').select_option('Monforte de Lemos');assert page.locator('#items article').count()>=10
         assert page.locator('#town option[value=Online]').count()==0
-        page.locator('#reset').click();page.locator('#modality').select_option('online');assert page.locator('#items article').count()>0;assert all('Online' in x or 'online' in x for x in page.locator('.card .meta').all_inner_texts())
+        page.locator('#reset').click();page.locator('#modality').select_option('online');assert page.locator('#items article').count()>0;assert all('Online' in x or 'online' in x for x in page.locator('#items .card .meta').all_inner_texts())
         page.locator('#reset').click();page.locator('#lang').click();assert page.locator('html').get_attribute('lang')=='es';assert page.locator('#filterTitle').inner_text()=='Encuentra tu próximo plan'
         assert page.locator('#kind option[value=Talleres]').inner_text()=='Talleres'
         page.reload(wait_until='networkidle');assert page.locator('html').get_attribute('lang')=='es'
@@ -171,13 +171,13 @@ def main():
         mobile=b.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,device_scale_factor=1,timezone_id='Europe/Madrid')
         mobile.route('https://www.cultura.gal/**',route_image)
         mobile.route('https://cdn.jsdelivr.net/npm/@supabase/**',lambda route:route.fulfill(content_type='application/javascript',body=mock_supabase))
-        mobile.clock.install(time=datetime(2026,12,17,12,0));mobile.goto(url,wait_until='networkidle');mobile.wait_for_selector('#homeView .home-stat');mobile.get_by_role('button',name='Explorar',exact=True).click();mobile.get_by_role('button',name='Calendario',exact=True).click();mobile.wait_for_selector('.card')
+        mobile.clock.install(time=datetime(2026,12,17,12,0));mobile.goto(url,wait_until='networkidle');mobile.wait_for_selector('#homeView .home-stat');mobile.get_by_role('button',name='Explorar',exact=True).click();mobile.get_by_role('button',name='Calendario',exact=True).click();mobile.wait_for_selector('#items .card')
         assert mobile.evaluate('document.documentElement.scrollWidth===document.documentElement.clientWidth')
         if os.getenv('SMOKE_SCREENSHOTS'):mobile.screenshot(path='/tmp/qf-mobile.png',full_page=False)
         mobile.locator('#items .card-photo img').first.scroll_into_view_if_needed()
         mobile.wait_for_function("document.querySelector('#items .card-photo img').naturalWidth > 0")
         assert mobile.locator('#items .card-photo').first.bounding_box()['height']==112
-        mobile.locator('#price').select_option('free');assert mobile.locator('.card').count()>0;assert all(i=='De balde' for i in mobile.locator('.card .price').all_inner_texts())
+        mobile.locator('#price').select_option('free');assert mobile.locator('#items .card').count()>0;assert all(i=='De balde' for i in mobile.locator('#items .card .price').all_inner_texts())
         print('Mobile 390px: no horizontal overflow; free-price filter PASS',flush=True)
         b.close()
     server.shutdown()
