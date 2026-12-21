@@ -192,6 +192,7 @@ const detailedPhotos = {
  "Fiesta de Navidad de As Gándaras": "village-fair",
  "Presentación de «Más allá de un internado» de Samuel Martínez Fandiño": "literary-panel",
  "Concierto de Navidad del Orfeón Lucense": "christmas-singing",
+ "Festival de Villancicos de Ribadeo": "christmas-singing",
  "Alma Selene: Cantos de Navidad": "christmas-singing",
  "Exposición: Os ritmos na cerna": "percussion-exhibit",
  "Convierte tu voz en ventas: autoconfianza y estrategias para vender con naturalidad": "voice-workshop",
