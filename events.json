@@ -2701,6 +2701,82 @@
     "id": "qf-ba00ce4cf0a5ca1383e66f25"
   },
   {
+    "title": {
+      "gl": "Mercado de Nadal de Sarria",
+      "es": "Mercado de Navidad de Sarria"
+    },
+    "town": "Sarria",
+    "province": "Lugo",
+    "venue": "Praza de Abastos",
+    "date": "2026-12-21",
+    "end_date": "2027-01-04",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2026-12-21",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "17:00",
+        "end_time": "20:00"
+      }
+    ],
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "organizer": "Concello de Sarria",
+    "summary": {
+      "gl": "Mercado de Nadal na Praza de Abastos, coa participación anunciada por Luscofusco.",
+      "es": "Mercado de Navidad en la Praza de Abastos, con participación anunciada por Luscofusco."
+    },
+    "description": {
+      "gl": "O cartel de Sarria Cultura anuncia oito xornadas de mercado de 17:00 a 20:00. Luscofusco Residencia Canina confirmou a súa participación nunha historia de Instagram na que menciona a APA Huellas de Sarria.",
+      "es": "El cartel de Sarria Cultura anuncia ocho jornadas de mercado de 17:00 a 20:00. Luscofusco Residencia Canina confirmó su participación en una historia de Instagram en la que menciona a APA Huellas de Sarria."
+    },
+    "source_url": "https://www.instagram.com/sarriacultura/",
+    "additional_sources": [
+      "https://www.instagram.com/luscofusco_residencia_canina/",
+      "https://www.instagram.com/apahuellasdesarria/"
+    ],
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "source_id": "manual:nadal2026:Sarria:mercado-de-nadal:2026-12-21",
+    "id": "qf-2dbac7ca423c8d5a693fa00b"
+  },
+  {
     "verified": true,
     "verified_on": "2026-12-18",
     "modality": "presencial",
@@ -2906,82 +2982,6 @@
     "verified_on": "2026-12-17",
     "organizer": "Concello de Lugo",
     "id": "qf-53c6314e9abd0fd5f7a90281"
-  },
-  {
-    "title": {
-      "gl": "Mercado de Nadal de Sarria",
-      "es": "Mercado de Navidad de Sarria"
-    },
-    "town": "Sarria",
-    "province": "Lugo",
-    "venue": "Praza de Abastos",
-    "date": "2026-12-21",
-    "end_date": "2027-01-04",
-    "date_type": "range",
-    "sessions": [
-      {
-        "date": "2026-12-21",
-        "time": "17:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "17:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "17:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "17:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "17:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "17:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "17:00",
-        "end_time": "20:00"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "17:00",
-        "end_time": "20:00"
-      }
-    ],
-    "category": "Cultura",
-    "audience": "all",
-    "modality": "presencial",
-    "price": null,
-    "organizer": "Concello de Sarria",
-    "summary": {
-      "gl": "Mercado de Nadal na Praza de Abastos, coa participación anunciada por Luscofusco.",
-      "es": "Mercado de Navidad en la Praza de Abastos, con participación anunciada por Luscofusco."
-    },
-    "description": {
-      "gl": "O cartel de Sarria Cultura anuncia oito xornadas de mercado de 17:00 a 20:00. Luscofusco Residencia Canina confirmou a súa participación nunha historia de Instagram na que menciona a APA Huellas de Sarria.",
-      "es": "El cartel de Sarria Cultura anuncia ocho jornadas de mercado de 17:00 a 20:00. Luscofusco Residencia Canina confirmó su participación en una historia de Instagram en la que menciona a APA Huellas de Sarria."
-    },
-    "source_url": "https://www.instagram.com/sarriacultura/",
-    "additional_sources": [
-      "https://www.instagram.com/luscofusco_residencia_canina/",
-      "https://www.instagram.com/apahuellasdesarria/"
-    ],
-    "verified": true,
-    "verified_on": "2026-12-21",
-    "source_id": "manual:nadal2026:Sarria:mercado-de-nadal:2026-12-21",
-    "id": "qf-2dbac7ca423c8d5a693fa00b"
   },
   {
     "title": {
@@ -6360,6 +6360,57 @@
   },
   {
     "title": {
+      "gl": "Taller de escritura de Microteatro",
+      "es": "Taller de escritura de Microteatro"
+    },
+    "town": "Online",
+    "venue": "UNED La Seu d´Urgell",
+    "date": "2027-01-21",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54705",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 20.0,
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "organizer": "UNED La Seu d´Urgell",
+    "source_id": "uned:54705",
+    "end_date": "2027-05-20",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-21",
+        "time": "18:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-02-18",
+        "time": "18:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-03-18",
+        "time": "18:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-04-15",
+        "time": "18:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-05-20",
+        "time": "18:00",
+        "end_time": "19:00"
+      }
+    ],
+    "time": "18:00",
+    "end_time": "19:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54705",
+    "id": "qf-8cf266e953a896f6a3aa087a"
+  },
+  {
+    "title": {
       "gl": "Concerto de Ángel Stanich",
       "es": "Concierto de Ángel Stanich"
     },
@@ -6930,6 +6981,57 @@
       }
     ],
     "id": "qf-632a13974c56999b5fe294ea"
+  },
+  {
+    "title": {
+      "gl": "La política de defensa común europea y colectiva de la OTAN ante los cambios del sistema internacional",
+      "es": "La política de defensa común europea y colectiva de la OTAN ante los cambios del sistema internacional"
+    },
+    "town": "Online",
+    "venue": "UNED La Rioja",
+    "date": "2027-02-16",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54545",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 50.0,
+    "verified": true,
+    "verified_on": "2026-12-21",
+    "organizer": "UNED La Rioja",
+    "source_id": "uned:54545",
+    "end_date": "2027-03-16",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-16",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-02-23",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-02",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-09",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-16",
+        "time": "17:30",
+        "end_time": "19:30"
+      }
+    ],
+    "time": "17:30",
+    "end_time": "19:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54545",
+    "id": "qf-802460943c9012aed140cab0"
   },
   {
     "title": {
