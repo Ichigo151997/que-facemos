@@ -80,11 +80,11 @@
       "name": "Cántigas e Frores — cursos e obradoiros tradicionais",
       "url": "https://www.cantigasefrores.gal/",
       "type": "traditional_culture_association",
-      "status": "candidate_pending_validation",
+      "status": "past_events_verified_future_pending",
       "priority": "high",
       "integration_strategy": "review_official_program_and_workshops",
       "publish_policy": "manual_verification",
-      "notes": "Investigar monográficos e cursos de baile, pandeireta, pandeiro e artesanía de instrumentos."
+      "notes": "2026-12-22: 43rd traditional culture course held 2-4 April 2026, fee €65 general/€55 members (LugoXa 2026-03-05 https://lugoxa.com/news/abren-as-inscricions-para-o-43o-curso-de-cultura-tradicional-galega-de-cantigas-e-frores/117441/). December 2026 program reported https://lugoxa.com/news/cantigas-e-frores-enche-de-musica-e-tradicion-o-nadal-lucense-cunha-ampla-programacion-cultural/143627/ . No future verified open enrollment; monitor new editions."
     },
     {
       "name": "Tradescola — baile, canto, pandeireta, pandeiro e construción tradicional",
@@ -322,29 +322,29 @@
       "name": "A Volta do Agro",
       "url": "https://www.instagram.com/avoltadoagro/",
       "type": "association_social_profile",
-      "status": "candidate_pending_event_validation",
+      "status": "past_events_verified_future_pending",
       "priority": "high",
       "integration_strategy": "review_course_announcements_and_one_off_workshops",
       "publish_policy": "manual_verification",
-      "notes": "Lugo. Revisar cursos e obradoiros de música, baile e cultura tradicional; contrastar datas e matrícula. Facebook: https://www.facebook.com/a-volta-do-agro"
+      "notes": "2026-12-22: Organizer listed in official Deputacion Lugo Apalpador program held 2026-12-20 https://deputacionlugo.gal/gl/node/85394 ; association social page requires manual checking. No future dated event confirmed."
     },
     {
       "name": "Oxeito – Escola do Tradi",
       "url": "https://oxeito.es/",
       "type": "association_website",
-      "status": "candidate_pending_event_validation",
+      "status": "past_events_verified_future_pending",
       "priority": "high",
       "publish_policy": "manual_verification",
-      "notes": "Lugo. Instagram https://www.instagram.com/oxeito.xabi/ e Facebook https://www.facebook.com/oxeito/. Revisar baile, canto, percusión, obradoiros e música en familia."
+      "notes": "2026-12-22: Official activities page https://oxeito.es/actividades confirms traditional dance/music shows but no reliable future event dates. Organizer in official 2026-12-20 Apalpador program https://deputacionlugo.gal/gl/node/85394 . Manual future-date verification required."
     },
     {
       "name": "Asociación Cultural Chaíño",
       "url": "https://lugoxa.com/",
       "type": "local_press",
-      "status": "candidate_pending_event_validation",
+      "status": "past_events_verified_future_pending",
       "priority": "high",
       "publish_policy": "manual_verification",
-      "notes": "Castro de Rei. Buscar Asociación Chaíño e Chaiño en LugoXa/TerraChaXa; obradoiros de música, canto, pandeireta, baile e festivais. Convocatoria contrastada: https://lugoxa.com/news/a-asociacion-chaino-de-castro-de-rei-organiza-dous-obradoiros-de-musica-e-baile-tradicional-o-dia-12/142403/"
+      "notes": "2026-12-22: Two past workshops held 2026-12-12 in Teleclub Castro de Rei: 16:00 introductory singing/pandereta and 18:00 regueifa dance, reported 2026-12-06 https://lugoxa.com/news/a-asociacion-chaino-de-castro-de-rei-organiza-dous-obradoiros-de-musica-e-baile-tradicional-o-dia-12/142403/ . No future workshop verified."
     },
     {
       "name": "COGAMI Lugo",
