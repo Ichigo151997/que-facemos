@@ -695,6 +695,36 @@
       "integration_strategy": "verify individual dates on current municipal pages; do not mix old Christmas years",
       "publish_policy": "manual_verification",
       "notes": "2026-12-22: 2026 local report confirms workshops 2026-12-22 to 2027-01-04, ages 4-14, 10:00-14:00, enrollment ended 2026-12-16; Papa Noel 2026-12-23 17:00-20:00, Festa Reis 2027-01-05. WARNING official municipal page /ampliar/143/OBRADOIROS-DE-NADAL.html appears older undated edition (ages 5-12 and different dates); do not treat as 2026-27."
+    },
+    {
+      "name": "Concello do Corgo — programación Nadal 2026-27",
+      "url": "https://www.concellodocorgo.com/2026/12/16/programacion-de-nadal-2/",
+      "type": "official_municipal_program",
+      "status": "official_program_verified_adapter_pending",
+      "priority": "high",
+      "integration_strategy": "extract dated individual sessions and separate enrollment deadlines",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: official 2026-12-16 program: free camp Dec 22,23,24,28,29,30 Jan 4,5 ages 3-12, 08:50-15:00, registration closed Dec 21; Xuvenlugo Dec 30 16:30-20:30 €3.50 enrollment through Dec 28; theatre O Cachopo Máxico listed Jan 3 19:00 but text weekday 'Sunday' conflicts with 2027 calendar (Jan 3 is Sunday, fine); Reis Jan 5 16:30 enrollment through Jan 4. Source https://www.concellodocorgo.com/2026/12/16/programacion-de-nadal-2/ ."
+    },
+    {
+      "name": "Concello de Rábade — Nadal e programación municipal",
+      "url": "https://www.concellorabade.es/",
+      "type": "municipal_calendar",
+      "status": "program_verified_secondary_official_detail_pending",
+      "priority": "high",
+      "integration_strategy": "verify against municipal originals and individual dates, deadlines and venues",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: municipal program reported 2026-12-02 https://terrachaxa.com/news/rabade-organiza-un-mes-de-actividades-polo-nadal/142650/ : Dec 26-27 Christmas market 12-14 and 16-20; Dec 31 noncompetitive race registration to Dec 28; Jan 5 Reis 17:00; Jan 9 Recheo de Reis. Official municipal social posts show music auditions Dec 15-16; require primary event detail for automated imports."
+    },
+    {
+      "name": "Concello de Guntín — campamento Nadal e axenda",
+      "url": "https://www.guntin.es/",
+      "type": "municipal_news",
+      "status": "municipal_social_announcement_verified_detail_pending",
+      "priority": "medium",
+      "integration_strategy": "locate official municipal original and verify future events and enrollment",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: Municipal social account mirror https://www.govserv.org/ES/Gunt%C3%ADn/597679716752503/Concello-de-Gunt%C3%ADn posted Dec 15: Christmas camp Dec 22,23,28,29,30 and Jan 4,7 10-14 pavilion, free with food donation, registration closed Dec 18. Mirror is not a primary official website; confirm original."
     }
   ],
   "discovery_strategy": {
