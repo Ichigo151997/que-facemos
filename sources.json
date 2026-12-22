@@ -665,6 +665,36 @@
       "integration_strategy": "crosscheck_daily_schedule_and_deduplicate_with_existing municipal sources",
       "publish_policy": "manual_verification",
       "notes": "2026-12-22: Official city Christmas hub lists Horta do Seminario, Fábrica da Luz, Espazo Orixe, concerts and sensory-friendly activities; calendar detail and closures need checking. Official program PDF linked."
+    },
+    {
+      "name": "Concello de Sarria — axenda oficial e programa Nadal 2026-27",
+      "url": "https://www.sarria.gal/gl/cidadania/participacion/eventos",
+      "type": "municipal_calendar",
+      "status": "official_calendar_verified_detail_pending",
+      "priority": "high",
+      "integration_strategy": "use official events calendar and Christmas program; verify each date, eligibility, registration and dedup",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: Official events calendar exists. Deputacion official 2026-12-18 notice confirms ~30 Christmas activities 2026-12-15 to 2027-01-15, free Circus Nova Áurea performances; official Sarria Concilia ludoteca 2026-12-22 to 2027-01-07 but applications closed 2026-12-07; do not imply open registration."
+    },
+    {
+      "name": "Concello de Castroverde — actualidade cultural e eventos",
+      "url": "https://concellodecastroverde.gal/",
+      "type": "municipal_news",
+      "status": "official_events_verified_adapter_pending",
+      "priority": "high",
+      "integration_strategy": "extract dated events from official municipal news and verify detailed schedule; deduplicate press",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: Official Festa da Xuventude on 2026-12-26 with Marbella and Fania Blanco Show; local press says 23:00 start (verify with organizer). Official 2026-27 children's campus 2026-12-22,23,24,28,29,30,31 and 2027-01-04,05, 09:30-13:30, ages 3-12; enrollment deadline already passed."
+    },
+    {
+      "name": "Concello de Friol — axenda e obradoiros",
+      "url": "https://www.concellodefriol.es/",
+      "type": "municipal_news",
+      "status": "municipal_source_verified_event_detail_pending",
+      "priority": "high",
+      "integration_strategy": "verify individual dates on current municipal pages; do not mix old Christmas years",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: 2026 local report confirms workshops 2026-12-22 to 2027-01-04, ages 4-14, 10:00-14:00, enrollment ended 2026-12-16; Papa Noel 2026-12-23 17:00-20:00, Festa Reis 2027-01-05. WARNING official municipal page /ampliar/143/OBRADOIROS-DE-NADAL.html appears older undated edition (ages 5-12 and different dates); do not treat as 2026-27."
     }
   ],
   "discovery_strategy": {
