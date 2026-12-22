@@ -90,11 +90,11 @@
       "name": "Tradescola — baile, canto, pandeireta, pandeiro e construción tradicional",
       "url": "https://tradescola.agg.gal/",
       "type": "traditional_music_school",
-      "status": "candidate_pending_event_validation",
+      "status": "official_listing_verified_event_adapter_pending",
       "priority": "high",
       "integration_strategy": "review_course_announcements_and_one_off_workshops",
       "publish_policy": "manual_verification",
-      "notes": "Buscar cursos monográficos con docente, data, lugar, matrícula e prezo; incluír construción de pandeiros e pandeiretas, baile tradicional e percusión."
+      "notes": "2026-12-22: Official news page confirms 2026-27 new-student enrollment 3-11 September 2026 (expired). Future course dates and enrollment windows must be verified separately; do not publish expired registration as open."
     },
     {
       "name": "Biblioteca Pública de Lugo — axenda oficial",
@@ -166,8 +166,8 @@
       "name": "Programa centros de convivencia Lugo",
       "url": "https://concellodelugo.gal/gl/actuacions/programa-de-animacion-sociocultural",
       "type": "municipal_program",
-      "status": "candidate_pending_validation",
-      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar.",
+      "status": "official_program_verified_detail_pending",
+      "notes": "2026-12-22: Municipal announcement confirms 111 activities across nine centers, generally 2026-11-02 to 2027-05-31, with Lugo residency restriction. Verify individual course schedule, eligibility and enrollment before event import.",
       "integration_strategy": "review_official_web_events",
       "publish_policy": "manual_verification_until_structured_feed_validated"
     },
@@ -232,7 +232,7 @@
       "status": "listing_access_verified_adapter_pending",
       "integration_strategy": "crawl_article_links_extract_event_dates_and_venues",
       "publish_policy": "manual_verification_until_parser_tested",
-      "notes": "Páxina accesible; contén noticias de programación, obradoiros, rutas e actividades; filtrar noticias sen eventos, datas pasadas e programas sen sesións concretas."
+      "notes": "2026-12-22: Official 2026 autumn youth program verified, ages 14-35, free, activities through 2026-12-23. Registration is subject to capacity, not a confirmed fixed deadline; adapter still pending."
     },
     {
       "name": "FADAS Lugo — Instagram",
