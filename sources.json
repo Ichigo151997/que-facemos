@@ -100,21 +100,21 @@
       "name": "Biblioteca Pública de Lugo — axenda oficial",
       "url": "https://bibliotecas.xunta.gal/gl/lugo/axenda",
       "type": "html_events",
-      "status": "candidate_pending_validation",
+      "status": "official_events_verified_adapter_pending",
       "priority": "high",
       "integration_strategy": "daily_discovery_and_review",
       "publish_policy": "manual_verification_until_parser_tested",
-      "notes": "Revisión prioritaria diaria de obradoiros, contacontos e actividades. Confirmar datos e dispoñibilidade antes de publicar."
+      "notes": "2026-12-22: Official listing and event detail accessible; individual entries provide dates, venue, audience and registration. One listing/detail time inconsistency observed for watercolor/lettering workshop; require detail-level time reconciliation and deduplication before automatic import."
     },
     {
       "name": "O Vello Cárcere — programación oficial",
       "url": "https://ovellocarceredelugo.gal/programacion-especial-nadal-26-27/",
       "type": "html_events",
-      "status": "candidate_pending_validation",
+      "status": "official_events_verified_adapter_pending",
       "priority": "high",
       "integration_strategy": "daily_discovery_and_review",
       "publish_policy": "manual_verification_until_parser_tested",
-      "notes": "Revisión prioritaria diaria: talleres, clubes de lectura y programación especial. No publicar automáticamente sin fecha, lugar y fuente confirmados."
+      "notes": "2026-12-22: Official Christmas 2026/27 program accessible with dated workshops and separate enrollment deadlines; validate schedule and dates, avoid treating combined date groups as one event, deduplicate weekly listings."
     },
     {
       "name": "Axenda Cultura Galicia",
