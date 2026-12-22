@@ -585,6 +585,56 @@
       "priority": "high",
       "publish_policy": "manual_verification_until_parser_tested",
       "notes": "Revisada 2026-12-22. Incluye festivales 2027 y eventos rurales. Las fechas estructuradas pueden contradecir el texto (XuvenLugo: fin 07/06/2027 frente a últimas sesiones 7 de enero); contrastar con organizador, no asumir horas de apertura ni recinto."
+    },
+    {
+      "name": "A Hedreira — calendario e obradoiros",
+      "url": "https://ahedreira.org/",
+      "type": "association_calendar",
+      "status": "source_verified_events_require_detail_check",
+      "priority": "medium",
+      "integration_strategy": "manual_detail_validation_then_work_adapter",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: Official site offers calendar and workshops, Catasol 17 Lugo; verify future dated entries and whether open to public."
+    },
+    {
+      "name": "Airiños de Orbazai — clases tradicionais",
+      "url": "https://lugoxa.com/es/news/airinos-de-orbazai-abre-el-plazo-de-inscripcion-para-el-curso-2026-2027-en-lugo/135437/",
+      "type": "association_courses",
+      "status": "source_verified_events_require_detail_check",
+      "priority": "medium",
+      "integration_strategy": "manual_detail_validation_then_work_adapter",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: 2026-27 course sessions Saturdays 2026-10-03 to 2027-05-29; XV Foliada 2027-06-05. Verify current enrollment with organizer, do not assume places open."
+    },
+    {
+      "name": "Mil Cores Lugo — obradoiros artísticos",
+      "url": "https://milcoreslugo.blogspot.com/",
+      "type": "association_courses",
+      "status": "source_verified_events_require_detail_check",
+      "priority": "medium",
+      "integration_strategy": "manual_detail_validation_then_work_adapter",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: Association offers drawing, painting, photography, audiovisual, design, furniture restoration, sewing; visible blog posts are 2025, no 2026-27 schedule verified."
+    },
+    {
+      "name": "Pazo de Feiras Lugo — eventos Xuvenlugo",
+      "url": "https://pfclugo.com/event/xuvenlugo/",
+      "type": "official_venue_calendar",
+      "status": "source_verified_events_require_detail_check",
+      "priority": "medium",
+      "integration_strategy": "manual_detail_validation_then_work_adapter",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: Xuvenlugo official 2026-12-05 to 2027-01-07; specific open dates and 16:30-20:30, €9 general, 8€ group 10+, free under 1 and over 70. Verify existing event duplicate before importing."
+    },
+    {
+      "name": "Concello Lugo — Fábrica da Luz e Espazo Orixe",
+      "url": "https://concellodelugo.gal/gl/novas/o-concello-abre-inscricions-para-gozar-dun-nadal-gastronomico-e-creativo-na-fabrica-da-luz-e",
+      "type": "official_municipal_program",
+      "status": "source_verified_events_require_detail_check",
+      "priority": "medium",
+      "integration_strategy": "manual_detail_validation_then_work_adapter",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: 18 free activities 2026-12-06 to 2026-12-28 for Lugo residents, registration required, 350 total places; need individual dates and capacity verification."
     }
   ],
   "discovery_strategy": {
