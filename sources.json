@@ -184,17 +184,17 @@
       "name": "Sociedade Micolóxica Lucus",
       "url": "https://www.smlucus.org",
       "type": "association",
-      "status": "candidate_pending_validation",
-      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar.",
+      "status": "official_activity_calendar_verified_future_dates_pending",
+      "notes": "2026-12-22: Official public activities https://www.smlucus.org/actividad/14/Proximas-actividades-publicas-de-la-SMLucus.html and courses https://www.smlucus.org/actividad/11/Cursos.html list 2026 courses and public Monday mycology sessions, free 20:00-21:30 at Casa das Asociacións, Parque da Milagrosa 8, Lugo. Last specific listed course 2026-12-13 is past. Check updated future dates and enrollment; distinguish public vs members-only. Work: build permitted page adapter and confirm year.",
       "integration_strategy": "review_public_calendar_or_social_posts",
       "publish_policy": "manual_verification_until_structured_feed_validated"
     },
     {
       "name": "Sociedad Filarmónica de Lugo",
-      "url": "https://www.filarmonicadelugo.com",
+      "url": "https://filarmonicadelugo.com/concertostempada2324-3-3/",
       "type": "association",
-      "status": "candidate_pending_validation",
-      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar.",
+      "status": "official_future_events_verified_adapter_pending",
+      "notes": "2026-12-22: Official season concerts: Ana Huerta piano 2027-01-09 20:00, Cuarteto Opus X + Octavio Vázquez 2027-01-14 20:00, Orquesta Fundación Filarmónica de Oviedo 2027-01-30 20:00, Concentus Lucensis 2027-02-26 20:00, Real Filharmonía de Galicia 2027-05-06 20:00; all at Círculo das Artes Lugo. Verify individual ticket price/availability (15€ listed for Dec 19 not necessarily for future). Work: import confirmed season, avoid duplicates.",
       "integration_strategy": "review_public_calendar_or_social_posts",
       "publish_policy": "manual_verification_until_structured_feed_validated"
     },
@@ -209,10 +209,10 @@
     },
     {
       "name": "Centro Social Madia Leva",
-      "url": "https://observatoriosaudepublica.sergas.gal/es/atopa-saude/centro-social-madia-leva",
+      "url": "https://agal-gz.org/blogues/index.php/madialeva/?tempskin=_MtExport",
       "type": "community_center",
-      "status": "candidate_pending_validation",
-      "notes": "Descubierta como fuente potencial; comprobar agenda, acceso y condiciones antes de automatizar.",
+      "status": "organizer_primary_archive_verified_future_pending",
+      "notes": "2026-12-22: Organization's public blog export shows dated posts, including Apalpador 2026-12-20 and book presentation 2026-11-26; https://agal-gz.org/blogues/index.php/madialeva/?tempskin=_MtExport . Secondary Viva Lugo announces Dec 27 13:30 Christmas lunch at venue but event page has contradictory metadata (Dec 17 vs Dec 27 and wrong weekday), requiring organizer confirmation before publishing. Work: check blog/social for future dated activities; never auto-publish conflicting secondary dates.",
       "integration_strategy": "review_public_calendar_or_social_posts",
       "publish_policy": "manual_verification_until_structured_feed_validated"
     },
