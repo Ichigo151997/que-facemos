@@ -576,6 +576,15 @@
       "status": "candidate_pending_validation",
       "scope": "Lugo",
       "notes": "Secondary source; contrast with organizer before publication."
+    },
+    {
+      "name": "Turismo Deputación de Lugo — agenda provincial",
+      "url": "https://turismo.deputacionlugo.gal/es/eventos-todos?field_date_month=All&field_date_year=All&page=0",
+      "type": "provincial_calendar",
+      "status": "listing_access_verified_adapter_pending",
+      "priority": "high",
+      "publish_policy": "manual_verification_until_parser_tested",
+      "notes": "Revisada 2026-12-22. Incluye festivales 2027 y eventos rurales. Las fechas estructuradas pueden contradecir el texto (XuvenLugo: fin 07/06/2027 frente a últimas sesiones 7 de enero); contrastar con organizador, no asumir horas de apertura ni recinto."
     }
   ],
   "discovery_strategy": {
