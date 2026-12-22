@@ -635,6 +635,36 @@
       "integration_strategy": "manual_detail_validation_then_work_adapter",
       "publish_policy": "manual_verification",
       "notes": "2026-12-22: 18 free activities 2026-12-06 to 2026-12-28 for Lugo residents, registration required, 350 total places; need individual dates and capacity verification."
+    },
+    {
+      "name": "Concello de Outeiro de Rei — programa ocio 2026-27",
+      "url": "https://outeiroderei.gal/programa-de-ocio-2026-2027/",
+      "type": "municipal_program",
+      "status": "official_program_verified_detail_pending",
+      "priority": "high",
+      "integration_strategy": "verify_each_activity_date_and_registration_before_import",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: Official 2026-27 schedule: Festa de Reis 2027-01-05 17:00, venue Casa da Cultura and municipal pavilion; other 2027 events listed. Course enrollment 2026-09-28 to 10-09 expired; do not advertise open places. Some displayed weekdays disagree with calendar dates; trust numeric date only after verification."
+    },
+    {
+      "name": "Terras do Miño — obradoiros medioambientais Deputación",
+      "url": "https://deputacionlugo.gal/es/node/85044",
+      "type": "official_workshops",
+      "status": "official_program_verified_detail_pending",
+      "priority": "high",
+      "integration_strategy": "verify_remaining_sessions_registration_and_deduplicate",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: Official provincial announcement dated 2026-09-26 confirms children's Christmas workshop 2026-12-28,29,30 (15 places) at Centro Interpretación Terras do Miño. Confirm current vacancies; earlier workshops already passed."
+    },
+    {
+      "name": "Concello Lugo — programa Nadal 2026-27 oficial mapas",
+      "url": "https://mapas.lugo.gal/gl/nadal-2026",
+      "type": "municipal_program",
+      "status": "official_program_verified_detail_pending",
+      "priority": "high",
+      "integration_strategy": "crosscheck_daily_schedule_and_deduplicate_with_existing municipal sources",
+      "publish_policy": "manual_verification",
+      "notes": "2026-12-22: Official city Christmas hub lists Horta do Seminario, Fábrica da Luz, Espazo Orixe, concerts and sensory-friendly activities; calendar detail and closures need checking. Official program PDF linked."
     }
   ],
   "discovery_strategy": {
