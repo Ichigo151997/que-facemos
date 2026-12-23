@@ -1638,5 +1638,26 @@
     "source": "VivaLugo — artes escénicas e música",
     "status": "pending_review",
     "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "Musical Tadeo Jones y la Lámpara maravillosa",
+    "url": "https://www.cultura.gal/gl/evento/127557/13/156189",
+    "status": "pending_review",
+    "reason": "Potential Galician major event: verify national reach and organizer",
+    "town": "Santiago de Compostela",
+    "province": "A Coruña",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "EUROPA EN GUERRA: Frentes oriental, atlántico, meridional e iliberal",
+    "url": "https://extension.uned.es/actividad/idactividad/56871",
+    "status": "pending_review",
+    "reason": "public registration link not found; access not confirmed"
+  },
+  {
+    "title": "APLICACIÓN PRÁCTICA A LA IA GENERATIVA",
+    "url": "https://extension.uned.es/actividad/idactividad/56721",
+    "status": "pending_review",
+    "reason": "public registration link not found; access not confirmed"
   }
 ]

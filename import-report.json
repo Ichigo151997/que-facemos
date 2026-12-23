@@ -1,24 +1,40 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-23",
   "results": [
     {
       "name": "Cultura de Galicia — RSS axenda",
       "url": "https://www.cultura.gal/gl/rssaxenda",
-      "status": "error",
-      "verified": 0,
-      "review": 0,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "partial",
+      "verified": 5,
+      "review": 1,
+      "review_examples": [
+        {
+          "title": "Musical Tadeo Jones y la Lámpara maravillosa",
+          "url": "https://www.cultura.gal/gl/evento/127557/13/156189",
+          "status": "pending_review",
+          "reason": "Potential Galician major event: verify national reach and organizer",
+          "town": "Santiago de Compostela",
+          "province": "A Coruña",
+          "date": "2026-12-26"
+        }
+      ]
     },
     {
       "name": "UNED — índice oficial de actividades",
       "url": "https://extension.uned.es/indice",
       "status": "partial",
-      "verified": 15,
-      "review": 1,
+      "verified": 23,
+      "review": 2,
       "review_examples": [
         {
-          "title": "AUDITORIA POSTERIOR AL DESPACHO ADUANERO",
-          "url": "https://extension.uned.es/actividad/idactividad/53427",
+          "title": "EUROPA EN GUERRA: Frentes oriental, atlántico, meridional e iliberal",
+          "url": "https://extension.uned.es/actividad/idactividad/56871",
+          "status": "pending_review",
+          "reason": "public registration link not found; access not confirmed"
+        },
+        {
+          "title": "APLICACIÓN PRÁCTICA A LA IA GENERATIVA",
+          "url": "https://extension.uned.es/actividad/idactividad/56721",
           "status": "pending_review",
           "reason": "public registration link not found; access not confirmed"
         }
@@ -28,7 +44,7 @@
       "name": "Concello da Coruña — axenda de concertos",
       "url": "https://www.coruna.gal/cultura/es/agenda/proximos-eventos?argIdioma=es&categoriaID=1416881828804",
       "status": "partial",
-      "verified": 11,
+      "verified": 9,
       "review": 1,
       "review_examples": [
         {
@@ -40,11 +56,11 @@
       ]
     }
   ],
-  "added": 2,
+  "added": 13,
   "updated": 0,
-  "total": 270,
-  "active": 215,
-  "archived": 55,
+  "total": 283,
+  "active": 208,
+  "archived": 75,
   "matched_existing": 24,
   "possible_duplicates": 0,
   "validation_errors": []

@@ -4898,6 +4898,29 @@
   },
   {
     "title": {
+      "gl": "Autoestopista intergaláctico",
+      "es": "Autoestopista intergaláctico"
+    },
+    "town": "Bóveda",
+    "venue": "Centro Sociocultural",
+    "date": "2026-12-30",
+    "source_url": "https://www.cultura.gal/gl/evento/129638/13/157934",
+    "category": "Cultura",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "source_id": "cultura:157934",
+    "time": "17:30",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/pistacatro-600x400.png",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/pistacatro-600x400.png",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-869d22381666022ade626d6f"
+  },
+  {
+    "title": {
       "gl": "Nadal Máxico",
       "es": "Navidad Mágica"
     },
@@ -4934,6 +4957,29 @@
     "time": "18:30",
     "source_id": "manual:nadal2026:Lugo:contacontos-don-nevado-e-os-copitos:2026-12-30",
     "id": "qf-b563360235a2ac99ffeee449"
+  },
+  {
+    "title": {
+      "gl": "Cantámoslle ao Nadal",
+      "es": "Cantámoslle ao Nadal"
+    },
+    "town": "Lugo",
+    "venue": "Carpa de Nadal da Praza da Horta do Seminario",
+    "date": "2026-12-30",
+    "source_url": "https://www.cultura.gal/gl/evento/129632/7/157916",
+    "category": "Cultura",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "source_id": "cultura:157916",
+    "time": "19:30",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/acordeireta-600x400.png",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/acordeireta-600x400.png",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-521f3b9096f5fa9641322ccc"
   },
   {
     "title": {
@@ -5816,6 +5862,60 @@
   },
   {
     "title": {
+      "gl": "La IA como instrumento para el docente y el inspector de educación",
+      "es": "La IA como instrumento para el docente y el inspector de educación"
+    },
+    "town": "Online",
+    "venue": "UNED Vila-real",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57087",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 35.0,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "organizer": "UNED Vila-real",
+    "source_id": "uned:57087",
+    "end_date": "2027-02-01",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-01-11",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-22",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-01",
+        "time": "17:00",
+        "end_time": "19:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57087",
+    "id": "qf-abc845e3211e21165481cca0"
+  },
+  {
+    "title": {
       "gl": "Mediación civil, familiar e comunitaria (8ª edición)",
       "es": "Mediación civil, familiar y comunitaria (8ª edición)"
     },
@@ -6129,6 +6229,123 @@
       }
     ],
     "id": "qf-fbedf4b3f1ff90608b0b938a"
+  },
+  {
+    "title": {
+      "gl": "Historia de la hipnosis y aplicación clínica",
+      "es": "Historia de la hipnosis y aplicación clínica"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56665",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 29.0,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:56665",
+    "end_date": "2027-01-21",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "18:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "18:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "18:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-21",
+        "time": "18:00",
+        "end_time": "21:00"
+      }
+    ],
+    "time": "18:00",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56665",
+    "id": "qf-9410a08bcd0868079edb82da"
+  },
+  {
+    "title": {
+      "gl": "Matemáticas para la ingeniería",
+      "es": "Matemáticas para la ingeniería"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56903",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 41.0,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:56903",
+    "end_date": "2027-01-29",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-15",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-22",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-25",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-27",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-29",
+        "time": "18:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "18:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56903",
+    "id": "qf-028e6b9869510d63c585310e"
   },
   {
     "title": {
@@ -6862,6 +7079,60 @@
   },
   {
     "title": {
+      "gl": "Formación en seguridad vial (cuarta edición)",
+      "es": "Formación en seguridad vial (cuarta edición)"
+    },
+    "town": "Online",
+    "venue": "UNED Ourense",
+    "date": "2027-02-15",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56727",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "organizer": "UNED Ourense",
+    "source_id": "uned:56727",
+    "end_date": "2027-02-17",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-15",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "18:30",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-16",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-16",
+        "time": "18:30",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-17",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-17",
+        "time": "18:30",
+        "end_time": "21:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56727",
+    "id": "qf-97c8437fd7a473e753d9c033"
+  },
+  {
+    "title": {
       "gl": "Dialogando con los filósofos del Medievo y del Renacimiento. Lecturas filosóficas escogidas. II Parte. ( 3.ª edición)",
       "es": "Dialogando con los filósofos del Medievo y del Renacimiento. Lecturas filosóficas escogidas. II Parte. ( 3.ª edición)"
     },
@@ -7286,6 +7557,101 @@
   },
   {
     "title": {
+      "gl": "El Imperio del Sol Naciente: Arte y cultura de Japón II",
+      "es": "El Imperio del Sol Naciente: Arte y cultura de Japón II"
+    },
+    "town": "Online",
+    "venue": "UNED Pamplona",
+    "date": "2027-02-22",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57393",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "organizer": "UNED Pamplona",
+    "source_id": "uned:57393",
+    "end_date": "2027-02-26",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-22",
+        "time": "16:30",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-23",
+        "time": "16:30",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "16:30",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-25",
+        "time": "16:30",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-26",
+        "time": "16:30",
+        "end_time": "18:30"
+      }
+    ],
+    "time": "16:30",
+    "end_time": "18:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57393",
+    "id": "qf-7f142f03340898de85297c7a"
+  },
+  {
+    "title": {
+      "gl": "Mis primeros pasos en la UNED de Pamplona: plan de acogida segundo semestre 2026-2027",
+      "es": "Mis primeros pasos en la UNED de Pamplona: plan de acogida segundo semestre 2026-2027"
+    },
+    "town": "Online",
+    "venue": "UNED Pamplona",
+    "date": "2027-02-23",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56635",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "organizer": "UNED Pamplona",
+    "source_id": "uned:56635",
+    "time": "18:00",
+    "end_time": "19:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56635",
+    "id": "qf-35040e687736938c449a6ffe"
+  },
+  {
+    "title": {
+      "gl": "Conferencia: “Cuando no vemos solución: prevención de la conducta suicida”",
+      "es": "Conferencia: “Cuando no vemos solución: prevención de la conducta suicida”"
+    },
+    "town": "Online",
+    "venue": "UNED Pamplona",
+    "date": "2027-02-23",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57375",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "organizer": "UNED Pamplona",
+    "source_id": "uned:57375",
+    "time": "19:00",
+    "end_time": "20:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57375",
+    "id": "qf-7f0057113fd607222fe5bee9"
+  },
+  {
+    "title": {
       "gl": "Ansiedad paso a paso",
       "es": "Ansiedad paso a paso"
     },
@@ -7429,6 +7795,28 @@
     "end_time": "20:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/57455",
     "id": "qf-1c789b94dcdd1f894b568d55"
+  },
+  {
+    "title": {
+      "gl": "Conferencia: “¿Vivimos con más ansiedad que nunca?”",
+      "es": "Conferencia: “¿Vivimos con más ansiedad que nunca?”"
+    },
+    "town": "Online",
+    "venue": "UNED Pamplona",
+    "date": "2027-02-25",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57371",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "organizer": "UNED Pamplona",
+    "source_id": "uned:57371",
+    "time": "19:00",
+    "end_time": "20:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57371",
+    "id": "qf-b3cc164567d023c710f33d02"
   },
   {
     "title": {
@@ -7601,6 +7989,101 @@
     "end_time": "13:30",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/54801",
     "id": "qf-38ef9f417374beb8fdd952fa"
+  },
+  {
+    "title": {
+      "gl": "El Héroe y La Muerte: Influencia cultural de mitos y creencias en el proceso de duelo 2027",
+      "es": "El Héroe y La Muerte: Influencia cultural de mitos y creencias en el proceso de duelo 2027"
+    },
+    "town": "Online",
+    "venue": "UNED Pamplona",
+    "date": "2027-03-02",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57401",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "organizer": "UNED Pamplona",
+    "source_id": "uned:57401",
+    "end_date": "2027-03-23",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-03-02",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-04",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-09",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-16",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-23",
+        "time": "18:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "18:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57401",
+    "id": "qf-3431c4c24fe5ed956370dc78"
+  },
+  {
+    "title": {
+      "gl": "Cómo realizar, presentar y defender trabajos académicos: TFG y TFM 2026-2027 (Nueva edición)",
+      "es": "Cómo realizar, presentar y defender trabajos académicos: TFG y TFM 2026-2027 (Nueva edición)"
+    },
+    "town": "Online",
+    "venue": "UNED Pamplona",
+    "date": "2027-03-03",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54159",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "organizer": "UNED Pamplona",
+    "source_id": "uned:54159",
+    "end_date": "2027-03-11",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-03-03",
+        "time": "16:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-03-04",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-03-10",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-03-11",
+        "time": "16:00",
+        "end_time": "18:30"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54159",
+    "id": "qf-07028e55e4e5dd17fe1247b6"
   },
   {
     "title": {
@@ -7864,6 +8347,45 @@
       "es": "Reservas abiertas. Consulta el horario y el precio con la organización."
     },
     "id": "qf-65dbf4c16f3501d7fc82e6eb"
+  },
+  {
+    "title": {
+      "gl": "Técnicas de estudio para mejorar tus notas",
+      "es": "Técnicas de estudio para mejorar tus notas"
+    },
+    "town": "Online",
+    "venue": "UNED Pamplona",
+    "date": "2027-03-15",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56955",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-23",
+    "organizer": "UNED Pamplona",
+    "source_id": "uned:56955",
+    "end_date": "2027-03-17",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-03-15",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-03-16",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-03-17",
+        "time": "16:00",
+        "end_time": "19:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56955",
+    "id": "qf-cd0fc64a0bdaacfb53460033"
   },
   {
     "title": {
