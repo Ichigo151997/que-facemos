@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "results": [
     {
       "name": "Cultura de Galicia — RSS axenda",
       "url": "https://www.cultura.gal/gl/rssaxenda",
       "status": "partial",
-      "verified": 5,
+      "verified": 4,
       "review": 1,
       "review_examples": [
         {
@@ -23,18 +23,12 @@
       "name": "UNED — índice oficial de actividades",
       "url": "https://extension.uned.es/indice",
       "status": "partial",
-      "verified": 23,
-      "review": 2,
+      "verified": 32,
+      "review": 1,
       "review_examples": [
         {
-          "title": "EUROPA EN GUERRA: Frentes oriental, atlántico, meridional e iliberal",
-          "url": "https://extension.uned.es/actividad/idactividad/56871",
-          "status": "pending_review",
-          "reason": "public registration link not found; access not confirmed"
-        },
-        {
-          "title": "APLICACIÓN PRÁCTICA A LA IA GENERATIVA",
-          "url": "https://extension.uned.es/actividad/idactividad/56721",
+          "title": "CURSO DE MEDIACIÓN CIVIL, MERCANTIL Y FAMILIAR (1ª Edición).",
+          "url": "https://extension.uned.es/actividad/idactividad/56929",
           "status": "pending_review",
           "reason": "public registration link not found; access not confirmed"
         }
@@ -56,12 +50,12 @@
       ]
     }
   ],
-  "added": 13,
+  "added": 17,
   "updated": 0,
-  "total": 283,
-  "active": 208,
-  "archived": 75,
-  "matched_existing": 24,
+  "total": 300,
+  "active": 210,
+  "archived": 90,
+  "matched_existing": 28,
   "possible_duplicates": 0,
   "validation_errors": []
 }

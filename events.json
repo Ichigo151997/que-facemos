@@ -5862,6 +5862,124 @@
   },
   {
     "title": {
+      "gl": "Adaptaciones cinematográficas. Adaptación de un texto literario a un guion cinematográfico (I)",
+      "es": "Adaptaciones cinematográficas. Adaptación de un texto literario a un guion cinematográfico (I)"
+    },
+    "town": "Online",
+    "venue": "UNED Aula Vigo",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54325",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 29.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Aula Vigo",
+    "source_id": "uned:54325",
+    "end_date": "2027-01-23",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-22",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-23",
+        "time": "10:00",
+        "end_time": "13:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54325",
+    "id": "qf-1adb424f71035b007703fa7e"
+  },
+  {
+    "title": {
+      "gl": "Constitución, Organización del Estado y Administración Pública",
+      "es": "Constitución, Organización del Estado y Administración Pública"
+    },
+    "town": "Online",
+    "venue": "UNED Aula Lalín",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56521",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 65.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Aula Lalín",
+    "source_id": "uned:56521",
+    "end_date": "2027-02-19",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "17:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "17:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-01-15",
+        "time": "10:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "17:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "17:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-01-22",
+        "time": "10:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-02-03",
+        "time": "17:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-02-05",
+        "time": "10:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "17:30",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2027-02-19",
+        "time": "10:30",
+        "end_time": "13:30"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56521",
+    "id": "qf-56c696fcb7a4a9281836ec12"
+  },
+  {
+    "title": {
       "gl": "La IA como instrumento para el docente y el inspector de educación",
       "es": "La IA como instrumento para el docente y el inspector de educación"
     },
@@ -5913,6 +6031,233 @@
     ],
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/57087",
     "id": "qf-abc845e3211e21165481cca0"
+  },
+  {
+    "title": {
+      "gl": "La adicción, ¿una cadena elegida?",
+      "es": "La adicción, ¿una cadena elegida?"
+    },
+    "town": "Online",
+    "venue": "UNED Aula Vigo",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56319",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 25.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Aula Vigo",
+    "source_id": "uned:56319",
+    "end_date": "2027-01-22",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "11:00",
+        "end_time": "12:30"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "11:00",
+        "end_time": "12:30"
+      },
+      {
+        "date": "2027-01-15",
+        "time": "11:00",
+        "end_time": "12:30"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "11:00",
+        "end_time": "12:30"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "11:00",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-01-22",
+        "time": "11:00",
+        "end_time": "13:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56319",
+    "id": "qf-1dedfe7c3b4ada49e8094c38"
+  },
+  {
+    "title": {
+      "gl": "MBSR: Reducción del Estrés basado en la Atención Plena",
+      "es": "MBSR: Reducción del Estrés basado en la Atención Plena"
+    },
+    "town": "Online",
+    "venue": "UNED Aula Vigo",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56343",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 135.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Aula Vigo",
+    "source_id": "uned:56343",
+    "end_date": "2027-03-03",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "19:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "19:00",
+        "end_time": "21:45"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "19:00",
+        "end_time": "21:45"
+      },
+      {
+        "date": "2027-01-27",
+        "time": "19:00",
+        "end_time": "21:45"
+      },
+      {
+        "date": "2027-02-03",
+        "time": "19:00",
+        "end_time": "21:45"
+      },
+      {
+        "date": "2027-02-10",
+        "time": "19:00",
+        "end_time": "21:45"
+      },
+      {
+        "date": "2027-02-18",
+        "time": "19:00",
+        "end_time": "21:45"
+      },
+      {
+        "date": "2027-02-20",
+        "time": "10:00",
+        "end_time": "17:00"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "19:00",
+        "end_time": "21:45"
+      },
+      {
+        "date": "2027-03-03",
+        "time": "19:00",
+        "end_time": "21:45"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56343",
+    "id": "qf-22e69e01cf486870c4b42242"
+  },
+  {
+    "title": {
+      "gl": "Matemáticas para entender el mundo: Cálculo básico, matemática financiera, funciones, geometría, estadística y tratamiento del azar",
+      "es": "Matemáticas para entender el mundo: Cálculo básico, matemática financiera, funciones, geometría, estadística y tratamiento del azar"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/53645",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 65.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:53645",
+    "end_date": "2027-03-05",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-25",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-27",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-03",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-08",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-10",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-03",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-05",
+        "time": "12:00",
+        "end_time": "14:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/53645",
+    "id": "qf-3a1e2cba7963b44188b549c3"
   },
   {
     "title": {
@@ -6140,6 +6485,298 @@
   },
   {
     "title": {
+      "gl": "Sin miedo a la tecnología: aprende a navegar y a usar la IA",
+      "es": "Sin miedo a la tecnología: aprende a navegar y a usar la IA"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/53883",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 37.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:53883",
+    "end_date": "2027-03-08",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "11:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "11:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-01-25",
+        "time": "11:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-02-08",
+        "time": "11:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "11:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "11:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "11:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2027-03-08",
+        "time": "11:30",
+        "end_time": "13:30"
+      }
+    ],
+    "time": "11:30",
+    "end_time": "13:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/53883",
+    "id": "qf-ea035b5508c9d9f154ef34ab"
+  },
+  {
+    "title": {
+      "gl": "Inteligencia Artificial en la docencia: iniciación, herramientas y usos prácticos",
+      "es": "Inteligencia Artificial en la docencia: iniciación, herramientas y usos prácticos"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55963",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 65.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:55963",
+    "end_date": "2027-03-15",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-01-15",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-01-22",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-02-03",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-02-05",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-02-19",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-02-26",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-03-03",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-03-05",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-03-08",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-03-10",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-03-12",
+        "time": "15:00",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-03-15",
+        "time": "15:00",
+        "end_time": "16:30"
+      }
+    ],
+    "time": "15:00",
+    "end_time": "16:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55963",
+    "id": "qf-b7612f8136003633b4db5c70"
+  },
+  {
+    "title": {
+      "gl": "Alemán básico A2",
+      "es": "Alemán básico A2"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54065",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 55.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:54065",
+    "end_date": "2027-02-26",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-01-15",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-01-22",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-01",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-05",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-19",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "16:00",
+        "end_time": "18:30"
+      },
+      {
+        "date": "2027-02-26",
+        "time": "16:00",
+        "end_time": "18:30"
+      }
+    ],
+    "time": "16:00",
+    "end_time": "18:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54065",
+    "id": "qf-79dfa21e6be53b1e06ce875e"
+  },
+  {
+    "title": {
+      "gl": "Delegado/a de protección infantil en el fútbol: juego sin riesgos y deporte educativo",
+      "es": "Delegado/a de protección infantil en el fútbol: juego sin riesgos y deporte educativo"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54527",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 155.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:54527",
+    "end_date": "2027-01-22",
+    "date_type": "range",
+    "time": "16:00",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54527",
+    "id": "qf-102e5aeb6607d87e33b18e45"
+  },
+  {
+    "title": {
       "gl": "Obradoiro de acompañamento educativo inclusivo e afectivo",
       "es": "Taller de acompañamiento educativo inclusivo y afectivo"
     },
@@ -6186,6 +6823,57 @@
   },
   {
     "title": {
+      "gl": "Atención sociosanitaria a personas dependientes",
+      "es": "Atención sociosanitaria a personas dependientes"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55953",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 45.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:55953",
+    "end_date": "2027-03-01",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "17:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "17:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "17:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "17:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "17:00",
+        "end_time": "21:00"
+      }
+    ],
+    "time": "17:00",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55953",
+    "id": "qf-691732cc944b1e7dc3e909e6"
+  },
+  {
+    "title": {
       "gl": "Bienestar Físico y Emocional",
       "es": "Bienestar Físico y Emocional"
     },
@@ -6229,6 +6917,137 @@
       }
     ],
     "id": "qf-fbedf4b3f1ff90608b0b938a"
+  },
+  {
+    "title": {
+      "gl": "Ajedrez estratégico: planes, posiciones y toma de decisiones",
+      "es": "Ajedrez estratégico: planes, posiciones y toma de decisiones"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54361",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 85.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:54361",
+    "end_date": "2027-03-04",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-12",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-19",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-21",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-25",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-26",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-28",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-02",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-04",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-08",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-09",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-11",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-23",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-25",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-02",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-04",
+        "time": "18:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "18:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54361",
+    "id": "qf-3e7eb197133763ebefea1784"
   },
   {
     "title": {
@@ -6435,6 +7254,158 @@
   },
   {
     "title": {
+      "gl": "Portugués Intermedio",
+      "es": "Portugués Intermedio"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54039",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 65.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:54039",
+    "end_date": "2027-03-04",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "18:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "18:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "18:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-01-21",
+        "time": "18:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-02-04",
+        "time": "18:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "18:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "18:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-02-25",
+        "time": "18:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "18:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-03-04",
+        "time": "18:30",
+        "end_time": "21:30"
+      }
+    ],
+    "time": "18:30",
+    "end_time": "21:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54039",
+    "id": "qf-adf8f4c597eb208dea78e0e9"
+  },
+  {
+    "title": {
+      "gl": "El uso de la fuerza legítima",
+      "es": "El uso de la fuerza legítima"
+    },
+    "town": "Online",
+    "venue": "UNED Pontevedra",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55411",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 45.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Pontevedra",
+    "source_id": "uned:55411",
+    "end_date": "2027-03-03",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-03",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-03-03",
+        "time": "19:00",
+        "end_time": "21:00"
+      }
+    ],
+    "time": "19:00",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55411",
+    "id": "qf-76fcfca91fe1382c0a49f169"
+  },
+  {
+    "title": {
       "gl": "Club de Lectura antropológica 2026-2027",
       "es": "Club de Lectura antropológica 2026-2027"
     },
@@ -6574,6 +7545,62 @@
     "additional_sources": [
       "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/kase-o-camisa-de-fuerza/suceso/1453920276696"
     ]
+  },
+  {
+    "title": {
+      "gl": "Curso de Canva: Diseño Gráfico para Todos",
+      "es": "Curso de Canva: Diseño Gráfico para Todos"
+    },
+    "town": "Online",
+    "venue": "UNED Aula de Vega de Espinareda",
+    "date": "2027-01-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56687",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 3.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Aula de Vega de Espinareda",
+    "source_id": "uned:56687",
+    "end_date": "2027-02-03",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-18",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-01-25",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-01-27",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-02-01",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-02-03",
+        "time": "16:00",
+        "end_time": "18:00"
+      }
+    ],
+    "time": "16:00",
+    "end_time": "18:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56687",
+    "id": "qf-fd3baaf8345735dcb074bed1"
   },
   {
     "title": {
@@ -7076,6 +8103,28 @@
     "audience": "family",
     "time": "18:00",
     "id": "qf-0a670f453377448cce2f6f97"
+  },
+  {
+    "title": {
+      "gl": "CURSO DE MEDIACIÓN CIVIL, FAMILIAR Y COMUNITARIA - 7ª Edición (Válido para la inscripción en el registro de mediadores del Ministerio de Justicia de España y en el turno de mediadores del Departament de Justícia de la Generalitat de Catalunya). Resolución de 9/11/21, 9/C4",
+      "es": "CURSO DE MEDIACIÓN CIVIL, FAMILIAR Y COMUNITARIA - 7ª Edición (Válido para la inscripción en el registro de mediadores del Ministerio de Justicia de España y en el turno de mediadores del Departament de Justícia de la Generalitat de Catalunya). Resolución de 9/11/21, 9/C4"
+    },
+    "town": "Online",
+    "venue": "UNED Salt/Girona",
+    "date": "2027-02-15",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55609",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 425.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Salt/Girona",
+    "source_id": "uned:55609",
+    "end_date": "2027-05-31",
+    "date_type": "range",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55609",
+    "id": "qf-c495bd064d909e180299deb1"
   },
   {
     "title": {
@@ -8262,6 +9311,60 @@
   },
   {
     "title": {
+      "gl": "Boscos font de salut i vida: Descobrir un arbre emblemàtic: el teix.",
+      "es": "Boscos font de salut i vida: Descobrir un arbre emblemàtic: el teix."
+    },
+    "town": "Online",
+    "venue": "UNED Salt/Girona",
+    "date": "2027-03-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54675",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 60.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Salt/Girona",
+    "source_id": "uned:54675",
+    "end_date": "2027-04-10",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-03-11",
+        "time": "18:00",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-18",
+        "time": "18:00",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-20",
+        "time": "09:30",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-04-01",
+        "time": "18:00",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-04-08",
+        "time": "18:00",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-04-10",
+        "time": "09:30",
+        "end_time": "13:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54675",
+    "id": "qf-fa63ef2a8feb0e45389cdeb1"
+  },
+  {
+    "title": {
       "gl": "CHEMSEX y SLAMSEX. Un riesgo emergente para la salud pública.",
       "es": "CHEMSEX y SLAMSEX. Un riesgo emergente para la salud pública."
     },
@@ -8710,6 +9813,62 @@
     "scope": "galicia_major",
     "time": "21:00",
     "id": "qf-94b24269fc2ddb4670f73a7a"
+  },
+  {
+    "title": {
+      "gl": "El Peritaje Psicológico (34ª edición)",
+      "es": "El Peritaje Psicológico (34ª edición)"
+    },
+    "town": "Online",
+    "venue": "UNED Salt/Girona",
+    "date": "2027-05-31",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55563",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 350.0,
+    "verified": true,
+    "verified_on": "2026-12-24",
+    "organizer": "UNED Salt/Girona",
+    "source_id": "uned:55563",
+    "end_date": "2027-09-27",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-05-31",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-06-06",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-08-02",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-08-16",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-09-13",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-09-27",
+        "time": "19:00",
+        "end_time": "21:00"
+      }
+    ],
+    "time": "19:00",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55563",
+    "id": "qf-b5813287fe6837aeef8ce9e6"
   },
   {
     "title": {
