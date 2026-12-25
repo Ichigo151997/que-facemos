@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "results": [
     {
       "name": "Cultura de Galicia — RSS axenda",
@@ -23,12 +23,18 @@
       "name": "UNED — índice oficial de actividades",
       "url": "https://extension.uned.es/indice",
       "status": "partial",
-      "verified": 32,
-      "review": 1,
+      "verified": 15,
+      "review": 2,
       "review_examples": [
         {
-          "title": "CURSO DE MEDIACIÓN CIVIL, MERCANTIL Y FAMILIAR (1ª Edición).",
-          "url": "https://extension.uned.es/actividad/idactividad/56929",
+          "title": "Presentación del libro: “Y lloró la Alhambra”",
+          "url": "https://extension.uned.es/actividad/idactividad/57639",
+          "status": "pending_review",
+          "reason": "public registration link not found; access not confirmed"
+        },
+        {
+          "title": "Puesta al día en Psicología Clínica y de la Salud. Actualización 2028",
+          "url": "https://extension.uned.es/actividad/idactividad/56147",
           "status": "pending_review",
           "reason": "public registration link not found; access not confirmed"
         }
@@ -50,11 +56,11 @@
       ]
     }
   ],
-  "added": 17,
+  "added": 0,
   "updated": 0,
   "total": 300,
-  "active": 210,
-  "archived": 90,
+  "active": 205,
+  "archived": 95,
   "matched_existing": 28,
   "possible_duplicates": 0,
   "validation_errors": []
