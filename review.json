@@ -2552,5 +2552,10 @@
     "source": "VivaLugo — artes escénicas e música",
     "status": "pending_review",
     "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "url": "https://extension.uned.es/indice",
+    "status": "pending_review",
+    "reason": "30 listings deferred by detail request limit"
   }
 ]

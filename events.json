@@ -5980,6 +5980,28 @@
   },
   {
     "title": {
+      "gl": "Introducción al Pole Sport: perspectiva académica, deportiva y competitiva (Reedición 2027)",
+      "es": "Introducción al Pole Sport: perspectiva académica, deportiva y competitiva (Reedición 2027)"
+    },
+    "town": "Online",
+    "venue": "UNED Tudela",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56409",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 15.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Tudela",
+    "source_id": "uned:56409",
+    "end_date": "2027-01-24",
+    "date_type": "range",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56409",
+    "id": "qf-ad4de65da76191b629c4dabe"
+  },
+  {
+    "title": {
       "gl": "La IA como instrumento para el docente y el inspector de educación",
       "es": "La IA como instrumento para el docente y el inspector de educación"
     },
@@ -6485,6 +6507,42 @@
   },
   {
     "title": {
+      "gl": "Depredadores digitales: protección policial de la indemnidad sexual de menores y adolescentes en la era online",
+      "es": "Depredadores digitales: protección policial de la indemnidad sexual de menores y adolescentes en la era online"
+    },
+    "town": "Online",
+    "venue": "UNED Vila-real",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54871",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 65.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Vila-real",
+    "source_id": "uned:54871",
+    "end_date": "2027-02-07",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "09:00",
+        "end_time": "11:00"
+      },
+      {
+        "date": "2027-02-07",
+        "time": "09:00",
+        "end_time": "11:00"
+      }
+    ],
+    "time": "09:00",
+    "end_time": "11:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54871",
+    "id": "qf-1cc6aa94489e4fdaeb81e8d2"
+  },
+  {
+    "title": {
       "gl": "Sin miedo a la tecnología: aprende a navegar y a usar la IA",
       "es": "Sin miedo a la tecnología: aprende a navegar y a usar la IA"
     },
@@ -6753,6 +6811,30 @@
   },
   {
     "title": {
+      "gl": "Análisis criminológico, victimológico y jurídico del fenómeno true crime",
+      "es": "Análisis criminológico, victimológico y jurídico del fenómeno true crime"
+    },
+    "town": "Online",
+    "venue": "UNED Tudela",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54499",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 50.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Tudela",
+    "source_id": "uned:54499",
+    "end_date": "2027-01-15",
+    "date_type": "range",
+    "time": "16:00",
+    "end_time": "19:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54499",
+    "id": "qf-13e06c188d4678399e38deab"
+  },
+  {
+    "title": {
       "gl": "Delegado/a de protección infantil en el fútbol: juego sin riesgos y deporte educativo",
       "es": "Delegado/a de protección infantil en el fútbol: juego sin riesgos y deporte educativo"
     },
@@ -6920,6 +7002,30 @@
   },
   {
     "title": {
+      "gl": "Inteligencia Artificial aplicada a la medicina: fundamentos, aplicaciones y modelos generativos",
+      "es": "Inteligencia Artificial aplicada a la medicina: fundamentos, aplicaciones y modelos generativos"
+    },
+    "town": "Online",
+    "venue": "UNED Tudela",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55895",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Tudela",
+    "source_id": "uned:55895",
+    "end_date": "2027-01-22",
+    "date_type": "range",
+    "time": "17:00",
+    "end_time": "19:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55895",
+    "id": "qf-3ebcddf3c5ae853a7b751fa6"
+  },
+  {
+    "title": {
       "gl": "Ajedrez estratégico: planes, posiciones y toma de decisiones",
       "es": "Ajedrez estratégico: planes, posiciones y toma de decisiones"
     },
@@ -7048,6 +7154,62 @@
     "end_time": "20:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/54361",
     "id": "qf-3e7eb197133763ebefea1784"
+  },
+  {
+    "title": {
+      "gl": "Descubriendo el cine español: tendencias, nombres y obras fundamentales",
+      "es": "Descubriendo el cine español: tendencias, nombres y obras fundamentales"
+    },
+    "town": "Online",
+    "venue": "UNED Vitoria - Gasteiz",
+    "date": "2027-01-11",
+    "source_url": "https://extension.uned.es/actividad/idactividad/54435",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 50.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Vitoria - Gasteiz",
+    "source_id": "uned:54435",
+    "end_date": "2027-02-18",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-11",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-16",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-18",
+        "time": "18:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "18:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/54435",
+    "id": "qf-b5880dabcfb8d6cc9c2dfba7"
   },
   {
     "title": {
@@ -7406,6 +7568,293 @@
   },
   {
     "title": {
+      "gl": "Negociación estratégica: influencia, persuasión y gestión de bloqueos",
+      "es": "Negociación estratégica: influencia, persuasión y gestión de bloqueos"
+    },
+    "town": "Online",
+    "venue": "UNED Tudela",
+    "date": "2027-01-12",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56205",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Tudela",
+    "source_id": "uned:56205",
+    "end_date": "2027-01-21",
+    "date_type": "range",
+    "time": "09:30",
+    "end_time": "12:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56205",
+    "id": "qf-f88f3bb7578987b5ffb0646f"
+  },
+  {
+    "title": {
+      "gl": "1ª Jornadas sNOOC Community: Tecnología con propósito: educación, inclusión y ciudadanía digital",
+      "es": "1ª Jornadas sNOOC Community: Tecnología con propósito: educación, inclusión y ciudadanía digital"
+    },
+    "town": "Online",
+    "venue": "UNED Tudela",
+    "date": "2027-01-13",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57129",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Tudela",
+    "source_id": "uned:57129",
+    "end_date": "2027-01-14",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-13",
+        "time": "16:15",
+        "end_time": "16:30"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "16:30",
+        "end_time": "17:45"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "17:45",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "19:00",
+        "end_time": "20:15"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "16:30",
+        "end_time": "17:45"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "17:45",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "19:00",
+        "end_time": "20:15"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "20:15",
+        "end_time": "20:30"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57129",
+    "id": "qf-d526cf5d81d7f5c5753ae180"
+  },
+  {
+    "title": {
+      "gl": "Análisis de textos con IA. De lo superficial a lo exhaustivo (Segunda edición)",
+      "es": "Análisis de textos con IA. De lo superficial a lo exhaustivo (Segunda edición)"
+    },
+    "town": "Online",
+    "venue": "UNED Tudela",
+    "date": "2027-01-13",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57051",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 60.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Tudela",
+    "source_id": "uned:57051",
+    "end_date": "2027-01-18",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-13",
+        "time": "09:00",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "16:15",
+        "end_time": "20:15"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "09:00",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "16:15",
+        "end_time": "20:15"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57051",
+    "id": "qf-9d6a0c3de27db964ab719916"
+  },
+  {
+    "title": {
+      "gl": "Evaluación competencial en FP con EVALIDU",
+      "es": "Evaluación competencial en FP con EVALIDU"
+    },
+    "town": "Online",
+    "venue": "UNED Vila-real",
+    "date": "2027-01-13",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55755",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Vila-real",
+    "source_id": "uned:55755",
+    "end_date": "2027-02-26",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-13",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-15",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-22",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-02-03",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-02-17",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-02-17",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-02-19",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-02-26",
+        "time": "12:00",
+        "end_time": "14:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55755",
+    "id": "qf-53f56b4f4afb77c557766ea7"
+  },
+  {
+    "title": {
+      "gl": "Preparación Speaking Pearson Nivel B2 (L3)",
+      "es": "Preparación Speaking Pearson Nivel B2 (L3)"
+    },
+    "town": "Online",
+    "venue": "UNED Vila-real",
+    "date": "2027-01-13",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57039",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 30.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Vila-real",
+    "source_id": "uned:57039",
+    "end_date": "2027-02-17",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-13",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-01-18",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-02-01",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-02-03",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "17:00",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-02-17",
+        "time": "17:30",
+        "end_time": "19:30"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57039",
+    "id": "qf-24fa4f0925c140f0683bdaf5"
+  },
+  {
+    "title": {
+      "gl": "¿Dónde están los hombres? - Roy Galán",
+      "es": "¿Dónde están los hombres? - Roy Galán"
+    },
+    "town": "Online",
+    "venue": "UNED Tudela",
+    "date": "2027-01-13",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55485",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Tudela",
+    "source_id": "uned:55485",
+    "time": "18:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55485",
+    "id": "qf-18dfd85bb40ace64b6008ea4"
+  },
+  {
+    "title": {
       "gl": "Club de Lectura antropológica 2026-2027",
       "es": "Club de Lectura antropológica 2026-2027"
     },
@@ -7462,6 +7911,150 @@
     "verified_on": "2026-12-19",
     "modality": "presencial",
     "id": "qf-61057207abee64a6b760b1a1"
+  },
+  {
+    "title": {
+      "gl": "Inteligencia Artificial desde cero: aprende a utilizarla de forma práctica (Tercera edición)",
+      "es": "Inteligencia Artificial desde cero: aprende a utilizarla de forma práctica (Tercera edición)"
+    },
+    "town": "Online",
+    "venue": "UNED Tudela",
+    "date": "2027-01-14",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55757",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 60.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Tudela",
+    "source_id": "uned:55757",
+    "end_date": "2027-03-14",
+    "date_type": "range",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55757",
+    "id": "qf-b1b18c622356a6a3861fa807"
+  },
+  {
+    "title": {
+      "gl": "La importancia de la inspección de educación: claves para una actuación eficaz",
+      "es": "La importancia de la inspección de educación: claves para una actuación eficaz"
+    },
+    "town": "Online",
+    "venue": "UNED Vila-real",
+    "date": "2027-01-14",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57043",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 35.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Vila-real",
+    "source_id": "uned:57043",
+    "end_date": "2027-02-25",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-14",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-01-21",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-04",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-18",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-25",
+        "time": "17:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "17:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57043",
+    "id": "qf-f248a82a1c9dbbb0e6d17196"
+  },
+  {
+    "title": {
+      "gl": "Coloquio online: Otra economía sustentable, con la gente desde sus territorios, de Francisco Alburquerque",
+      "es": "Coloquio online: Otra economía sustentable, con la gente desde sus territorios, de Francisco Alburquerque"
+    },
+    "town": "Online",
+    "venue": "UNED Tudela",
+    "date": "2027-01-14",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56413",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Tudela",
+    "source_id": "uned:56413",
+    "time": "18:30",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56413",
+    "id": "qf-8cb0a52e74983a6335fabfeb"
+  },
+  {
+    "title": {
+      "gl": "Control de ansiedad ante los exámenes",
+      "es": "Control de ansiedad ante los exámenes"
+    },
+    "town": "Online",
+    "venue": "UNED Vitoria - Gasteiz",
+    "date": "2027-01-14",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57541",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 10.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Vitoria - Gasteiz",
+    "source_id": "uned:57541",
+    "time": "18:30",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57541",
+    "id": "qf-06e07f601ea9a3235954aa8f"
+  },
+  {
+    "title": {
+      "gl": "IA al Servicio del Marketing: aprende a diseñar un plan de Marketing Digital (Edición 2027)",
+      "es": "IA al Servicio del Marketing: aprende a diseñar un plan de Marketing Digital (Edición 2027)"
+    },
+    "town": "Online",
+    "venue": "UNED Tudela",
+    "date": "2027-01-15",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56437",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 80.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Tudela",
+    "source_id": "uned:56437",
+    "end_date": "2027-03-12",
+    "date_type": "range",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56437",
+    "id": "qf-11ad49e80e97baafd8d954cf"
   },
   {
     "title": {
@@ -7604,6 +8197,107 @@
   },
   {
     "title": {
+      "gl": "INICIACIÓN A LA FOTOGRAFÍA CON SMARTPHONE. Técnica, composición y creatividad en la imagen digital",
+      "es": "INICIACIÓN A LA FOTOGRAFÍA CON SMARTPHONE. Técnica, composición y creatividad en la imagen digital"
+    },
+    "town": "Online",
+    "venue": "UNED Zamora",
+    "date": "2027-01-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56505",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 80.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Zamora",
+    "source_id": "uned:56505",
+    "end_date": "2027-05-10",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-18",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-25",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-02-01",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-02-08",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-03-08",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-03-15",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-04-05",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-04-12",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-04-19",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-04-26",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-05-03",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-05-10",
+        "time": "17:00",
+        "end_time": "19:00"
+      }
+    ],
+    "time": "17:00",
+    "end_time": "19:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56505",
+    "id": "qf-d92647b18d2a9a7c7169ae6b"
+  },
+  {
+    "title": {
       "gl": "Taller de escritura de Microteatro",
       "es": "Taller de escritura de Microteatro"
     },
@@ -7652,6 +8346,26 @@
     "end_time": "19:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/54705",
     "id": "qf-8cf266e953a896f6a3aa087a"
+  },
+  {
+    "title": {
+      "gl": "Presentación de la nueva base de proxys para la medición y valoración económica del impacto social",
+      "es": "Presentación de la nueva base de proxys para la medición y valoración económica del impacto social"
+    },
+    "town": "Online",
+    "venue": "UNED Cátedra de Calidad Ciudad de Tudela",
+    "date": "2027-01-22",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57325",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Cátedra de Calidad Ciudad de Tudela",
+    "source_id": "uned:57325",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57325",
+    "id": "qf-1b5b0593bae1e685d48765f9"
   },
   {
     "title": {
@@ -7765,6 +8479,28 @@
     },
     "price_type": "from",
     "id": "qf-b2533af99471faeb17140e9f"
+  },
+  {
+    "title": {
+      "gl": "Presentación del libro “La vereda fatídica” de José Manuel Cenzano",
+      "es": "Presentación del libro “La vereda fatídica” de José Manuel Cenzano"
+    },
+    "town": "Online",
+    "venue": "UNED Tudela",
+    "date": "2027-01-26",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57357",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-26",
+    "organizer": "UNED Tudela",
+    "source_id": "uned:57357",
+    "time": "18:30",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57357",
+    "id": "qf-bd542e42c3e6323ba883f8d4"
   },
   {
     "title": {
