@@ -1,43 +1,27 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "results": [
     {
       "name": "Cultura de Galicia — RSS axenda",
       "url": "https://www.cultura.gal/gl/rssaxenda",
-      "status": "partial",
-      "verified": 4,
-      "review": 1,
-      "review_examples": [
-        {
-          "title": "Musical Tadeo Jones y la Lámpara maravillosa",
-          "url": "https://www.cultura.gal/gl/evento/127557/13/156189",
-          "status": "pending_review",
-          "reason": "Potential Galician major event: verify national reach and organizer",
-          "town": "Santiago de Compostela",
-          "province": "A Coruña",
-          "date": "2026-12-26"
-        }
-      ]
+      "status": "ok",
+      "verified": 3,
+      "review": 0,
+      "review_examples": []
     },
     {
       "name": "UNED — índice oficial de actividades",
       "url": "https://extension.uned.es/indice",
-      "status": "partial",
-      "verified": 35,
-      "review": 1,
-      "review_examples": [
-        {
-          "url": "https://extension.uned.es/indice",
-          "status": "pending_review",
-          "reason": "30 listings deferred by detail request limit"
-        }
-      ]
+      "status": "ok",
+      "verified": 30,
+      "review": 0,
+      "review_examples": []
     },
     {
       "name": "Concello da Coruña — axenda de concertos",
       "url": "https://www.coruna.gal/cultura/es/agenda/proximos-eventos?argIdioma=es&categoriaID=1416881828804",
       "status": "partial",
-      "verified": 9,
+      "verified": 10,
       "review": 1,
       "review_examples": [
         {
@@ -49,11 +33,11 @@
       ]
     }
   ],
-  "added": 19,
+  "added": 14,
   "updated": 0,
-  "total": 319,
-  "active": 224,
-  "archived": 95,
+  "total": 333,
+  "active": 223,
+  "archived": 110,
   "matched_existing": 29,
   "possible_duplicates": 0,
   "validation_errors": []

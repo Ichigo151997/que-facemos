@@ -5663,6 +5663,29 @@
   },
   {
     "title": {
+      "gl": "Concerto de Panxoliñas",
+      "es": "Concerto de Panxoliñas"
+    },
+    "town": "Quiroga",
+    "venue": "Igrexa parroquial",
+    "date": "2027-01-06",
+    "source_url": "https://www.cultura.gal/gl/evento/129630/7/157912",
+    "category": "Cultura",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "source_id": "cultura:157912",
+    "time": "12:00",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/maria-do-ceo-600x400_1.png",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/maria-do-ceo-600x400_1.png",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-80540af8ec71fcf666f8d90c"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -8036,6 +8059,28 @@
   },
   {
     "title": {
+      "gl": "CHARLAS PARA TU FUTURO PROFESIONAL. Competencias digitales que cuentan: fórmate, certifícate y mejora tu perfil profesional",
+      "es": "CHARLAS PARA TU FUTURO PROFESIONAL. Competencias digitales que cuentan: fórmate, certifícate y mejora tu perfil profesional"
+    },
+    "town": "Online",
+    "venue": "UNED A Coruña",
+    "date": "2027-01-14",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57483",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED A Coruña",
+    "source_id": "uned:57483",
+    "time": "19:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57483",
+    "id": "qf-e23ca15132bf8c4f0809ec41"
+  },
+  {
+    "title": {
       "gl": "IA al Servicio del Marketing: aprende a diseñar un plan de Marketing Digital (Edición 2027)",
       "es": "IA al Servicio del Marketing: aprende a diseñar un plan de Marketing Digital (Edición 2027)"
     },
@@ -8194,6 +8239,52 @@
     "end_time": "18:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/56687",
     "id": "qf-fd3baaf8345735dcb074bed1"
+  },
+  {
+    "title": {
+      "gl": "Régimen jurídico de los menores extranjeros en España: residencia, protección y reagrupación familiar",
+      "es": "Régimen jurídico de los menores extranjeros en España: residencia, protección y reagrupación familiar"
+    },
+    "town": "Online",
+    "venue": "UNED A Coruña",
+    "date": "2027-01-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56703",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 45.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED A Coruña",
+    "source_id": "uned:56703",
+    "end_date": "2027-01-21",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-18",
+        "time": "16:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-01-19",
+        "time": "16:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "16:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-01-21",
+        "time": "16:30",
+        "end_time": "19:30"
+      }
+    ],
+    "time": "16:30",
+    "end_time": "19:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56703",
+    "id": "qf-180ed234d93746670cc6df3b"
   },
   {
     "title": {
@@ -8366,6 +8457,28 @@
     "source_id": "uned:57325",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/57325",
     "id": "qf-1b5b0593bae1e685d48765f9"
+  },
+  {
+    "title": {
+      "gl": "VIERNES de la UNED. La Constitución clara: un proyecto de Constitución española al alcance de todo el mundo",
+      "es": "VIERNES de la UNED. La Constitución clara: un proyecto de Constitución española al alcance de todo el mundo"
+    },
+    "town": "Online",
+    "venue": "UNED Aula Ferrol",
+    "date": "2027-01-22",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57291",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED Aula Ferrol",
+    "source_id": "uned:57291",
+    "time": "19:00",
+    "end_time": "20:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57291",
+    "id": "qf-9a47ad716feefe0a67dd57cc"
   },
   {
     "title": {
@@ -8687,6 +8800,28 @@
   },
   {
     "title": {
+      "gl": "MARTES DE LA UNED. El Santo Oficio de la Inquisición. Mito y realidad",
+      "es": "MARTES DE LA UNED. El Santo Oficio de la Inquisición. Mito y realidad"
+    },
+    "town": "Online",
+    "venue": "UNED A Coruña",
+    "date": "2027-02-02",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57487",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED A Coruña",
+    "source_id": "uned:57487",
+    "time": "19:00",
+    "end_time": "20:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57487",
+    "id": "qf-3f30edb6c967e13307bfe649"
+  },
+  {
+    "title": {
       "gl": "John Williams & Hans Zimmer",
       "es": "John Williams & Hans Zimmer"
     },
@@ -8994,6 +9129,30 @@
   },
   {
     "title": {
+      "gl": "Práctica Jurídica Procesal Laboral, XLIII Curso de Práctica Jurídica (2026-2027)",
+      "es": "Práctica Jurídica Procesal Laboral, XLIII Curso de Práctica Jurídica (2026-2027)"
+    },
+    "town": "Online",
+    "venue": "UNED Almería",
+    "date": "2027-02-15",
+    "source_url": "https://extension.uned.es/actividad/idactividad/53131",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 80.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED Almería",
+    "source_id": "uned:53131",
+    "end_date": "2027-03-03",
+    "date_type": "range",
+    "time": "18:00",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/53131",
+    "id": "qf-b687de9111f8c3b3928a876c"
+  },
+  {
+    "title": {
       "gl": "Síndrome del cuidador",
       "es": "Síndrome del cuidador"
     },
@@ -9134,6 +9293,57 @@
     "end_time": "20:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/57197",
     "id": "qf-084a429e9bf4011cd36c5b23"
+  },
+  {
+    "title": {
+      "gl": "La formación de los Ejércitos Españoles II: La época de los Borbones",
+      "es": "La formación de los Ejércitos Españoles II: La época de los Borbones"
+    },
+    "town": "Online",
+    "venue": "UNED Albacete",
+    "date": "2027-02-17",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55767",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 25.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED Albacete",
+    "source_id": "uned:55767",
+    "end_date": "2027-03-17",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-17",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-03",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-10",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-17",
+        "time": "18:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "18:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55767",
+    "id": "qf-caca60f124f182a8deced027"
   },
   {
     "title": {
@@ -9342,6 +9552,65 @@
   },
   {
     "title": {
+      "gl": "Tranquilamente hablando: coloquialismo y claridad en la poesía y en la canción de autor",
+      "es": "Tranquilamente hablando: coloquialismo y claridad en la poesía y en la canción de autor"
+    },
+    "town": "Online",
+    "venue": "UNED Asturias",
+    "date": "2027-02-22",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57319",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 35.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED Asturias",
+    "source_id": "uned:57319",
+    "end_date": "2027-02-24",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-22",
+        "time": "17:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "19:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-22",
+        "time": "20:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "17:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "18:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "19:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "20:00",
+        "end_time": "21:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57319",
+    "id": "qf-4f2ce3990ff748acea74f933"
+  },
+  {
+    "title": {
       "gl": "El Imperio del Sol Naciente: Arte y cultura de Japón II",
       "es": "El Imperio del Sol Naciente: Arte y cultura de Japón II"
     },
@@ -9390,6 +9659,50 @@
     "end_time": "18:30",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/57393",
     "id": "qf-7f142f03340898de85297c7a"
+  },
+  {
+    "title": {
+      "gl": "Cuando el aula se complica: respuestas educativas para situaciones reales",
+      "es": "Cuando el aula se complica: respuestas educativas para situaciones reales"
+    },
+    "town": "Online",
+    "venue": "UNED Asturias",
+    "date": "2027-02-23",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56709",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 35.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED Asturias",
+    "source_id": "uned:56709",
+    "end_date": "2027-02-25",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-23",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-02-23",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-02-25",
+        "time": "16:00",
+        "end_time": "18:00"
+      },
+      {
+        "date": "2027-02-25",
+        "time": "18:00",
+        "end_time": "20:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56709",
+    "id": "qf-edbb825eecb87db0d3010ffc"
   },
   {
     "title": {
@@ -10047,6 +10360,30 @@
   },
   {
     "title": {
+      "gl": "Práctica Jurídica Procesal Administrativa, XLIII Curso de Práctica Jurídica (2026-2027)",
+      "es": "Práctica Jurídica Procesal Administrativa, XLIII Curso de Práctica Jurídica (2026-2027)"
+    },
+    "town": "Online",
+    "venue": "UNED Almería",
+    "date": "2027-03-08",
+    "source_url": "https://extension.uned.es/actividad/idactividad/53133",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 80.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED Almería",
+    "source_id": "uned:53133",
+    "end_date": "2027-04-08",
+    "date_type": "range",
+    "time": "18:00",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/53133",
+    "id": "qf-39af3efdd27933d43bc0bce6"
+  },
+  {
+    "title": {
       "gl": "Boscos font de salut i vida: Descobrir un arbre emblemàtic: el teix.",
       "es": "Boscos font de salut i vida: Descobrir un arbre emblemàtic: el teix."
     },
@@ -10250,6 +10587,52 @@
   },
   {
     "title": {
+      "gl": "Del taller al genio: la extraordinaria trayectoria de los grandes pintores europeos y españoles",
+      "es": "Del taller al genio: la extraordinaria trayectoria de los grandes pintores europeos y españoles"
+    },
+    "town": "Online",
+    "venue": "UNED Albacete",
+    "date": "2027-03-24",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57021",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 25.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED Albacete",
+    "source_id": "uned:57021",
+    "end_date": "2027-04-14",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-03-24",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-31",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-04-07",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-04-14",
+        "time": "18:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "18:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57021",
+    "id": "qf-7a57bae0e94f9c0f6eb43703"
+  },
+  {
+    "title": {
       "gl": "Activación de la claridad mental para mejorar la atención y la concentración",
       "es": "Activación de la claridad mental para mejorar la atención y la concentración"
     },
@@ -10378,6 +10761,98 @@
     "end_time": "20:30",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/55685",
     "id": "qf-4b0169deb353e4d0df17c0cc"
+  },
+  {
+    "title": {
+      "gl": "Tu perfil profesional en inglés: CV, marca personal y redes sociales",
+      "es": "Tu perfil profesional en inglés: CV, marca personal y redes sociales"
+    },
+    "town": "Online",
+    "venue": "UNED Aula Ferrol",
+    "date": "2027-04-16",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55473",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 45.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED Aula Ferrol",
+    "source_id": "uned:55473",
+    "end_date": "2027-05-07",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-04-16",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-04-23",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-04-30",
+        "time": "17:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-05-07",
+        "time": "17:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "17:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55473",
+    "id": "qf-8a5d2ae2991f173957ec4211"
+  },
+  {
+    "title": {
+      "gl": "Práctica Jurídica Procesal Penal, XLIII Curso de Práctica Jurídica (2026-2027)",
+      "es": "Práctica Jurídica Procesal Penal, XLIII Curso de Práctica Jurídica (2026-2027)"
+    },
+    "town": "Online",
+    "venue": "UNED Almería",
+    "date": "2027-04-19",
+    "source_url": "https://extension.uned.es/actividad/idactividad/53159",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 80.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED Almería",
+    "source_id": "uned:53159",
+    "end_date": "2027-05-06",
+    "date_type": "range",
+    "time": "17:40",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/53159",
+    "id": "qf-2e194fb37c3d0571c31b459c"
+  },
+  {
+    "title": {
+      "gl": "MARTES DE LA UNED. La página en blanco: Apuntes acerca de la construcción narrativa y cómo la experimentan los autores",
+      "es": "MARTES DE LA UNED. La página en blanco: Apuntes acerca de la construcción narrativa y cómo la experimentan los autores"
+    },
+    "town": "Online",
+    "venue": "UNED A Coruña",
+    "date": "2027-04-20",
+    "source_url": "https://extension.uned.es/actividad/idactividad/55189",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-27",
+    "organizer": "UNED A Coruña",
+    "source_id": "uned:55189",
+    "time": "19:00",
+    "end_time": "20:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/55189",
+    "id": "qf-24f4cab6da5aed7dc2371233"
   },
   {
     "title": {
