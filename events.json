@@ -5829,6 +5829,29 @@
   },
   {
     "title": {
+      "gl": "Cuentos con talla S",
+      "es": "Cuentos con talla S"
+    },
+    "town": "Lugo",
+    "venue": "Biblioteca Pública de Lugo",
+    "date": "2027-01-09",
+    "source_url": "https://www.cultura.gal/gl/evento/129723/13/158024",
+    "category": "Cultura",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-28",
+    "source_id": "cultura:158024",
+    "time": "12:00",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/yeste.jpeg",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/yeste.jpeg",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-1cac071d2f7cc0e64e3b4403"
+  },
+  {
+    "title": {
       "gl": "Barnum — The First Showman",
       "es": "Barnum — The First Showman"
     },
