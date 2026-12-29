@@ -9273,6 +9273,72 @@
   },
   {
     "title": {
+      "gl": "Comer con consciencia: fundamentos y prácticas de mindful eating. Parte I (2.ª edición)",
+      "es": "Comer con consciencia: fundamentos y prácticas de mindful eating. Parte I (2.ª edición)"
+    },
+    "town": "Online",
+    "venue": "UNED Cantabria",
+    "date": "2027-02-17",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57523",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 35.0,
+    "verified": true,
+    "verified_on": "2026-12-29",
+    "organizer": "UNED Cantabria",
+    "source_id": "uned:57523",
+    "end_date": "2027-04-14",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-17",
+        "time": "11:30",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "11:30",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-03-03",
+        "time": "11:30",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-03-10",
+        "time": "11:30",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-03-17",
+        "time": "11:30",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-03-24",
+        "time": "11:30",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-04-07",
+        "time": "11:30",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-04-14",
+        "time": "11:30",
+        "end_time": "13:00"
+      }
+    ],
+    "time": "11:30",
+    "end_time": "13:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57523",
+    "id": "qf-dda2412878546d6b03b3cb21"
+  },
+  {
+    "title": {
       "gl": "Historia del feminismo",
       "es": "Historia del feminismo"
     },
@@ -10337,6 +10403,72 @@
   },
   {
     "title": {
+      "gl": "Ampliación de Astronomía: aprendiendo a observar el cielo (6ª edición)",
+      "es": "Ampliación de Astronomía: aprendiendo a observar el cielo (6ª edición)"
+    },
+    "town": "Online",
+    "venue": "UNED Cantabria",
+    "date": "2027-03-05",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57611",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 35.0,
+    "verified": true,
+    "verified_on": "2026-12-29",
+    "organizer": "UNED Cantabria",
+    "source_id": "uned:57611",
+    "end_date": "2027-05-07",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-03-05",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-12",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-03-19",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-04-09",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-04-16",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-04-23",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-04-30",
+        "time": "18:00",
+        "end_time": "20:00"
+      },
+      {
+        "date": "2027-05-07",
+        "time": "18:00",
+        "end_time": "20:00"
+      }
+    ],
+    "time": "18:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57611",
+    "id": "qf-1541c26fc0250d48cdbc981c"
+  },
+  {
+    "title": {
       "gl": "Curso para opositores: Nociones fundamentales sobre la Constitución Española de 1978 y la LEY 39/2015, de 1 de octubre DEL PROCEDIMIENTO ADMINISTRATIVO COMÚN DE LAS AA.PP (4ª edición)",
       "es": "Curso para opositores: Nociones fundamentales sobre la Constitución Española de 1978 y la LEY 39/2015, de 1 de octubre DEL PROCEDIMIENTO ADMINISTRATIVO COMÚN DE LAS AA.PP (4ª edición)"
     },
@@ -10588,6 +10720,30 @@
   },
   {
     "title": {
+      "gl": "La relación entre las personas y las máquinas. Inteligencia emocional e inteligencia artificial",
+      "es": "La relación entre las personas y las máquinas. Inteligencia emocional e inteligencia artificial"
+    },
+    "town": "Online",
+    "venue": "UNED Cantabria",
+    "date": "2027-03-15",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57005",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 25.0,
+    "verified": true,
+    "verified_on": "2026-12-29",
+    "organizer": "UNED Cantabria",
+    "source_id": "uned:57005",
+    "end_date": "2027-03-17",
+    "date_type": "range",
+    "time": "16:00",
+    "end_time": "20:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57005",
+    "id": "qf-1f1d0515054ad7df16a7c7a3"
+  },
+  {
+    "title": {
       "gl": "Presentación del libro “Tres filósofas ante el nazismo. Edith Stein. Simone Weil. Hannah Arendt” (2ª. edición)",
       "es": "Presentación del libro “Tres filósofas ante el nazismo. Edith Stein. Simone Weil. Hannah Arendt” (2ª. edición)"
     },
@@ -10677,6 +10833,77 @@
     "end_time": "12:30",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/56821",
     "id": "qf-aa73c427f10a156f1883aa74"
+  },
+  {
+    "title": {
+      "gl": "Humanidades a corta distacia: Historia y filosofía de la medicina",
+      "es": "Humanidades a corta distacia: Historia y filosofía de la medicina"
+    },
+    "town": "Online",
+    "venue": "UNED Cádiz",
+    "date": "2027-04-07",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57391",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 0.0,
+    "verified": true,
+    "verified_on": "2026-12-29",
+    "organizer": "UNED Cádiz",
+    "source_id": "uned:57391",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57391",
+    "id": "qf-1a61bbb96d58967b101cff9a"
+  },
+  {
+    "title": {
+      "gl": "Actualización normativa en español escrito: morfología, sintaxis, ortografía y léxico (2.ª edición)",
+      "es": "Actualización normativa en español escrito: morfología, sintaxis, ortografía y léxico (2.ª edición)"
+    },
+    "town": "Online",
+    "venue": "UNED Cantabria",
+    "date": "2027-04-08",
+    "source_url": "https://extension.uned.es/actividad/idactividad/53723",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 30.0,
+    "verified": true,
+    "verified_on": "2026-12-29",
+    "organizer": "UNED Cantabria",
+    "source_id": "uned:53723",
+    "end_date": "2027-05-06",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-04-08",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-04-15",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-04-22",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-04-29",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-05-06",
+        "time": "19:00",
+        "end_time": "21:00"
+      }
+    ],
+    "time": "19:00",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/53723",
+    "id": "qf-0f14be17331337bb80d731cd"
   },
   {
     "title": {
