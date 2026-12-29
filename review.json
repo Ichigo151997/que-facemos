@@ -3241,5 +3241,19 @@
     "url": "https://extension.uned.es/indice",
     "status": "pending_review",
     "reason": "1 listings deferred by detail request limit"
+  },
+  {
+    "title": "Oeisis · Tributo a Oasis",
+    "url": "https://salatebras.com/eventos/oeisis-tributo-a-oasis-2027",
+    "source": "Sala Tebras",
+    "status": "pending_review",
+    "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "Espectáculo de videomapping na fachada da Catedral",
+    "url": "https://vivalugo.es/evento/espectaculo-de-videomapping-na-fachada-da-catedral/",
+    "source": "VivaLugo — artes escénicas e música",
+    "status": "pending_review",
+    "reason": "Listing only: check full event date, timing, access, location and price."
   }
 ]
