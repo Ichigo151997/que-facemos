@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "results": [
     {
       "name": "Cultura de Galicia — RSS axenda",
@@ -12,16 +12,10 @@
     {
       "name": "UNED — índice oficial de actividades",
       "url": "https://extension.uned.es/indice",
-      "status": "partial",
-      "verified": 35,
-      "review": 1,
-      "review_examples": [
-        {
-          "url": "https://extension.uned.es/indice",
-          "status": "pending_review",
-          "reason": "1 listings deferred by detail request limit"
-        }
-      ]
+      "status": "ok",
+      "verified": 26,
+      "review": 0,
+      "review_examples": []
     },
     {
       "name": "Concello da Coruña — axenda de concertos",
@@ -39,12 +33,12 @@
       ]
     }
   ],
-  "added": 5,
+  "added": 1,
   "updated": 0,
-  "total": 339,
-  "active": 213,
-  "archived": 126,
-  "matched_existing": 44,
+  "total": 340,
+  "active": 209,
+  "archived": 131,
+  "matched_existing": 39,
   "possible_duplicates": 0,
   "validation_errors": []
 }
