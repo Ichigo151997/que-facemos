@@ -3084,6 +3084,37 @@
   },
   {
     "title": {
+      "gl": "Acuarela de Nadal",
+      "es": "Acuarela de Navidad"
+    },
+    "town": "A Pontenova",
+    "venue": "Casa das Asociacións",
+    "date": "2026-12-22",
+    "time": "16:30",
+    "end_time": "18:30",
+    "category": "Talleres",
+    "audience": "all",
+    "price": 20,
+    "organizer": "Asociación Musical A Chocolateira",
+    "description": {
+      "gl": "Obradoiro con Rocío Fdez Paz para participantes a partir de 9 anos. Prazas limitadas; inscrición previa ata o 21 de decembro ás 15:00.",
+      "es": "Taller con Rocío Fdez Paz para participantes a partir de 9 años. Plazas limitadas; inscripción previa hasta el 21 de diciembre a las 15:00."
+    },
+    "source_id": "manual:chocolateira:acuarela-nadal:2026-12-22",
+    "modality": "presencial",
+    "verified": true,
+    "verified_on": "2026-12-30",
+    "source_url": "https://github.com/Ichigo151997/que-facemos/blob/main/images/events/nadal-chocolateira-2026.webp",
+    "image_path": "images/events/nadal-chocolateira-2026.webp",
+    "image_credit": "Cartel da Asociación Musical A Chocolateira facilitado á axenda",
+    "image_alt": {
+      "gl": "Cartel O Nadal da Chocolateira 2026",
+      "es": "Cartel O Nadal da Chocolateira 2026"
+    },
+    "id": "qf-a6a8db3ac058b5aa47e52b23"
+  },
+  {
+    "title": {
       "gl": "Crea+: A casa vestida de Nadal",
       "es": "Crea+: La casa vestida de Navidad"
     },
@@ -3130,37 +3161,6 @@
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
     },
     "id": "qf-12bf8d443d1801aa2c3ed9ab"
-  },
-  {
-    "title": {
-      "gl": "Acuarela de Nadal",
-      "es": "Acuarela de Navidad"
-    },
-    "town": "A Pontenova",
-    "venue": "Casa das Asociacións",
-    "date": "2026-12-22",
-    "time": "16:30",
-    "end_time": "18:30",
-    "category": "Talleres",
-    "audience": "all",
-    "price": 20,
-    "organizer": "Asociación Musical A Chocolateira",
-    "description": {
-      "gl": "Obradoiro con Rocío Fdez Paz para participantes a partir de 9 anos. Prazas limitadas; inscrición previa ata o 21 de decembro ás 15:00.",
-      "es": "Taller con Rocío Fdez Paz para participantes a partir de 9 años. Plazas limitadas; inscripción previa hasta el 21 de diciembre a las 15:00."
-    },
-    "source_id": "manual:chocolateira:acuarela-nadal:2026-12-22",
-    "modality": "presencial",
-    "verified": true,
-    "verified_on": "2026-12-30",
-    "source_url": "https://github.com/Ichigo151997/que-facemos/blob/main/images/events/nadal-chocolateira-2026.webp",
-    "image_path": "images/events/nadal-chocolateira-2026.webp",
-    "image_credit": "Cartel da Asociación Musical A Chocolateira facilitado á axenda",
-    "image_alt": {
-      "gl": "Cartel O Nadal da Chocolateira 2026",
-      "es": "Cartel O Nadal da Chocolateira 2026"
-    },
-    "id": "qf-a6a8db3ac058b5aa47e52b23"
   },
   {
     "title": {
@@ -8138,6 +8138,29 @@
   },
   {
     "title": {
+      "gl": "Coa palabra na boca",
+      "es": "Coa palabra na boca"
+    },
+    "town": "Lugo",
+    "venue": "Biblioteca Pública de Lugo",
+    "date": "2027-01-13",
+    "source_url": "https://www.cultura.gal/gl/evento/129790/13/158077",
+    "category": "Cultura",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2026-12-31",
+    "source_id": "cultura:158077",
+    "time": "20:00",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/cartel_maria_da_pontragha_web.jpg",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/cartel_maria_da_pontragha_web.jpg",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-16433cb454e570ce6f437596"
+  },
+  {
+    "title": {
       "gl": "Coa palabra na boca — María da Pontragha",
       "es": "Coa palabra na boca — María da Pontragha"
     },
@@ -9469,6 +9492,47 @@
   },
   {
     "title": {
+      "gl": "Ciclo de Conferencias: Riesgos y amenazas emergentes para España y la UE",
+      "es": "Ciclo de Conferencias: Riesgos y amenazas emergentes para España y la UE"
+    },
+    "town": "Online",
+    "venue": "UNED Guadalajara",
+    "date": "2027-02-16",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56649",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 10.0,
+    "verified": true,
+    "verified_on": "2026-12-31",
+    "organizer": "UNED Guadalajara",
+    "source_id": "uned:56649",
+    "end_date": "2027-03-02",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-16",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-23",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-03-02",
+        "time": "19:00",
+        "end_time": "21:00"
+      }
+    ],
+    "time": "19:00",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56649",
+    "id": "qf-1b803c742c5bd2c6345f2d80"
+  },
+  {
+    "title": {
       "gl": "Comer con consciencia: fundamentos y prácticas de mindful eating. Parte I (2.ª edición)",
       "es": "Comer con consciencia: fundamentos y prácticas de mindful eating. Parte I (2.ª edición)"
     },
@@ -9578,6 +9642,107 @@
     "end_time": "20:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/57197",
     "id": "qf-084a429e9bf4011cd36c5b23"
+  },
+  {
+    "title": {
+      "gl": "AUTISMO: COMPRENSIÓN, INTERVENCIÓN Y APOYOS PARA LA CALIDAD DE VIDA",
+      "es": "AUTISMO: COMPRENSIÓN, INTERVENCIÓN Y APOYOS PARA LA CALIDAD DE VIDA"
+    },
+    "town": "Online",
+    "venue": "UNED Huelva",
+    "date": "2027-02-17",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56579",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 150.0,
+    "verified": true,
+    "verified_on": "2026-12-31",
+    "organizer": "UNED Huelva",
+    "source_id": "uned:56579",
+    "end_date": "2027-06-09",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-17",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-02-24",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-03",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-10",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-17",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-03-31",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-04-07",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-04-14",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-04-21",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-04-28",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-05-05",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-05-12",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-05-19",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-05-26",
+        "time": "17:30",
+        "end_time": "19:30"
+      },
+      {
+        "date": "2027-06-09",
+        "time": "17:30",
+        "end_time": "19:30"
+      }
+    ],
+    "time": "17:30",
+    "end_time": "19:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56579",
+    "id": "qf-38106b5facd07fb30246fc61"
   },
   {
     "title": {
@@ -11253,6 +11418,28 @@
     "end_time": "20:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/55473",
     "id": "qf-8a5d2ae2991f173957ec4211"
+  },
+  {
+    "title": {
+      "gl": "HAZ QUE LA IA TRABAJE POR TI. DELEGA Y AUTOMATIZA TUS TAREAS COTIDIANAS",
+      "es": "HAZ QUE LA IA TRABAJE POR TI. DELEGA Y AUTOMATIZA TUS TAREAS COTIDIANAS"
+    },
+    "town": "Online",
+    "venue": "UNED Huelva",
+    "date": "2027-04-19",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56583",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 60.0,
+    "verified": true,
+    "verified_on": "2026-12-31",
+    "organizer": "UNED Huelva",
+    "source_id": "uned:56583",
+    "end_date": "2027-05-24",
+    "date_type": "range",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56583",
+    "id": "qf-3ce6bdf6598badc2c975e3ac"
   },
   {
     "title": {

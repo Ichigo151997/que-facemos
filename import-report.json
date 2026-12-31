@@ -1,21 +1,40 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "results": [
     {
       "name": "Cultura de Galicia — RSS axenda",
       "url": "https://www.cultura.gal/gl/rssaxenda",
       "status": "ok",
-      "verified": 4,
+      "verified": 3,
       "review": 0,
       "review_examples": []
     },
     {
       "name": "UNED — índice oficial de actividades",
       "url": "https://extension.uned.es/indice",
-      "status": "ok",
-      "verified": 26,
-      "review": 0,
-      "review_examples": []
+      "status": "partial",
+      "verified": 29,
+      "review": 3,
+      "review_examples": [
+        {
+          "title": "AUDITORIA POSTERIOR AL DESPACHO ADUANERO",
+          "url": "https://extension.uned.es/actividad/idactividad/53427",
+          "status": "pending_review",
+          "reason": "public registration link not found; access not confirmed"
+        },
+        {
+          "title": "Cuerpo, Vestido y Cultura: La Construcción Simbólica de la Apariencia",
+          "url": "https://extension.uned.es/actividad/idactividad/52753",
+          "status": "pending_review",
+          "reason": "public registration link not found; access not confirmed"
+        },
+        {
+          "title": "El diálogo entre el arte y las ciencias sociales (Online)",
+          "url": "https://extension.uned.es/actividad/idactividad/49853",
+          "status": "pending_review",
+          "reason": "public registration link not found; access not confirmed"
+        }
+      ]
     },
     {
       "name": "Concello da Coruña — axenda de concertos",
@@ -33,12 +52,12 @@
       ]
     }
   ],
-  "added": 1,
+  "added": 4,
   "updated": 0,
-  "total": 340,
-  "active": 209,
-  "archived": 131,
-  "matched_existing": 39,
+  "total": 348,
+  "active": 204,
+  "archived": 144,
+  "matched_existing": 38,
   "possible_duplicates": 0,
   "validation_errors": []
 }
