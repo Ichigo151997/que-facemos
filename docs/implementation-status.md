@@ -42,4 +42,6 @@ Updated: 2027-01-01
 
 - Begonte 55th edition opening notice and visitor timetable agree on Jan 1–6, 11:00–13:00 and 16:00–19:00. Added these 12 sessions only. Later hours conflict. Provincial dates ending before opening or inconsistent with Europe/Madrid now trigger warnings. Lugo agenda retries one timeout only. 36 tests passed and 360 events validated.
 
-Next: check scheduled history retention, verify Osa do Mar dates and confirm post-Epiphany Begonte visiting hours.
+- Osa do Mar in Burela confirmed September 1–5, 2027 by the organizer video at https://osadomar.com/pages/entradas-2027 (00:09–00:14). Provincial listing starts September 3. Published the organizer range without daily times or sale prices. 361 events validated.
+
+Next: check scheduled history retention, confirm post-Epiphany Begonte visiting hours.
