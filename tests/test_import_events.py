@@ -116,5 +116,24 @@ class ImportTests(unittest.TestCase):
         actual=imp.enrich_uned(e,data)
         self.assertEqual(actual['price'],35);self.assertEqual(actual['time'],'16:30');self.assertIn('registration_url',actual)
 
+    def test_press_discovery_never_counts_as_verified_import(self):
+        source={'name':'Press','url':'https://example.org/agenda','type':'press_discovery','status':'validated'}
+        with tempfile.TemporaryDirectory() as temp:
+            events=Path(temp)/'events.json'
+            events.write_text(json.dumps([sample()]))
+            with patch.object(imp,'EVENTS',events):
+                for markup,expected in [
+                    ('<a href="/noticia/1">Concierto de música en Lugo</a>','partial'),
+                    ('<html><body>No links</body></html>','error')]:
+                    if expected=='error':
+                        with self.assertRaises(RuntimeError):
+                            imp.import_events(dry_run=True,today=TODAY,sources={'sources':[source]},fetch=lambda url:markup)
+                    else:
+                        report,result=imp.import_events(dry_run=True,today=TODAY,sources={'sources':[source]},fetch=lambda url:markup)
+                        self.assertEqual(report['results'][0]['status'],expected)
+                        self.assertEqual(report['results'][0]['verified'],0)
+                        self.assertEqual(report['results'][0]['integration_mode'],'discovery_only')
+                        self.assertEqual(report['added'],0)
+
 if __name__=='__main__': unittest.main()
 
