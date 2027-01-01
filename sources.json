@@ -325,12 +325,12 @@
     },
     {
       "name": "UNED Lugo — centro asociado",
-      "url": "https://www.unedlugo.es/",
+      "url": "https://www.uned.es/universidad/centros/lugo.html",
       "type": "university_events",
       "status": "candidate_pending_validation",
       "integration_strategy": "review_public_events_and_courses",
       "publish_policy": "manual_verification_until_parser_tested",
-      "notes": "Complementaria a extensión UNED; revisar noticias, talleres y actividades."
+      "notes": "Portada institucional verificada con sección Noticias. El índice de cursos de Lugo corresponde al centro 41. Revisar cada actividad antes de publicar."
     },
     {
       "name": "Vida Láctea / Lug Open Factory — actividades",

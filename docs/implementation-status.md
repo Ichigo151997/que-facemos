@@ -30,4 +30,7 @@ Updated: 2027-01-01
 - Import 53185343818 passed. Daily review now includes Lugo and Sarria municipal calendars and the provincial tourism agenda. Live samples showed an empty Lugo calendar, 7 Sarria days and 8 provincial records. Dates are unverified, never automatically published. 32 tests passed.
 - Four Concello de Lugo URLs responded using a 22-second timeout. Down Lugo returned HTTP 503. Leave rate-limited O Vello Cárcere to the normal schedule. UNED Lugo DNS still pending.
 
+- PR #11 merged at 09a4678. Workflow 53186488227 confirmed all four calendars readable after increasing the timeout. Lugo empty, Sarria 7 days, Deputación 8 entries and O Vello Cárcere 16 links for review. Separate www host rate limit remains unconfirmed.
+- Replaced obsolete UNED Lugo DNS address with the institutional page, verified its heading and news section and confirmed extension index 41 selects Lugo. No matching signup confirmation found in the connected mailbox. No messages sent.
+
 Next: check scheduled history retention, verify organizer details for municipal candidates and confirm registration email delivery with an authorized test mailbox.
