@@ -76,3 +76,26 @@ class AgendaTests(unittest.TestCase):
         entry, = sarria_details([day],fetch)
         self.assertEqual(calls,[day['url']])
         self.assertIn('counts differ',entry['reason'])
+
+    def test_calendar_order_and_madrid_summer_time(self):
+        from scripts.discover_agendas import calendar_warnings
+        stamp = '2027-09-17T10:00:00Z'
+        self.assertEqual(calendar_warnings([stamp], ['Vie, 17/09/2027 - 12:00']), [])
+        self.assertTrue(calendar_warnings([stamp], ['Vie, 17/09/2027 - 10:00']))
+        self.assertIn('End precedes start', calendar_warnings(
+            [stamp, '2026-01-31T22:56:56Z'], ['17/09/2027 - 12:00', '31/01/2026 - 23:56']))
+        self.assertTrue(calendar_warnings(['bad'], ['bad']))
+
+    def test_lugo_retries_only_timeouts_once(self):
+        from scripts.discover_agendas import fetch_agenda
+        from urllib.error import URLError, HTTPError
+        from unittest.mock import Mock
+        url = 'https://concellodelugo.gal/gl/turismo/axenda-en-curso'
+        fetch = Mock(side_effect=[URLError(TimeoutError()), b'ok'])
+        self.assertEqual(fetch_agenda(fetch, url), b'ok')
+        self.assertEqual(fetch.call_count, 2)
+        for error, count in [(HTTPError(url,429,'Too many requests',{},None),1),(TimeoutError(),2)]:
+            fetch = Mock(side_effect=error)
+            with self.assertRaises(type(error)):
+                fetch_agenda(fetch,url)
+            self.assertEqual(fetch.call_count,count)

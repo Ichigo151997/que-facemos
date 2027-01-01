@@ -40,4 +40,6 @@ Updated: 2027-01-01
 
 - PR #12 merged at 3225fd5. Pages 53187802091 and Workers passed. Public JSON confirmed both festivals, five quieter-hour notes and 359 total records. Discovery 53187470010 grouped Sarria into one record. Lugo timed out on Actions, then returned an empty calendar on a separate check. Monitor intermittent access.
 
-Next: check scheduled history retention. Verify Osa do Mar dates with the organizer, resolve contradictory Begonte dates and review remaining municipal sources.
+- Begonte 55th edition opening notice and visitor timetable agree on Jan 1–6, 11:00–13:00 and 16:00–19:00. Added these 12 sessions only. Later hours conflict. Provincial dates ending before opening or inconsistent with Europe/Madrid now trigger warnings. Lugo agenda retries one timeout only. 36 tests passed and 360 events validated.
+
+Next: check scheduled history retention, verify Osa do Mar dates and confirm post-Epiphany Begonte visiting hours.

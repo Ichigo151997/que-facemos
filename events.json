@@ -5226,6 +5226,95 @@
   },
   {
     "title": {
+      "gl": "Belén Electrónico de Begonte · 55ª edición",
+      "es": "Belén Electrónico de Begonte · 55ª edición"
+    },
+    "town": "Begonte",
+    "venue": "Centro Cultural José Domínguez Guizán · Avda. de Galicia, s/n",
+    "date": "2027-01-01",
+    "source_url": "https://www.belendebegonte.es/content/o-bel%C3%A9n-de-begonte-abrir%C3%A1-s%C3%BAas-portas-o-s%C3%A1bado-21-de-novembro",
+    "category": "Exposicions",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "sessions": [
+      {
+        "date": "2027-01-01",
+        "time": "11:00",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-01-01",
+        "time": "16:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "11:00",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "16:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "11:00",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "16:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "11:00",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "16:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "11:00",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "16:00",
+        "end_time": "19:00"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "11:00",
+        "end_time": "13:00"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "16:00",
+        "end_time": "19:00"
+      }
+    ],
+    "end_date": "2027-01-06",
+    "date_type": "range",
+    "province": "Lugo",
+    "additional_sources": [
+      "https://www.belendebegonte.es/"
+    ],
+    "summary": {
+      "gl": "Visitas confirmadas do 1 ao 6 de xaneiro. Os grupos deben reservar día e hora no 629 748 609. Para datas posteriores, consulta o centro.",
+      "es": "Visitas confirmadas del 1 al 6 de enero. Los grupos deben reservar día y hora en el 629 748 609. Para fechas posteriores, consulta al centro."
+    },
+    "id": "qf-3e9e5fed6342045fc13159cf"
+  },
+  {
+    "title": {
       "gl": "Festa de Aninovo 2027",
       "es": "Fiesta de Año Nuevo 2027"
     },

@@ -2,6 +2,7 @@
 """Discover links in prioritized official agendas; review only, never auto-publish."""
 import json
 import re
+from urllib.error import URLError
 
 from datetime import datetime
 from pathlib import Path
@@ -17,6 +18,39 @@ ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {"bibliotecas.xunta.gal", "ovellocarceredelugo.gal", "www.ovellocarceredelugo.gal"}
 KEYWORDS = re.compile(r"obradoir|taller|curso|actividade|contacont|lectura|programaci[oó]n|axenda|agenda|cer[aá]mica|artesan", re.I)
 
+def calendar_warnings(values, labels):
+    """Preserve both representations and flag conflicts without guessing corrections."""
+    if len(values) not in (1, 2):
+        return ["Missing or ambiguous calendar dates"]
+    try:
+        dates = [datetime.fromisoformat(value.replace("Z", "+00:00")) for value in values]
+        if any(value.tzinfo is None for value in dates):
+            return ["Missing time zone"]
+        warnings = []
+        if dates[-1] < dates[0]:
+            warnings.append("End precedes start")
+        for value, label in zip(dates, labels):
+            visible = re.search(r"\d{2}/\d{2}/\d{4} - \d{2}:\d{2}", label)
+            local = value.astimezone(ZoneInfo("Europe/Madrid"))
+            if not visible or local.strftime("%d/%m/%Y - %H:%M") != visible[0]:
+                warnings.append("Visible date or time differs from Madrid calendar value")
+                break
+        return warnings
+    except (ValueError, OverflowError):
+        return ["Invalid calendar date"]
+
+
+def fetch_agenda(fetch, url):
+    """Allow one extra attempt for a municipal timeout, never for HTTP denials."""
+    try:
+        return fetch(url)
+    except (TimeoutError, URLError) as exc:
+        if urlparse(url).hostname != "concellodelugo.gal" or not isinstance(
+                getattr(exc, "reason", exc), TimeoutError):
+            raise
+        return fetch(url)
+
+
 def provincial(doc, url, today):
     rows = doc.xpath('//article[contains(concat(" ", normalize-space(@class), " "), " node--type-event ")]')
     if not rows:
@@ -29,8 +63,10 @@ def provincial(doc, url, today):
             raise ValueError("Unexpected provincial event markup")
         href = urljoin(url, path)
         dates = [clean(t.text_content()) for t in row.xpath(".//time[@datetime]")]
+        values = row.xpath(".//time/@datetime")
         links[href] = {"title": clean(titles[0].text_content()), "url": href,
-                       "displayed_dates": dates, "calendar_values": row.xpath(".//time/@datetime")}
+                       "warnings": calendar_warnings(values, dates),
+                       "displayed_dates": dates, "calendar_values": values}
     return list(links.values())
 
 
@@ -153,7 +189,7 @@ def discover(fetch=None, sources=None, today=None):
             host = urlparse(url).hostname
             if host not in PARSERS and host not in ALLOWED:
                 raise ValueError("Unsupported agenda host")
-            doc = parse_html(fetch(url))
+            doc = parse_html(fetch_agenda(fetch, url))
             if host in PARSERS:
                 entries = PARSERS[host](doc, url, today)
                 if host == "www.sarria.gal":
@@ -178,4 +214,4 @@ def discover(fetch=None, sources=None, today=None):
 if __name__ == "__main__":
     report = discover()
     (ROOT / "agenda-discovery.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps([{"source": x["source"], "status": x["status"], "links": len(x["links"]), "error": x.get("error")} for x in report["sources"]], ensure_ascii=False))
+    print(json.dumps([{"source": x["source"], "status": x["status"], "links": len(x["links"]), "error": x.get("error"), "flagged": sum(bool(item.get("warnings")) for item in x["links"])} for x in report["sources"]], ensure_ascii=False))
