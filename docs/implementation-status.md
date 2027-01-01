@@ -46,4 +46,7 @@ Updated: 2027-01-01
 
 - PR #13 merged at 5e80a31. Pages 53188974915 and Workers passed. Public JSON confirmed 361 records including 12 Begonte sessions and Osa do Mar September 1–5. Discovery 53188712896 flagged all eight provincial time discrepancies. Lugo timed out on Actions even with a retry but returned an empty calendar independently.
 
-Next: check scheduled history retention, confirm post-Epiphany Begonte visiting hours.
+- Begonte organizer programme and Dec 29 notice confirm the Lugo art exhibition through January 15, the opening in Begonte that day (time unknown), and the January 30 closing ceremony at 17:00. These do not resolve visiting hours after January 6. Added all three records. 364 events validated and 38 tests passed.
+- Daily discovery added Monforte (empty January grid) and Viveiro (five previous-year cards and one missing year). No automatic publication. Ribadeo loads its calendar dynamically. Foz returned 403 and Guitiriz 404.
+
+Next: check scheduled history retention, verify post-Epiphany visiting hours and locate an official accessible Ribadeo calendar feed.

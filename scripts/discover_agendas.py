@@ -169,7 +169,57 @@ def lugo(doc, url, today):
     return links
 
 
-PARSERS = {"turismo.deputacionlugo.gal": provincial, "www.sarria.gal": sarria,
+def monforte(doc, url, today):
+    cells = doc.xpath('//td[@data-date and contains(concat(" ", normalize-space(@class), " "), " single-day ")]')
+    if not cells:
+        raise ValueError("Monforte month grid missing")
+    entries = {}
+    for cell in cells:
+        classes = cell.get("class").split()
+        if "empty" in classes:
+            continue
+        day = datetime.strptime(cell.get("data-date"), "%Y-%m-%d").date()
+        if day < today or "no-entry" in classes:
+            continue
+        for anchor in cell.xpath(".//a[@href]"):
+            href = urljoin(url, anchor.get("href")).split("#")[0]
+            title = clean(anchor.text_content())
+            if not title or not href.startswith("https://www.monfortedelemos.es/gl/") or href == url:
+                continue
+            entries[day, href] = {"title": title, "day": day.isoformat(), "url": href}
+        if not any(key[0] == day for key in entries):
+            raise ValueError("Unrecognized Monforte event cell")
+    return list(entries.values())
+
+
+def viveiro(doc, url, today):
+    entries = {}
+    for card in cls(doc, "ev"):
+        if card.tag != "a":
+            continue
+        href = urljoin(url, card.get("href", ""))
+        if not re.fullmatch(r"https://viveiro[.]gal/eventos/[a-z0-9-]+/?", href):
+            continue
+        title = clean(" ".join(card.xpath(".//h2//text()")))
+        fields = [clean(item.text_content()) for item in card.xpath(".//li")]
+        if not title or len(fields) != 2:
+            raise ValueError("Unexpected Viveiro event card")
+        venue, label = fields
+        years = re.findall(r"\b20\d{2}\b", label)
+        warnings = []
+        if not years:
+            warnings.append("Year missing, do not infer current year")
+        elif max(map(int, years)) < today.year:
+            warnings.append("Past edition")
+        entries[href] = {"title": title, "venue": venue, "url": href,
+                         "displayed_dates": [label], "warnings": warnings}
+    if not entries:
+        raise ValueError("Viveiro event cards missing")
+    return list(entries.values())
+
+
+PARSERS = {"www.monfortedelemos.es": monforte, "viveiro.gal": viveiro,
+           "turismo.deputacionlugo.gal": provincial, "www.sarria.gal": sarria,
            "concellodelugo.gal": lugo}
 
 

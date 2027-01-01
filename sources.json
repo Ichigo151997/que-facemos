@@ -752,6 +752,22 @@
       "integration_strategy": "locate official municipal original and verify future events and enrollment",
       "publish_policy": "manual_verification",
       "notes": "2026-12-22: Municipal social account mirror https://www.govserv.org/ES/Gunt%C3%ADn/597679716752503/Concello-de-Gunt%C3%ADn posted Dec 15: Christmas camp Dec 22,23,28,29,30 and Jan 4,7 10-14 pavilion, free with food donation, registration closed Dec 18. Mirror is not a primary official website; confirm original."
+    },
+    {
+      "name": "Concello de Monforte de Lemos — axenda municipal",
+      "url": "https://www.monfortedelemos.es/gl/calendario-agenda/mes",
+      "type": "municipal_calendar",
+      "status": "discovery_only",
+      "integration_strategy": "daily_discovery_and_review",
+      "publish_policy": "manual_verification"
+    },
+    {
+      "name": "Concello de Viveiro — axenda municipal",
+      "url": "https://viveiro.gal/eventos",
+      "type": "municipal_calendar",
+      "status": "discovery_only",
+      "integration_strategy": "daily_discovery_and_review",
+      "publish_policy": "manual_verification"
     }
   ],
   "discovery_strategy": {
