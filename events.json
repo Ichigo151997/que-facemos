@@ -5425,6 +5425,47 @@
   },
   {
     "title": {
+      "gl": "Buzón dos Reis Magos",
+      "es": "Buzón de los Reyes Magos"
+    },
+    "town": "Ribadeo",
+    "venue": "Entrada do Concello de Ribadeo",
+    "date": "2027-01-02",
+    "source_url": "https://www.ribadeo.gal/programacion-de-nadal-2026/",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "province": "Lugo",
+    "additional_sources": [
+      "https://www.ribadeo.gal/wp-content/uploads/PROGRAMA-NADAL-RIBADEO-2026.pdf"
+    ],
+    "end_date": "2027-01-05",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-01-02"
+      },
+      {
+        "date": "2027-01-03"
+      },
+      {
+        "date": "2027-01-04"
+      },
+      {
+        "date": "2027-01-05"
+      }
+    ],
+    "summary": {
+      "gl": "As crianzas poden deixar as súas cartas na entrada do Concello.",
+      "es": "Los niños pueden dejar sus cartas en la entrada del Ayuntamiento."
+    },
+    "id": "qf-cb2509656312454d3d89125c"
+  },
+  {
+    "title": {
       "gl": "Escape room de Nadal",
       "es": "Escape room de Navidad"
     },
@@ -5740,6 +5781,32 @@
   },
   {
     "title": {
+      "gl": "Panxoliñas pola rúa",
+      "es": "Villancicos por la calle"
+    },
+    "town": "Ribadeo",
+    "venue": "Rúas de Ribadeo",
+    "date": "2027-01-03",
+    "source_url": "https://www.ribadeo.gal/programacion-de-nadal-2026/",
+    "category": "Concertos",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "province": "Lugo",
+    "additional_sources": [
+      "https://www.ribadeo.gal/wp-content/uploads/PROGRAMA-NADAL-RIBADEO-2026.pdf"
+    ],
+    "summary": {
+      "gl": "Actuación do programa Móvete. O programa municipal non detalla o percorrido.",
+      "es": "Actuación del programa Móvete. El programa municipal no detalla el recorrido."
+    },
+    "time": "13:00",
+    "id": "qf-e5d6981d660ee7c1fed7ca26"
+  },
+  {
+    "title": {
       "gl": "Xuvenlugo",
       "es": "Xuvenlugo"
     },
@@ -5762,6 +5829,28 @@
       "es": "Entrada 9 €. Bono de grupo de 10 personas 80 €, válido para un solo día. Cafetería y fiestas de cumpleaños."
     },
     "id": "qf-960bee6edf1830920589512e"
+  },
+  {
+    "title": {
+      "gl": "Carteiro real, chocolatada e festa infantil",
+      "es": "Cartero real, chocolatada y fiesta infantil"
+    },
+    "town": "Ribadeo",
+    "venue": "Carpa de Nadal",
+    "date": "2027-01-03",
+    "source_url": "https://www.ribadeo.gal/programacion-de-nadal-2026/",
+    "category": "Familia",
+    "audience": "family",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "province": "Lugo",
+    "additional_sources": [
+      "https://www.ribadeo.gal/wp-content/uploads/PROGRAMA-NADAL-RIBADEO-2026.pdf"
+    ],
+    "time": "18:00",
+    "id": "qf-94794d729ac1ce85680ed252"
   },
   {
     "title": {
@@ -5863,6 +5952,50 @@
       "gl": "De 18:30 a 20:30 baixará o volume da música e controlarase o ruído do recinto.",
       "es": "De 18:30 a 20:30 se reducirá el volumen de la música y se controlará el ruido del recinto."
     }
+  },
+  {
+    "title": {
+      "gl": "Cine de Nadal",
+      "es": "Cine de Navidad"
+    },
+    "town": "Ribadeo",
+    "venue": "Cinelandia",
+    "date": "2027-01-04",
+    "source_url": "https://www.ribadeo.gal/programacion-de-nadal-2026/",
+    "category": "Cine",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "province": "Lugo",
+    "additional_sources": [
+      "https://www.ribadeo.gal/wp-content/uploads/PROGRAMA-NADAL-RIBADEO-2026.pdf"
+    ],
+    "time": "17:00",
+    "id": "qf-9729a1fd57cb248a589b09f5"
+  },
+  {
+    "title": {
+      "gl": "Microteatro · O Nadal das vellas e dos vellos que non deben namorarse",
+      "es": "Microteatro · O Nadal das vellas e dos vellos que non deben namorarse"
+    },
+    "town": "Ribadeo",
+    "venue": "Cruce das Catro Calles",
+    "date": "2027-01-04",
+    "source_url": "https://www.ribadeo.gal/programacion-de-nadal-2026/",
+    "category": "Teatro",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "province": "Lugo",
+    "additional_sources": [
+      "https://www.ribadeo.gal/wp-content/uploads/PROGRAMA-NADAL-RIBADEO-2026.pdf"
+    ],
+    "time": "19:15",
+    "id": "qf-ec7602664490aff4469d176a"
   },
   {
     "title": {
@@ -6168,6 +6301,28 @@
       "es": "Duración anunciada: 105 minutos."
     },
     "id": "qf-a11095536e17699a26f42817"
+  },
+  {
+    "title": {
+      "gl": "Festa do Comercio",
+      "es": "Fiesta del Comercio"
+    },
+    "town": "Ribadeo",
+    "venue": "Carpas da Rúa Rosalía de Castro",
+    "date": "2027-01-09",
+    "source_url": "https://www.ribadeo.gal/programacion-de-nadal-2026/",
+    "category": "Festas",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "province": "Lugo",
+    "additional_sources": [
+      "https://www.ribadeo.gal/wp-content/uploads/PROGRAMA-NADAL-RIBADEO-2026.pdf"
+    ],
+    "time": "20:30",
+    "id": "qf-7df8aa40dc8e7ea0f1d65abb"
   },
   {
     "title": {
