@@ -12007,6 +12007,48 @@
   },
   {
     "title": {
+      "gl": "FaCeLa Fest 2027",
+      "es": "FaCeLa Fest 2027"
+    },
+    "town": "Lugo",
+    "venue": "Lugo",
+    "date": "2027-05-05",
+    "source_url": "https://facelafest.com/",
+    "category": "Concertos",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "province": "Lugo",
+    "scope": "galicia_major",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-05-05"
+      },
+      {
+        "date": "2027-05-06"
+      },
+      {
+        "date": "2027-05-07"
+      },
+      {
+        "date": "2027-05-08"
+      },
+      {
+        "date": "2027-05-09"
+      }
+    ],
+    "end_date": "2027-05-09",
+    "summary": {
+      "gl": "Festival de música independente. Consulta os recintos e horarios de cada concerto na web do festival.",
+      "es": "Festival de música independiente. Consulta los recintos y horarios de cada concierto en la web del festival."
+    },
+    "id": "qf-29b610799b754d9cc2f47031"
+  },
+  {
+    "title": {
       "gl": "Mercados financieros: productos, análisis y herramientas para invertir con criterio",
       "es": "Mercados financieros: productos, análisis y herramientas para invertir con criterio"
     },
@@ -12334,6 +12376,40 @@
     "additional_sources": [
       "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/concierto-de-take-that-dreamers-european-tour-2027/suceso/1453936986110"
     ]
+  },
+  {
+    "title": {
+      "gl": "Caudal Fest 2027",
+      "es": "Caudal Fest 2027"
+    },
+    "town": "Lugo",
+    "venue": "Xardín do Pazo de Feiras e Congresos",
+    "date": "2027-09-17",
+    "source_url": "https://caudalfest.es/",
+    "category": "Concertos",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "province": "Lugo",
+    "scope": "galicia_major",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-09-17"
+      },
+      {
+        "date": "2027-09-18"
+      }
+    ],
+    "end_date": "2027-09-18",
+    "summary": {
+      "gl": "Novena edición do festival de música en Lugo. Consulta os horarios e abonos na web oficial.",
+      "es": "Novena edición del festival de música en Lugo. Consulta los horarios y abonos en la web oficial."
+    },
+    "registration_url": "https://caudalfest.es/entradas",
+    "id": "qf-75afed516865bdfbbc6036f7"
   },
   {
     "title": {

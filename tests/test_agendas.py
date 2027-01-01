@@ -38,3 +38,41 @@ class AgendaTests(unittest.TestCase):
         self.assertEqual(record['links'][0]['displayed_dates'], ['7 de xaneiro'])
         self.assertEqual(record['links'][0]['calendar_values'], ['2027-06-07'])
         self.assertEqual(self.read(host, row.replace('/gl/node/42','//other.example/'))['status'], 'error')
+
+    def test_sarria_shared_detail_does_not_invent_sessions(self):
+        import json
+        from scripts.discover_agendas import sarria_details
+        root = 'https://www.sarria.gal'
+        path = '/gl/turismo/que-facer/ferias-festas-eventos/evento/802-aura'
+        days = [dict(day='2027-01-0'+n, url=root+'/day/'+n, listed_count=1) for n in '12']
+        event = {'@type':'Event', 'name':'Aura', 'url':root+path,
+                 'eventStatus':'https://schema.org/EventScheduled',
+                 'startDate':'2026-12-20T18:00:00+01:00','endDate':'2027-01-07T18:00:00+01:00',
+                 'location':{'name':'Praza da Vila'}}
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            if url == event['url']:
+                return ('<h1>Aura</h1><div id="rsepro-event-location"><a>Praza da Vila</a></div>'
+                        '<script type="application/ld+json">'+json.dumps(event)+'</script>')
+            return '<a class="rs_event_link" href="'+path+'">Aura</a>'
+        entry, = sarria_details(days, fetch)
+        self.assertEqual(calls.count(event['url']), 1)
+        self.assertEqual(entry['listed_days'], [d['day'] for d in days])
+        self.assertEqual(entry['venue'], 'Praza da Vila')
+        self.assertNotIn('sessions',entry)
+        event['endDate']='2027-01-01T18:00:00+01:00'
+        self.assertIn('outside',sarria_details(days,fetch)[0]['reason'])
+        event['eventStatus']='https://schema.org/EventCancelled'
+        self.assertIn('status',sarria_details(days,fetch)[0]['reason'])
+
+    def test_sarria_untrusted_detail_stays_in_review(self):
+        from scripts.discover_agendas import sarria_details
+        day = dict(day='2027-01-01',url='https://www.sarria.gal/day',listed_count=1)
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            return '<a class="rs_event_link" href="//other.example/802-aura">Aura</a>'
+        entry, = sarria_details([day],fetch)
+        self.assertEqual(calls,[day['url']])
+        self.assertIn('counts differ',entry['reason'])
