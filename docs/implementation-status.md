@@ -38,4 +38,6 @@ Updated: 2027-01-01
 
 - XuvenLugo organizer and venue confirm January 1–4, 6 and 7 only, ending January 7 despite the provincial June value. Added sensory access notes for the five existing dates with reduced noise from 18:30 to 20:30, including January 1 and 4.
 
+- PR #12 merged at 3225fd5. Pages 53187802091 and Workers passed. Public JSON confirmed both festivals, five quieter-hour notes and 359 total records. Discovery 53187470010 grouped Sarria into one record. Lugo timed out on Actions, then returned an empty calendar on a separate check. Monitor intermittent access.
+
 Next: check scheduled history retention. Verify Osa do Mar dates with the organizer, resolve contradictory Begonte dates and review remaining municipal sources.
