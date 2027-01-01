@@ -44,4 +44,6 @@ Updated: 2027-01-01
 
 - Osa do Mar in Burela confirmed September 1–5, 2027 by the organizer video at https://osadomar.com/pages/entradas-2027 (00:09–00:14). Provincial listing starts September 3. Published the organizer range without daily times or sale prices. 361 events validated.
 
+- PR #13 merged at 5e80a31. Pages 53188974915 and Workers passed. Public JSON confirmed 361 records including 12 Begonte sessions and Osa do Mar September 1–5. Discovery 53188712896 flagged all eight provincial time discrepancies. Lugo timed out on Actions even with a retry but returned an empty calendar independently.
+
 Next: check scheduled history retention, confirm post-Epiphany Begonte visiting hours.
