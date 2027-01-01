@@ -52,11 +52,11 @@
       ]
     },
     {
-      "name": "Biblioteca Pública de Lugo — descubrimento oficial",
+      "name": "Biblioteca Pública de Lugo — axenda verificada",
       "url": "https://bibliotecas.xunta.gal/gl/lugo/axenda",
       "type": "library_discovery",
       "status": "validated",
-      "notes": "Discovery only; detail parser and live extraction validation pending."
+      "notes": "Verify official listing, detail and ICS. Require matching title, time, venue and explicit admission conditions."
     }
   ],
   "candidates": [
