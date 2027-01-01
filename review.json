@@ -3310,5 +3310,68 @@
     "url": "https://extension.uned.es/indice",
     "status": "pending_review",
     "reason": "7 listings deferred by detail request limit"
+  },
+  {
+    "title": "Os Reis Magos no rural",
+    "url": "https://vivalugo.es/evento/os-reis-magos-no-rural/",
+    "source": "VivaLugo — artes escénicas e música",
+    "status": "pending_review",
+    "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "JOHANN STRAUSS – GRAN CONCIERTO DE AÑO NUEVO",
+    "url": "https://vivalugo.es/evento/johann-strauss-gran-concierto-de-ano-nuevo/",
+    "source": "VivaLugo — artes escénicas e música",
+    "status": "pending_review",
+    "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "10ª edición do Galicia Magic Fest",
+    "url": "https://vivalugo.es/evento/10a-edicion-do-galicia-magic-fest/",
+    "source": "VivaLugo — artes escénicas e música",
+    "status": "pending_review",
+    "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "«En escena con Anxo Manoel» no Facela Bar",
+    "url": "https://vivalugo.es/evento/en-escena-con-anxo-manoel-no-facela-bar/",
+    "source": "VivaLugo — artes escénicas e música",
+    "status": "pending_review",
+    "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "Bella y Bestia el Musical",
+    "url": "https://vivalugo.es/evento/bella-y-bestia-el-musical/",
+    "source": "VivaLugo — artes escénicas e música",
+    "status": "pending_review",
+    "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "Club de Lectura «Concelleiros»",
+    "url": "https://vivalugo.es/evento/club-de-lectura-concelleiros/",
+    "source": "VivaLugo — artes escénicas e música",
+    "status": "pending_review",
+    "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "EL LAGO DE LOS CISNES",
+    "url": "https://vivalugo.es/evento/el-lago-de-los-cisnes/",
+    "source": "VivaLugo — artes escénicas e música",
+    "status": "pending_review",
+    "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "«Un Siglo de Magia» Unha homenaxe musical a Disney",
+    "url": "https://vivalugo.es/evento/un-siglo-de-magia-unha-homenaxe-musical-a-disney/",
+    "source": "VivaLugo — artes escénicas e música",
+    "status": "pending_review",
+    "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "Musical «Dónde Estabas Entonces»",
+    "url": "https://vivalugo.es/evento/musical-donde-estabas-entonces/",
+    "source": "VivaLugo — artes escénicas e música",
+    "status": "pending_review",
+    "reason": "Listing only: check full event date, timing, access, location and price."
   }
 ]
