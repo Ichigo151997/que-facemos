@@ -489,21 +489,42 @@ def library_ics_times(data):
         if 'TZID=Europe/Madrid' not in key: raise ValueError('unknown calendar timezone')
         return dt.replace(tzinfo=ZoneInfo('Europe/Madrid'))
     start=stamp('DTSTART'); end=stamp('DTEND')
-    if end<=start: raise ValueError('invalid calendar duration')
-    return start,end
+    if end<start: raise ValueError('invalid calendar duration')
+    # Xunta repeats DTSTART when no duration is supplied.
+    return start,end if end>start else None
 
 def enrich_library_candidate(candidate,fetch):
     url=candidate['url']; doc=parse_html(fetch(url))
+    result=dict(candidate)
+    tickets=[clean(a.text_content()) for a in doc.xpath('//a[@data-views-filter-name="ticket_type"]')]
+    notes=[clean(p.text_content()) for p in cls(doc,'field--name-body') for p in p.xpath('.//p')]
+    evidence=[note[:500] for note in notes if re.search(r'inscri|anotarse|prazas?|reserva',note,re.I)]
+    if tickets: result['ticket_types']=list(dict.fromkeys(tickets))
+    if evidence: result['registration_evidence']=evidence[:5]
+
     links=set()
     for a in doc.xpath('//a[@href]'):
         link=urljoin(url,a.get('href'))
-        if safe_https(link) and urlparse(link).hostname==urlparse(url).hostname and ('.ics' in urlparse(link).path.lower() or 'ical' in urlparse(link).path.lower()):
+        parsed=urlparse(link)
+        if (safe_https(link) and parsed.hostname==urlparse(url).hostname
+                and parsed.path.lower().endswith('.ics')):
             links.add(link)
-    if len(links)!=1: raise ValueError('missing or ambiguous official calendar link')
-    start,end=library_ics_times(fetch(next(iter(links))))
-    return {**candidate,'calendar_start':start.isoformat(),'calendar_end':end.isoformat(),
-            'calendar_url':next(iter(links)),
-            'reason':'Official calendar times extracted; compare detail date, venue and registration before publication'}
+    if len(links)!=1:
+        return {**result,'detail_error':'missing or ambiguous official calendar link'}
+    calendar_url=links.pop()
+    result['calendar_url']=calendar_url
+    try:
+        start,end=library_ics_times(fetch(calendar_url))
+    except Exception as ex:
+        # Keep independent ticket evidence when calendar retrieval or parsing fails.
+        return {**result,'detail_error':str(ex)[:250]}
+    result['calendar_start']=start.isoformat()
+    if end:
+        result['calendar_end']=end.isoformat()
+    else:
+        result['calendar_warning']='Identical start and end; duration unknown'
+    return result
+
 
 def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=None,report_path=None):
     today=today or today_madrid(); fetch=fetch or Fetcher()
