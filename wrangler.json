@@ -1,0 +1,7 @@
+{
+  "name": "que-facemos",
+  "compatibility_date": "2026-01-01",
+  "build": { "command": "python3 scripts/build_site.py" },
+  "assets": { "directory": "./dist" },
+  "previews": {}
+}

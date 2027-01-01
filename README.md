@@ -43,6 +43,10 @@ python tests/browser_smoke.py
 ```
 A proba fixa o reloxo no 17/12/2026 para comprobar os rexistros iniciais en escritorio e móbil.
 
+## Cloudflare Workers
+
+Workers Builds executa `npx wrangler preview` nas ramas de desenvolvemento. O bloque `previews` de `wrangler.json` habilita esta orde. Wrangler executa `python3 scripts/build_site.py` e serve só `dist/`. Para validar a configuración sen publicar, executa `npx wrangler deploy --dry-run`.
+
 ## Despregamento estático (Cloudflare Pages)
 ```sh
 python scripts/build_site.py
