@@ -412,6 +412,43 @@ def merge(existing,incoming,review=None,metrics=None):
         keys[event_key(e)]=idx
     return sorted(out,key=lambda e:(e['date'],e.get('time') or '',e['title'].get('es','') if isinstance(e['title'],dict) else e['title'])),added,updated
 
+def discover_press(source, fetch, today, existing):
+    """Public listing discovery only; newspaper headlines are not verified events."""
+    keywords = re.compile(r'conciert|concert|festival|taller|obradoir|curso|feria|feira|mercad|exposici|teatro|espect[aá]cul|charla|conferencia|deport|fiesta|festa|contacont|actividade|actividad|cancel|suspend|aplaz|adiad', re.I)
+    links = {}
+    errors = []
+    for url in source.get('listing_urls', [source['url']]):
+        try:
+            doc = parse_html(fetch(url))
+            for a in doc.xpath('//a[@href]'):
+                href = urljoin(url, a.get('href')).split('#')[0].split('?')[0]
+                p = urlparse(href)
+                if p.scheme != 'https' or p.hostname != urlparse(source['url']).hostname:
+                    continue
+                if not re.search(r'\\.html?$|/noticia/|/articulo/', p.path, re.I):
+                    continue
+                title = clean(a.text_content())
+                if len(title) < 12:
+                    continue
+                links[href] = title
+        except Exception as exc:
+            errors.append({'url': url, 'error': str(exc)[:250]})
+    known = {u for e in existing for u in [e.get('source_url'), *e.get('additional_sources', [])] if u}
+    candidates = [(u,t) for u,t in links.items() if keywords.search(t)]
+    pending = []
+    duplicates = 0
+    for url,title in candidates:
+        change = bool(re.search(r'cancel|suspend|aplaz|adiad', title, re.I))
+        if url in known and not change:
+            duplicates += 1
+            continue
+        pending.append({'title': title, 'url': url, 'status': 'pending_review',
+                        'reason': 'Press discovery: verify future event date, municipality, venue and organizer before publication' if not change else 'Press discovery: possible cancellation or change; verify with organizer'})
+    stats = {'articles_analyzed': len(links), 'activities_detected': len(candidates),
+             'new_published': 0, 'duplicates_avoided': duplicates,
+             'pending_review': len(pending), 'access_errors': errors}
+    return pending, stats
+
 def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=None,report_path=None):
     today=today or today_madrid(); fetch=fetch or Fetcher()
     config=sources or json.loads(SOURCES.read_text(encoding='utf-8'))
@@ -422,7 +459,11 @@ def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=Non
         if source.get('status')!='validated': continue
         info={'name':source['name'],'url':source['url'],'status':'error','verified':0,'review':0}
         try:
-            if source['type']=='cultura_rss':
+            if source['type']=='press_discovery':
+                review, stats = discover_press(source, fetch, today, existing)
+                info.update(stats)
+                events=[]
+            elif source['type']=='cultura_rss':
                 events,review=parse_cultura(fetch(source['url']),today)
                 for event in events[:12]:
                     if not event.get('image_url'):
@@ -470,6 +511,8 @@ def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=Non
                 else: incoming.append(e); info['verified']+=1
             queue.extend(review); info['review']=len(review);info['status']='partial' if review else 'ok'
             info['review_examples']=review[:5]
+            if source['type']=='press_discovery' and info.get('access_errors'):
+                info['status']='partial' if info['articles_analyzed'] else 'error'
         except Exception as ex: info['error']=str(ex)[:250]
         report['results'].append(info);print(json.dumps(info,ensure_ascii=False))
     metrics={'matched_existing':0,'possible_duplicates':0}
