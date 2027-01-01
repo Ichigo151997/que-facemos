@@ -54,7 +54,13 @@ class Fetcher:
             if len(data)>8_000_000: raise ValueError('response too large')
             return data
     def __call__(self,url):
-        p=urlparse(url); origin=f'{p.scheme}://{p.netloc}'
+        if not safe_https(url): raise ValueError('HTTPS required')
+        p=urlparse(url)
+        if not p.hostname.isascii():
+            host=p.hostname.encode('idna').decode('ascii')
+            p=p._replace(netloc=host if p.port is None else f'{host}:{p.port}')
+            url=p.geturl()
+        origin=f'{p.scheme}://{p.netloc}'
         if origin not in self.robots:
             rp=urllib.robotparser.RobotFileParser()
             try: rp.parse(self._request(origin+'/robots.txt').decode('utf-8','replace').splitlines())

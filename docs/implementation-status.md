@@ -3,7 +3,7 @@
 Updated: 2027-01-01
 
 - PR #3 merged: 831acc65de016eee837ad3e262b0d8aeb3cef258. Regression checks passed. Cloudflare failure predates these changes and remains unresolved.
-- PR #4 merged: 7755317fdacec7e765dbdc75c91ba2235f21baa5. Persistent rotating source health history implemented; first scheduled persistence not confirmed.
+- PR #4 merged: 7755317fdacec7e765dbdc75c91ba2235f21baa5. Persistent rotating source health history implemented; manual persistence confirmed, next scheduled persistence pending.
 - PR #5 merged: 554811f0ef2a2a1c7429c6cd742cd6be0b40a920. Library discovery unit tests passed; live extraction pending run 53182095753. No library event publication yet.
 - Six configured sources: four verified event importers, one discovery source, one blocked press source. Candidate directory may overlap; do not sum as unique sources.
 - Last completed dry run 53180148420: 354 total, 204 active, 150 archived, 40 matches, zero validation errors; Cultura 4, UNED 25, Coruña 11 verified; La Voz 106 links and 16 review candidates; El Progreso HTTP 403. Dry run did not publish.
@@ -22,4 +22,7 @@ Updated: 2027-01-01
 
 - Lugo library publication enabled after checking main article title, venue, municipality, Galician date, calendar and ticket evidence. Six verified, three added and three matched Cultura records enriched. A repeat produced no changes. 28 tests passed, 357 events validated. Unknown durations remain unset.
 
-Next: verify source health persistence and follow the scheduled run. Review remaining municipal adapters and registration delivery.
+- PR #9 merged at ab2015a. Tests 53184807929 and Workers preview passed. Source health dispatch 53184835949 saved 30 of 178 URLs in 08bc396 (22 accessible, 8 errors). The last scheduled run predates persistence.
+- Fonmiña returned HTTP 400 with a Unicode hostname. Using standard IDNA for both robots and page requests recovered 96,841 bytes. This confirms reachability only. Removed the obsolete duplicate Lugo candidate. 29 tests passed.
+
+Next: check scheduled history retention. Review seven outstanding probe failures (five timeouts, one DNS error, one rate limit), remaining municipal adapters and registration email delivery. Do not retry restricted sources outside normal access rules.
