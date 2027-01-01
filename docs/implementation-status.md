@@ -13,4 +13,6 @@ Updated: 2027-01-01
 - PR #6 merged at 8d8a14a. Actions tests 53182969459 and Pages 53182969390 passed. Discovery run 53182095753 found six Lugo library candidates, zero verified.
 - Live read-only check of the six official details and ICS files recovered six starts and six ticket labels. Three require prior registration. All six repeat DTSTART as DTEND, so duration remains unknown. Preserve ticket evidence independently of calendar failures. 23 local tests passed. No library publication enabled.
 
-Next: cross-check visible detail dates and venues against ICS, then validate review output before enabling publication. Check scheduled persistence separately from push dry runs.
+- PR #7 merged at f496dc1. Actions 53183359399 passed including browser smoke. Cloudflare Workers build failed again. Manual comparison of all six January 2027 detail pages confirmed matching ICS starts and Biblioteca Pública de Lugo as venue. Local validation checked 354 events without errors.
+
+Next: inspect dry runs 53182969381 and 53183484916. Automate date and venue comparison scoped to the main event (related articles also have dates). Validate review output before enabling publication. Check scheduled persistence separately.
