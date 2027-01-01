@@ -10,4 +10,7 @@ Updated: 2027-01-01
 - Registration email delivery not confirmed. No credentials or paid services authorized.
 - Municipal coverage, UI/auth security and live deployment still require independent verification.
 
-Next: inspect live library discovery results, implement detail extraction against official ICS and registration evidence, test before enabling publication. Do not treat discovery as verified event extraction.
+- PR #6 merged at 8d8a14a. Actions tests 53182969459 and Pages 53182969390 passed. Discovery run 53182095753 found six Lugo library candidates, zero verified.
+- Live read-only check of the six official details and ICS files recovered six starts and six ticket labels. Three require prior registration. All six repeat DTSTART as DTEND, so duration remains unknown. Preserve ticket evidence independently of calendar failures. 23 local tests passed. No library publication enabled.
+
+Next: cross-check visible detail dates and venues against ICS, then validate review output before enabling publication. Check scheduled persistence separately from push dry runs.
