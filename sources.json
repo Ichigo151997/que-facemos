@@ -131,16 +131,6 @@
       "notes": "2026-12-22: Official news page confirms 2026-27 new-student enrollment 3-11 September 2026 (expired). Future course dates and enrollment windows must be verified separately; do not publish expired registration as open."
     },
     {
-      "name": "Biblioteca Pública de Lugo — axenda oficial",
-      "url": "https://bibliotecas.xunta.gal/gl/lugo/axenda",
-      "type": "html_events",
-      "status": "official_events_verified_adapter_pending",
-      "priority": "high",
-      "integration_strategy": "daily_discovery_and_review",
-      "publish_policy": "manual_verification_until_parser_tested",
-      "notes": "2026-12-22: Official listing and event detail accessible; individual entries provide dates, venue, audience and registration. One listing/detail time inconsistency observed for watercolor/lettering workshop; require detail-level time reconciliation and deduplication before automatic import."
-    },
-    {
       "name": "O Vello Cárcere — programación oficial",
       "url": "https://ovellocarceredelugo.gal/programacion-especial-nadal-26-27/",
       "type": "html_events",

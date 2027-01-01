@@ -12,6 +12,15 @@ def sample(title='Exemplo',time='10:00'):
     return {'title':{'gl':title,'es':title},'date':'2026-12-22','time':time,'source_url':'https://example.org/program','town':'Lugo','venue':'Casa','category':'Cultura','audience':'all','modality':'presencial','verified':True,'verified_on':'2026-12-17','price':None}
 
 class ImportTests(unittest.TestCase):
+    def test_international_host_uses_same_dns_name_for_robots_and_page(self):
+        fetch=imp.Fetcher()
+        with patch.object(fetch,'_request',side_effect=[b'User-agent: *\nDisallow: /private',b'ok']) as request:
+            self.assertEqual(fetch('https://www.fonmiña.es/agenda'),b'ok')
+            with self.assertRaisesRegex(ValueError,'robots.txt'):
+                fetch('https://www.fonmiña.es/private')
+            self.assertEqual([call.args[0] for call in request.call_args_list],
+                             ['https://www.xn--fonmia-0wa.es/robots.txt','https://www.xn--fonmia-0wa.es/agenda'])
+
     def test_https_validation(self):
         for url in ['http://example.com','javascript:alert(1)','https://user@a.com','https://']:
             self.assertFalse(imp.safe_https(url))
