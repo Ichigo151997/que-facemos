@@ -35,6 +35,16 @@ def check_group(items):
         print(url,result['status'],flush=True)
     return results
 
+def retain_history(previous, found, checked_at, urls):
+    """Keep the last observation for each currently configured URL."""
+    history={url:dict(value) for url,value in previous.items() if url in urls}
+    for url,result in found.items():
+        old=history.get(url,{})
+        history[url]={**result,'checked_at':checked_at,
+                      'checks':old.get('checks',0)+1,
+                      'consecutive_errors':old.get('consecutive_errors',0)+1 if result['status']=='error' else 0}
+    return history
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--limit',type=int,default=30,help='Unique URLs per day (0 = all)')
@@ -70,6 +80,11 @@ def main():
     for row in rows:
         if 'status' not in row:
             row.update(found.get(row['url'],{'status':'not_checked_this_run'}))
+    history_path=ROOT/'source-health.json'
+    previous=json.loads(history_path.read_text(encoding='utf-8')).get('history',{}) if history_path.exists() else {}
+    report['history']=retain_history(previous,found,now.isoformat(),urls)
+    report['unique_urls_configured']=len(urls)
+    report['unique_urls_ever_checked']=len(report['history'])
     report['results']=rows
     report['unique_urls_checked']=len(found)
     write_json(ROOT/'source-health.json',report)
