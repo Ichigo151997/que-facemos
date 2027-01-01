@@ -4,3 +4,4 @@ dist/
 source-health.json
 discovery-report.json
 *.tmp
+.wrangler/
