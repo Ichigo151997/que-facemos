@@ -511,8 +511,12 @@ def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=Non
                 else: incoming.append(e); info['verified']+=1
             queue.extend(review); info['review']=len(review);info['status']='partial' if review else 'ok'
             info['review_examples']=review[:5]
-            if source['type']=='press_discovery' and info.get('access_errors'):
+            if source['type']=='press_discovery':
+                # Discovery is not a verified event importer, even on a successful fetch.
                 info['status']='partial' if info['articles_analyzed'] else 'error'
+                info['integration_mode']='discovery_only'
+                if not info['articles_analyzed']:
+                    info['error']='No article links extracted; access or parser requires validation'
         except Exception as ex: info['error']=str(ex)[:250]
         report['results'].append(info);print(json.dumps(info,ensure_ascii=False))
     metrics={'matched_existing':0,'possible_duplicates':0}
