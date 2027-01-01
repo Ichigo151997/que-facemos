@@ -23,6 +23,33 @@
       "status": "validated",
       "scope": "A Coruña: Coliseum major concerts",
       "notes": "Live municipal listing plus Kase.O detail checked 2026-12-21; strict venue, city, date and time validation; unknown ages stay unknown; possible cancellations and ambiguous events require review."
+    },
+    {
+      "name": "El Progreso — axenda",
+      "url": "https://www.elprogreso.es/agenda/",
+      "type": "press_discovery",
+      "status": "validated",
+      "scope": "Lugo",
+      "notes": "Discovery only; no automatic publication; live validation pending.",
+      "integration_strategy": "press_discovery",
+      "listing_urls": [
+        "https://www.elprogreso.es/agenda/",
+        "https://www.elprogreso.es/"
+      ]
+    },
+    {
+      "name": "La Voz de Galicia — Lugo",
+      "url": "https://www.lavozdegalicia.es/lugo/",
+      "type": "press_discovery",
+      "status": "validated",
+      "scope": "Lugo",
+      "notes": "Discovery only; no automatic publication; live validation pending.",
+      "integration_strategy": "press_discovery",
+      "listing_urls": [
+        "https://www.lavozdegalicia.es/lugo/",
+        "https://www.lavozdegalicia.es/amarina/",
+        "https://www.lavozdegalicia.es/lemos/"
+      ]
     }
   ],
   "candidates": [
@@ -565,17 +592,19 @@
       "name": "El Progreso — axenda",
       "url": "https://www.elprogreso.es/agenda/",
       "type": "agenda",
-      "status": "candidate_pending_validation",
+      "status": "discovery_enabled_pending_live_validation",
       "scope": "Lugo",
-      "notes": "Secondary source; contrast with organizer before publication."
+      "notes": "Secondary source; contrast with organizer before publication.",
+      "integration_strategy": "press_discovery"
     },
     {
       "name": "La Voz de Galicia — Lugo",
       "url": "https://www.lavozdegalicia.es/lugo/",
       "type": "agenda",
-      "status": "candidate_pending_validation",
+      "status": "discovery_enabled_pending_live_validation",
       "scope": "Lugo",
-      "notes": "Secondary source; contrast with organizer before publication."
+      "notes": "Secondary source; contrast with organizer before publication.",
+      "integration_strategy": "press_discovery"
     },
     {
       "name": "Turismo Deputación de Lugo — agenda provincial",
