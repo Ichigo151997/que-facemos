@@ -36,4 +36,6 @@ Updated: 2027-01-01
 - Sarria discovery now follows day links and groups records by official event URL. Seven days matched one Aura record at Praza da Vila. Session times and admission remain unconfirmed. Poster access disallowed by robots.txt.
 - Added FaCeLa Fest on May 5–9 per facelafest.com and its 2027 poster (provincial listing starts May 6), and Caudal Fest September 17–18 per caudalfest.es. No inferred times or prices. 34 tests passed and 359 events validated.
 
-Next: check scheduled history retention. Verify Osa do Mar dates with the organizer, resolve contradictory Begonte and XuvenLugo dates and review remaining municipal sources.
+- XuvenLugo organizer and venue confirm January 1–4, 6 and 7 only, ending January 7 despite the provincial June value. Added sensory access notes for the five existing dates with reduced noise from 18:30 to 20:30, including January 1 and 4.
+
+Next: check scheduled history retention. Verify Osa do Mar dates with the organizer, resolve contradictory Begonte dates and review remaining municipal sources.
