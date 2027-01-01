@@ -82,7 +82,7 @@ PARSERS = {"turismo.deputacionlugo.gal": provincial, "www.sarria.gal": sarria,
 def discover(fetch=None, sources=None, today=None):
     if sources is None:
         sources = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))["candidates"]
-    fetch = fetch or Fetcher()
+    fetch = fetch or Fetcher(timeout=45)
     today = today or datetime.now(ZoneInfo("Europe/Madrid")).date()
     out = []
     for source in sources:
@@ -117,4 +117,4 @@ def discover(fetch=None, sources=None, today=None):
 if __name__ == "__main__":
     report = discover()
     (ROOT / "agenda-discovery.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps([{"source": x["source"], "status": x["status"], "links": len(x["links"])} for x in report["sources"]], ensure_ascii=False))
+    print(json.dumps([{"source": x["source"], "status": x["status"], "links": len(x["links"]), "error": x.get("error")} for x in report["sources"]], ensure_ascii=False))
