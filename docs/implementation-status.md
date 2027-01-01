@@ -25,4 +25,6 @@ Updated: 2027-01-01
 - PR #9 merged at ab2015a. Tests 53184807929 and Workers preview passed. Source health dispatch 53184835949 saved 30 of 178 URLs in 08bc396 (22 accessible, 8 errors). The last scheduled run predates persistence.
 - Fonmiña returned HTTP 400 with a Unicode hostname. Using standard IDNA for both robots and page requests recovered 96,841 bytes. This confirms reachability only. Removed the obsolete duplicate Lugo candidate. 29 tests passed.
 
+- PR #10 merged at 8ead494. Tests 53185199228 and Cloudflare preview passed. Public Pages data contained 357 events including all six Lugo library sources. Full dry run 53185053691 confirmed 6 library events, 207 active and 150 archived across the catalog, 46 matches, no duplicates flagged or validation errors. The follow-up dry run is 53185343818.
+
 Next: check scheduled history retention. Review seven outstanding probe failures (five timeouts, one DNS error, one rate limit), remaining municipal adapters and registration email delivery. Do not retry restricted sources outside normal access rules.
