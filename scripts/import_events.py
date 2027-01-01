@@ -365,8 +365,15 @@ def merge(existing,incoming,review=None,metrics=None):
             if metrics is not None: metrics['matched_existing']+=1
             if out[idx].get('source_url')!=e.get('source_url'):
                 old=out[idx]; urls=list(dict.fromkeys([*old.get('additional_sources',[]),e['source_url']]))
-                if urls!=old.get('additional_sources',[]):
-                    out[idx]={**old,'additional_sources':urls};updated+=1
+                combined={**old,'additional_sources':urls}
+                if (e.get('source_id','').startswith('library:') and
+                        old.get('source_id','').startswith('cultura:') and
+                        event_key(e)==event_key(old) and e['venue']==old['venue']):
+                    # Preserve Cultura's ID and photo while adding official admission details.
+                    for field in ('registration_required','summary','price','audience'):
+                        combined[field]=e[field]
+                if combined!=old:
+                    out[idx]=combined;updated+=1
         if idx is None:
             e=dict(e)
             if not e.get('id'):
@@ -377,6 +384,8 @@ def merge(existing,incoming,review=None,metrics=None):
             # Preserve optional data if the public detail did not include it today.
             old=out[idx]; new={**old,**{k:v for k,v in e.items() if v is not None}}
             if e.get('audience')=='unknown' and old.get('audience') not in (None,'unknown'): new['audience']=old['audience']
+            if e['source_id'].startswith('library:') and 'end_time' not in e:
+                new.pop('end_time',None)
             if old.get('id'): new['id']=old['id']
             if old.get('scope')=='galicia_major':
                 new['source_url']=old['source_url']
@@ -466,7 +475,7 @@ def discover_library(source, fetch, today):
         raise ValueError('No official library detail links extracted')
     return list(pending.values())
 
-def library_ics_times(data):
+def library_ics_times(data, metadata=None):
     """Accept one explicit, timed VEVENT; reject ambiguous or cancelled records."""
     raw=data.decode('utf-8-sig') if isinstance(data,bytes) else data
     raw=re.sub(r'\r?\n[ \t]','',raw)
@@ -478,6 +487,13 @@ def library_ics_times(data):
         if sep: fields.setdefault(key.split(';')[0],[]).append((key,value))
     if any(v.upper()=='CANCELLED' for _,v in fields.get('STATUS',[])) or 'RRULE' in fields:
         raise ValueError('cancelled or recurring calendar event requires review')
+    if any(key in fields for key in ('RDATE','EXDATE','RECURRENCE-ID')):
+        raise ValueError('unsupported calendar recurrence')
+    if metadata is not None:
+        for key in ('SUMMARY','LOCATION'):
+            values=fields.get(key,[])
+            if len(values)==1:
+                metadata['calendar_'+key.lower()]=clean(values[0][1].replace(r'\,',','))
     def stamp(name):
         values=fields.get(name,[])
         if len(values)!=1: raise ValueError('missing or ambiguous '+name)
@@ -486,7 +502,7 @@ def library_ics_times(data):
         dt=datetime.strptime(value.rstrip('Z'),'%Y%m%dT%H%M%S')
         if value.endswith('Z'):
             return dt.replace(tzinfo=ZoneInfo('UTC')).astimezone(ZoneInfo('Europe/Madrid'))
-        if 'TZID=Europe/Madrid' not in key: raise ValueError('unknown calendar timezone')
+        if 'TZID=Europe/Madrid' not in key.split(';'): raise ValueError('unknown calendar timezone')
         return dt.replace(tzinfo=ZoneInfo('Europe/Madrid'))
     start=stamp('DTSTART'); end=stamp('DTEND')
     if end<start: raise ValueError('invalid calendar duration')
@@ -496,14 +512,29 @@ def library_ics_times(data):
 def enrich_library_candidate(candidate,fetch):
     url=candidate['url']; doc=parse_html(fetch(url))
     result=dict(candidate)
-    tickets=[clean(a.text_content()) for a in doc.xpath('//a[@data-views-filter-name="ticket_type"]')]
+    articles=doc.xpath('//article[contains(concat(" ",normalize-space(@class)," ")," node--view-mode-full ")]')
+    if len(articles)==1:
+        headings=doc.xpath('//h1')
+        if len(headings)==1:
+            result['detail_title']=clean(headings[0].text_content())
+        doc=articles[0]
+        for related in doc.xpath('.//article'):
+            related.drop_tree()
+        for field,key in [('event-datetime','detail_date'),('venue','venue'),('administrative-area','town')]:
+            nodes=cls(doc,'field--name-field-'+field)
+            if len(nodes)==1:
+                result[key]=clean(nodes[0].text_content())
+        result['public_types']=doc.xpath('.//a[@data-views-filter-name="public_type"]/text()')
+        if re.search(r'\b(cancelad[oa]|adiad[oa]|aprazad[oa]|suspendid[oa]|esgotad[oa]s?|completo|pechada)\b',doc.text_content(),re.I):
+            result['detail_error']='Check cancellation or availability'
+    tickets=[clean(a.text_content()) for a in doc.xpath('.//a[@data-views-filter-name="ticket_type"]')]
     notes=[clean(p.text_content()) for p in cls(doc,'field--name-body') for p in p.xpath('.//p')]
     evidence=[note[:500] for note in notes if re.search(r'inscri|anotarse|prazas?|reserva',note,re.I)]
     if tickets: result['ticket_types']=list(dict.fromkeys(tickets))
     if evidence: result['registration_evidence']=evidence[:5]
 
     links=set()
-    for a in doc.xpath('//a[@href]'):
+    for a in doc.xpath('descendant-or-self::a[@href]'):
         link=urljoin(url,a.get('href'))
         parsed=urlparse(link)
         if (safe_https(link) and parsed.hostname==urlparse(url).hostname
@@ -514,7 +545,7 @@ def enrich_library_candidate(candidate,fetch):
     calendar_url=links.pop()
     result['calendar_url']=calendar_url
     try:
-        start,end=library_ics_times(fetch(calendar_url))
+        start,end=library_ics_times(fetch(calendar_url),result)
     except Exception as ex:
         # Keep independent ticket evidence when calendar retrieval or parsing fails.
         return {**result,'detail_error':str(ex)[:250]}
@@ -525,6 +556,48 @@ def enrich_library_candidate(candidate,fetch):
         result['calendar_warning']='Identical start and end; duration unknown'
     return result
 
+
+def verified_library_event(item,today):
+    """Only promote matching official Lugo listing, page and calendar records."""
+    if item.get('detail_error') or not item.get('calendar_start'):
+        raise ValueError(item.get('detail_error') or 'Missing calendar')
+    if not re.fullmatch(r'https://bibliotecas[.]xunta[.]gal/gl/lugo/axenda/[a-z0-9-]+',item['url']):
+        raise ValueError('Unexpected library URL')
+    if item['title']!=item.get('detail_title') or item['title']!=item.get('calendar_summary'):
+        raise ValueError('Library titles do not match')
+    venue='Biblioteca Pública de Lugo'
+    if (item.get('venue'),item.get('town'),item.get('calendar_location'))!=(venue,'Lugo',venue+', Lugo'):
+        raise ValueError('Library venue or municipality mismatch')
+    start=datetime.fromisoformat(item['calendar_start'])
+    months='xaneiro febreiro marzo abril maio xuño xullo agosto setembro outubro novembro decembro'.split()
+    expected=f'{start.day:02} de {months[start.month-1]} {start.year}, {start:%H:%M}'
+    if item.get('detail_date')!=expected or start.second or start.date()<today:
+        raise ValueError('Library date mismatch or past event')
+    tickets=set(item.get('ticket_types',[]))
+    evidence=item.get('registration_evidence',[])
+    required='Inscrición previa' in tickets
+    if tickets-{'Inscrición previa'}!={'Entrada de balde'} or required!=bool(evidence):
+        raise ValueError('Unconfirmed library admission conditions')
+    if required and not any('inscrición previa' in note.lower() for note in evidence):
+        raise ValueError('Missing registration instructions')
+    public=set(item.get('public_types',[]))
+    audience='unknown'
+    if public=={'Público infantil'}: audience='kids'
+    elif public=={'Público adulto'}: audience='adult'
+    elif public=={'Público infantil','Público adulto'}: audience='family'
+    event=base(item['title'],'Lugo',venue,start.date(),item['url'],'Cultura',audience,
+               'presencial',today,time=start.strftime('%H:%M'),source_id='library:'+item['url'],
+               registration_required=required)
+    event['price']=0
+    event['summary']={'gl':'Entrada de balde','es':'Entrada gratuita'}
+    if required:
+        event['summary']={'gl':'Entrada de balde. '+'. '.join(evidence),
+                          'es':'Entrada gratuita con inscripción previa. Consulta en la ficha oficial las edades, plazas y condiciones de inscripción.'}
+    if item.get('calendar_end'):
+        end=datetime.fromisoformat(item['calendar_end'])
+        if end.date()!=start.date(): raise ValueError('Multi-day library activity')
+        event['end_time']=end.strftime('%H:%M')
+    return event
 
 def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=None,report_path=None):
     today=today or today_madrid(); fetch=fetch or Fetcher()
@@ -541,12 +614,16 @@ def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=Non
                 info.update(stats)
                 events=[]
             elif source['type']=='library_discovery':
-                events=[]; review=discover_library(source,fetch,today)
-                for i,candidate in enumerate(review):
-                    try: review[i]=enrich_library_candidate(candidate,fetch)
-                    except Exception as ex: candidate['detail_error']=str(ex)[:250]
-                info['calendar_details']=sum('calendar_start' in item for item in review)
-                info['integration_mode']='discovery_only'
+                events=[]; review=[]
+                info['calendar_details']=0
+                info['integration_mode']='verified_details'
+                for candidate in discover_library(source,fetch,today):
+                    try:
+                        candidate=enrich_library_candidate(candidate,fetch)
+                        info['calendar_details']+=int('calendar_start' in candidate)
+                        events.append(verified_library_event(candidate,today))
+                    except Exception as ex:
+                        review.append({**candidate,'reason':str(ex)[:250]})
             elif source['type']=='cultura_rss':
                 events,review=parse_cultura(fetch(source['url']),today)
                 for event in events[:12]:

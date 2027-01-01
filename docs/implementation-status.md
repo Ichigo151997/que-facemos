@@ -5,7 +5,7 @@ Updated: 2027-01-01
 - PR #3 merged: 831acc65de016eee837ad3e262b0d8aeb3cef258. Regression checks passed. Cloudflare failure predates these changes and remains unresolved.
 - PR #4 merged: 7755317fdacec7e765dbdc75c91ba2235f21baa5. Persistent rotating source health history implemented; first scheduled persistence not confirmed.
 - PR #5 merged: 554811f0ef2a2a1c7429c6cd742cd6be0b40a920. Library discovery unit tests passed; live extraction pending run 53182095753. No library event publication yet.
-- Six configured sources: three verified event importers, two discovery sources, one blocked press source. Candidate directory may overlap; do not sum as unique sources.
+- Six configured sources: four verified event importers, one discovery source, one blocked press source. Candidate directory may overlap; do not sum as unique sources.
 - Last completed dry run 53180148420: 354 total, 204 active, 150 archived, 40 matches, zero validation errors; Cultura 4, UNED 25, Coruña 11 verified; La Voz 106 links and 16 review candidates; El Progreso HTTP 403. Dry run did not publish.
 - Registration email delivery not confirmed. No credentials or paid services authorized.
 - Municipal coverage, UI/auth security and live deployment still require independent verification.
@@ -20,4 +20,6 @@ Updated: 2027-01-01
 - Dry runs 53182969381 and 53183484916 confirmed library calendar extraction improved from 0 to 6 of 6 candidates. Zero published.
 - PR #8 merged at c4f3b1c. Cloudflare main build passed, branch preview passed in 30s and Actions 53184120717 passed. Wrangler 4.177.0 dry run built 110 public files from a clean checkout.
 
-Next: Automate date and venue comparison scoped to the main event (related articles also have dates). Validate review output before enabling publication. Check scheduled persistence separately.
+- Lugo library publication enabled after checking main article title, venue, municipality, Galician date, calendar and ticket evidence. Six verified, three added and three matched Cultura records enriched. A repeat produced no changes. 28 tests passed, 357 events validated. Unknown durations remain unset.
+
+Next: verify source health persistence and follow the scheduled run. Review remaining municipal adapters and registration delivery.

@@ -5964,9 +5964,9 @@
     "date": "2027-01-09",
     "source_url": "https://www.cultura.gal/gl/evento/129723/13/158024",
     "category": "Cultura",
-    "audience": "unknown",
+    "audience": "kids",
     "modality": "presencial",
-    "price": null,
+    "price": 0,
     "verified": true,
     "verified_on": "2026-12-28",
     "source_id": "cultura:158024",
@@ -5975,7 +5975,15 @@
     "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/yeste.jpeg",
     "image_credit": "Cultura de Galicia · Xunta de Galicia",
     "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
-    "id": "qf-1cac071d2f7cc0e64e3b4403"
+    "id": "qf-1cac071d2f7cc0e64e3b4403",
+    "additional_sources": [
+      "https://bibliotecas.xunta.gal/gl/lugo/axenda/cuentos-con-talla-s"
+    ],
+    "registration_required": true,
+    "summary": {
+      "gl": "Entrada de balde. Para nenos/as entre 3 e 5 anos acompañados dun adulto (15 prazas). Inscrición previa desde o luns anterior na sala infantil ou no teléfono 982828329",
+      "es": "Entrada gratuita con inscripción previa. Consulta en la ficha oficial las edades, plazas y condiciones de inscripción."
+    }
   },
   {
     "title": {
@@ -8146,9 +8154,9 @@
     "date": "2027-01-13",
     "source_url": "https://www.cultura.gal/gl/evento/129790/13/158077",
     "category": "Cultura",
-    "audience": "unknown",
+    "audience": "adult",
     "modality": "presencial",
-    "price": null,
+    "price": 0,
     "verified": true,
     "verified_on": "2026-12-31",
     "source_id": "cultura:158077",
@@ -8157,7 +8165,15 @@
     "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/cartel_maria_da_pontragha_web.jpg",
     "image_credit": "Cultura de Galicia · Xunta de Galicia",
     "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
-    "id": "qf-16433cb454e570ce6f437596"
+    "id": "qf-16433cb454e570ce6f437596",
+    "additional_sources": [
+      "https://bibliotecas.xunta.gal/gl/lugo/axenda/coa-palabra-na-boca"
+    ],
+    "registration_required": false,
+    "summary": {
+      "gl": "Entrada de balde",
+      "es": "Entrada gratuita"
+    }
   },
   {
     "title": {
@@ -8379,9 +8395,9 @@
     "date": "2027-01-16",
     "source_url": "https://www.cultura.gal/gl/evento/129725/13/158026",
     "category": "Cultura",
-    "audience": "unknown",
+    "audience": "kids",
     "modality": "presencial",
-    "price": null,
+    "price": 0,
     "verified": true,
     "verified_on": "2027-01-01",
     "source_id": "cultura:158026",
@@ -8390,7 +8406,15 @@
     "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/porquino_vai_ao_mar_ana_carreira.png",
     "image_credit": "Cultura de Galicia · Xunta de Galicia",
     "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
-    "id": "qf-c58247515dfa9bf3dc6aa20c"
+    "id": "qf-c58247515dfa9bf3dc6aa20c",
+    "additional_sources": [
+      "https://bibliotecas.xunta.gal/gl/lugo/axenda/porquino-vai-ao-mar"
+    ],
+    "registration_required": true,
+    "summary": {
+      "gl": "Entrada de balde. Para nenos/as de 0 a 3 anos, na compaña dun adulto (20 prazas). Inscrición previa desde o luns anterior na sala infantil ou no teléfono 982828329",
+      "es": "Entrada gratuita con inscripción previa. Consulta en la ficha oficial las edades, plazas y condiciones de inscripción."
+    }
   },
   {
     "title": {
@@ -8774,6 +8798,30 @@
   },
   {
     "title": {
+      "gl": "Contos de Meiga",
+      "es": "Contos de Meiga"
+    },
+    "town": "Lugo",
+    "venue": "Biblioteca Pública de Lugo",
+    "date": "2027-01-23",
+    "source_url": "https://bibliotecas.xunta.gal/gl/lugo/axenda/contos-de-meiga",
+    "category": "Cultura",
+    "audience": "family",
+    "modality": "presencial",
+    "price": 0,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "time": "12:00",
+    "source_id": "library:https://bibliotecas.xunta.gal/gl/lugo/axenda/contos-de-meiga",
+    "registration_required": false,
+    "summary": {
+      "gl": "Entrada de balde",
+      "es": "Entrada gratuita"
+    },
+    "id": "qf-d727cc6a318c04d2208e992f"
+  },
+  {
+    "title": {
       "gl": "XVII Noites de Retranca",
       "es": "XVII Noites de Retranca"
     },
@@ -8879,6 +8927,30 @@
     "end_time": "20:00",
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/57357",
     "id": "qf-bd542e42c3e6323ba883f8d4"
+  },
+  {
+    "title": {
+      "gl": "Camiños de terra",
+      "es": "Camiños de terra"
+    },
+    "town": "Lugo",
+    "venue": "Biblioteca Pública de Lugo",
+    "date": "2027-01-27",
+    "source_url": "https://bibliotecas.xunta.gal/gl/lugo/axenda/caminos-de-terra",
+    "category": "Cultura",
+    "audience": "adult",
+    "modality": "presencial",
+    "price": 0,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "time": "20:00",
+    "source_id": "library:https://bibliotecas.xunta.gal/gl/lugo/axenda/caminos-de-terra",
+    "registration_required": false,
+    "summary": {
+      "gl": "Entrada de balde",
+      "es": "Entrada gratuita"
+    },
+    "id": "qf-a88c3d839113d95a6c839899"
   },
   {
     "title": {
@@ -8996,6 +9068,30 @@
     ],
     "source_id": "coruna:1453922981874",
     "id": "qf-a5c8848dd682fbe1c40db71e"
+  },
+  {
+    "title": {
+      "gl": "Viaxando con lápis e papel",
+      "es": "Viaxando con lápis e papel"
+    },
+    "town": "Lugo",
+    "venue": "Biblioteca Pública de Lugo",
+    "date": "2027-01-30",
+    "source_url": "https://bibliotecas.xunta.gal/gl/lugo/axenda/viaxando-con-lapis-e-papel",
+    "category": "Cultura",
+    "audience": "kids",
+    "modality": "presencial",
+    "price": 0,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "time": "12:00",
+    "source_id": "library:https://bibliotecas.xunta.gal/gl/lugo/axenda/viaxando-con-lapis-e-papel",
+    "registration_required": true,
+    "summary": {
+      "gl": "Entrada de balde. Para nenos/as de 6 a 12 anos, (15 prazas). Inscrición previa desde o luns anterior na sala infantil ou no teléfono 982828329",
+      "es": "Entrada gratuita con inscripción previa. Consulta en la ficha oficial las edades, plazas y condiciones de inscripción."
+    },
+    "id": "qf-3cd8218c2f733233642d86d9"
   },
   {
     "title": {
