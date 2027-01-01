@@ -466,6 +466,45 @@ def discover_library(source, fetch, today):
         raise ValueError('No official library detail links extracted')
     return list(pending.values())
 
+def library_ics_times(data):
+    """Accept one explicit, timed VEVENT; reject ambiguous or cancelled records."""
+    raw=data.decode('utf-8-sig') if isinstance(data,bytes) else data
+    raw=re.sub(r'\r?\n[ \t]','',raw)
+    blocks=re.findall(r'BEGIN:VEVENT\r?\n(.*?)\r?\nEND:VEVENT',raw,re.S)
+    if len(blocks)!=1: raise ValueError('expected one calendar event')
+    fields={}
+    for line in blocks[0].splitlines():
+        key,sep,value=line.partition(':')
+        if sep: fields.setdefault(key.split(';')[0],[]).append((key,value))
+    if any(v.upper()=='CANCELLED' for _,v in fields.get('STATUS',[])) or 'RRULE' in fields:
+        raise ValueError('cancelled or recurring calendar event requires review')
+    def stamp(name):
+        values=fields.get(name,[])
+        if len(values)!=1: raise ValueError('missing or ambiguous '+name)
+        key,value=values[0]
+        if not re.fullmatch(r'\d{8}T\d{6}Z?',value): raise ValueError('explicit time required')
+        dt=datetime.strptime(value.rstrip('Z'),'%Y%m%dT%H%M%S')
+        if value.endswith('Z'):
+            return dt.replace(tzinfo=ZoneInfo('UTC')).astimezone(ZoneInfo('Europe/Madrid'))
+        if 'TZID=Europe/Madrid' not in key: raise ValueError('unknown calendar timezone')
+        return dt.replace(tzinfo=ZoneInfo('Europe/Madrid'))
+    start=stamp('DTSTART'); end=stamp('DTEND')
+    if end<=start: raise ValueError('invalid calendar duration')
+    return start,end
+
+def enrich_library_candidate(candidate,fetch):
+    url=candidate['url']; doc=parse_html(fetch(url))
+    links=set()
+    for a in doc.xpath('//a[@href]'):
+        link=urljoin(url,a.get('href'))
+        if safe_https(link) and urlparse(link).hostname==urlparse(url).hostname and ('.ics' in urlparse(link).path.lower() or 'ical' in urlparse(link).path.lower()):
+            links.add(link)
+    if len(links)!=1: raise ValueError('missing or ambiguous official calendar link')
+    start,end=library_ics_times(fetch(next(iter(links))))
+    return {**candidate,'calendar_start':start.isoformat(),'calendar_end':end.isoformat(),
+            'calendar_url':next(iter(links)),
+            'reason':'Official calendar times extracted; compare detail date, venue and registration before publication'}
+
 def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=None,report_path=None):
     today=today or today_madrid(); fetch=fetch or Fetcher()
     config=sources or json.loads(SOURCES.read_text(encoding='utf-8'))
@@ -482,6 +521,10 @@ def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=Non
                 events=[]
             elif source['type']=='library_discovery':
                 events=[]; review=discover_library(source,fetch,today)
+                for i,candidate in enumerate(review):
+                    try: review[i]=enrich_library_candidate(candidate,fetch)
+                    except Exception as ex: candidate['detail_error']=str(ex)[:250]
+                info['calendar_details']=sum('calendar_start' in item for item in review)
                 info['integration_mode']='discovery_only'
             elif source['type']=='cultura_rss':
                 events,review=parse_cultura(fetch(source['url']),today)
