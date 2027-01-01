@@ -58,6 +58,64 @@ def sarria(doc, url, today):
     return list(links.values())
 
 
+def sarria_details(days, fetch):
+    """Deduplicate by municipal event URL, never by title or date range."""
+    events = {}
+    pending = []
+    for index, day in enumerate(days):
+        if index >= 10:
+            pending.append({**day, "reason": "Daily page limit"})
+            continue
+        try:
+            page = parse_html(fetch(day["url"]))
+            found = {}
+            for anchor in page.xpath('descendant-or-self::a[contains(concat(" ",normalize-space(@class)," ")," rs_event_link ")]'):
+                path = anchor.get("href", "")
+                title = clean(anchor.text_content())
+                if title and re.fullmatch(r"/gl/turismo/que-facer/ferias-festas-eventos/evento/\d+-[a-z0-9-]+", path):
+                    found[urljoin(day["url"], path)] = title
+            if len(found) != day["listed_count"]:
+                raise ValueError("Day and event counts differ")
+            for url, title in found.items():
+                entry = events.setdefault(url, {"url": url, "title": title, "listed_days": []})
+                entry["listed_days"].append(day["day"])
+                if title != entry["title"]:
+                    entry["reason"] = "Titles differ across days"
+        except Exception as exc:
+            pending.append({**day, "reason": str(exc)[:180]})
+
+    for index, entry in enumerate(events.values()):
+        if "reason" in entry:
+            continue
+        if index >= 10:
+            entry["reason"] = "Detail page limit"
+            continue
+        try:
+            doc = parse_html(fetch(entry["url"]))
+            scripts = doc.xpath('//script[@type="application/ld+json"]/text()')
+            data = [json.loads(raw) for raw in scripts]
+            event, = [obj for obj in data if isinstance(obj, dict) and obj.get("@type") == "Event"]
+            heading, = doc.xpath("//h1")
+            if (event["url"] != entry["url"] or clean(event["name"]) != entry["title"]
+                    or clean(heading.text_content()) != entry["title"]
+                    or event["eventStatus"].split("/")[-1] != "EventScheduled"):
+                raise ValueError("Unconfirmed municipal event identity or status")
+            start = datetime.fromisoformat(event["startDate"])
+            end = datetime.fromisoformat(event["endDate"])
+            if (end < start or not all(start.date().isoformat() <= day <= end.date().isoformat()
+                                       for day in entry["listed_days"])):
+                raise ValueError("Day outside official event range")
+            venue = clean(event["location"]["name"])
+            visible, = doc.xpath('//*[@id="rsepro-event-location"]//a')
+            if not venue or clean(visible.text_content()) != venue:
+                raise ValueError("Venue mismatch")
+            entry.update(venue=venue, start=start.isoformat(), end=end.isoformat(),
+                         reason="Check actual sessions and admission before publication")
+        except Exception as exc:
+            entry["reason"] = str(exc)[:180]
+    return list(events.values()) + pending
+
+
 def lugo(doc, url, today):
     cells = doc.xpath('//td[starts-with(@id,"agenda-")]')
     if not cells:
@@ -98,6 +156,9 @@ def discover(fetch=None, sources=None, today=None):
             doc = parse_html(fetch(url))
             if host in PARSERS:
                 entries = PARSERS[host](doc, url, today)
+                if host == "www.sarria.gal":
+                    record["listed_days"] = len(entries)
+                    entries = sarria_details(entries, fetch)
                 record.update(status="review_required" if entries else "empty", links=entries)
                 continue
             links = {}
