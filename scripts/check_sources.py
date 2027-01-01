@@ -17,7 +17,9 @@ def source_rows():
     return [*config['sources'],*config['candidates'],*directory]
 
 def check_group(items):
-    fetch=Fetcher(timeout=10)
+    # Lugo municipal pages exceeded ten seconds during live checks.
+    host=urlparse(items[0]).hostname
+    fetch=Fetcher(timeout=22 if host=='concellodelugo.gal' else 10)
     results={}
     for url in items:
         try:
