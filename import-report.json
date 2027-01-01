@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "results": [
     {
       "name": "Cultura de Galicia — RSS axenda",
       "url": "https://www.cultura.gal/gl/rssaxenda",
       "status": "ok",
-      "verified": 3,
+      "verified": 4,
       "review": 0,
       "review_examples": []
     },
@@ -13,51 +13,55 @@
       "name": "UNED — índice oficial de actividades",
       "url": "https://extension.uned.es/indice",
       "status": "partial",
-      "verified": 29,
-      "review": 3,
+      "verified": 31,
+      "review": 5,
       "review_examples": [
         {
-          "title": "AUDITORIA POSTERIOR AL DESPACHO ADUANERO",
-          "url": "https://extension.uned.es/actividad/idactividad/53427",
+          "title": "CURSO DE CONVERSACIÓN EN INGLÉS - C1 Speaking",
+          "url": "https://extension.uned.es/actividad/idactividad/54669",
           "status": "pending_review",
           "reason": "public registration link not found; access not confirmed"
         },
         {
-          "title": "Cuerpo, Vestido y Cultura: La Construcción Simbólica de la Apariencia",
-          "url": "https://extension.uned.es/actividad/idactividad/52753",
+          "title": "CURSO DE CONVERSACIÓN EN INGLÉS - B2 Speaking",
+          "url": "https://extension.uned.es/actividad/idactividad/54687",
           "status": "pending_review",
           "reason": "public registration link not found; access not confirmed"
         },
         {
-          "title": "El diálogo entre el arte y las ciencias sociales (Online)",
-          "url": "https://extension.uned.es/actividad/idactividad/49853",
+          "title": "CURSO DE CONVERSACIÓN EN INGLÉS - B1 Speaking",
+          "url": "https://extension.uned.es/actividad/idactividad/54665",
           "status": "pending_review",
           "reason": "public registration link not found; access not confirmed"
+        },
+        {
+          "title": "Flamenco: familia de cantiñas (alegrías, mirabrás, caracoles...)",
+          "url": "https://extension.uned.es/actividad/idactividad/57635",
+          "status": "pending_review",
+          "reason": "public registration link not found; access not confirmed"
+        },
+        {
+          "url": "https://extension.uned.es/indice",
+          "status": "pending_review",
+          "reason": "7 listings deferred by detail request limit"
         }
       ]
     },
     {
       "name": "Concello da Coruña — axenda de concertos",
       "url": "https://www.coruna.gal/cultura/es/agenda/proximos-eventos?argIdioma=es&categoriaID=1416881828804",
-      "status": "partial",
-      "verified": 10,
-      "review": 1,
-      "review_examples": [
-        {
-          "title": "Aplazamiento concierto CAMELA - Tour 2026",
-          "url": "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/aplazamiento-concierto-camela-tour-2026/suceso/1453919187592",
-          "status": "pending_review",
-          "reason": "Cancellation or postponement notice; verify replacement date"
-        }
-      ]
+      "status": "ok",
+      "verified": 11,
+      "review": 0,
+      "review_examples": []
     }
   ],
-  "added": 4,
+  "added": 6,
   "updated": 0,
-  "total": 348,
+  "total": 354,
   "active": 204,
-  "archived": 144,
-  "matched_existing": 38,
+  "archived": 150,
+  "matched_existing": 40,
   "possible_duplicates": 0,
   "validation_errors": []
 }

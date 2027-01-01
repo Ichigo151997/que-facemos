@@ -3281,5 +3281,34 @@
     "source": "VivaLugo — artes escénicas e música",
     "status": "pending_review",
     "reason": "Listing only: check full event date, timing, access, location and price."
+  },
+  {
+    "title": "CURSO DE CONVERSACIÓN EN INGLÉS - C1 Speaking",
+    "url": "https://extension.uned.es/actividad/idactividad/54669",
+    "status": "pending_review",
+    "reason": "public registration link not found; access not confirmed"
+  },
+  {
+    "title": "CURSO DE CONVERSACIÓN EN INGLÉS - B2 Speaking",
+    "url": "https://extension.uned.es/actividad/idactividad/54687",
+    "status": "pending_review",
+    "reason": "public registration link not found; access not confirmed"
+  },
+  {
+    "title": "CURSO DE CONVERSACIÓN EN INGLÉS - B1 Speaking",
+    "url": "https://extension.uned.es/actividad/idactividad/54665",
+    "status": "pending_review",
+    "reason": "public registration link not found; access not confirmed"
+  },
+  {
+    "title": "Flamenco: familia de cantiñas (alegrías, mirabrás, caracoles...)",
+    "url": "https://extension.uned.es/actividad/idactividad/57635",
+    "status": "pending_review",
+    "reason": "public registration link not found; access not confirmed"
+  },
+  {
+    "url": "https://extension.uned.es/indice",
+    "status": "pending_review",
+    "reason": "7 listings deferred by detail request limit"
   }
 ]

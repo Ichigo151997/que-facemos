@@ -8371,6 +8371,29 @@
   },
   {
     "title": {
+      "gl": "Porquiño vai ao mar",
+      "es": "Porquiño vai ao mar"
+    },
+    "town": "Lugo",
+    "venue": "Biblioteca Pública de Lugo",
+    "date": "2027-01-16",
+    "source_url": "https://www.cultura.gal/gl/evento/129725/13/158026",
+    "category": "Cultura",
+    "audience": "unknown",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "source_id": "cultura:158026",
+    "time": "12:00",
+    "image_url": "https://www.cultura.gal/sites/default/files/images/evento/porquino_vai_ao_mar_ana_carreira.png",
+    "original_image_url": "https://www.cultura.gal/sites/default/files/images/evento/porquino_vai_ao_mar_ana_carreira.png",
+    "image_credit": "Cultura de Galicia · Xunta de Galicia",
+    "image_permission_url": "https://www.cultura.gal/es/aviso-legal",
+    "id": "qf-c58247515dfa9bf3dc6aa20c"
+  },
+  {
+    "title": {
       "gl": "Atlántica Wrestling Esmorga",
       "es": "Atlántica Wrestling Esmorga"
     },
@@ -9533,6 +9556,82 @@
   },
   {
     "title": {
+      "gl": "El arte de escribir novela criminal",
+      "es": "El arte de escribir novela criminal"
+    },
+    "town": "Online",
+    "venue": "UNED Madrid",
+    "date": "2027-02-16",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57279",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 150.0,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "organizer": "UNED Madrid",
+    "source_id": "uned:57279",
+    "end_date": "2027-04-27",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-16",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-23",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-03-02",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-03-09",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-03-16",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-03-30",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-04-06",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-04-13",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-04-20",
+        "time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-04-27",
+        "time": "19:00",
+        "end_time": "21:00"
+      }
+    ],
+    "time": "19:00",
+    "end_time": "21:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57279",
+    "id": "qf-d1f340f24e0a5f6133ef2714"
+  },
+  {
+    "title": {
       "gl": "Comer con consciencia: fundamentos y prácticas de mindful eating. Parte I (2.ª edición)",
       "es": "Comer con consciencia: fundamentos y prácticas de mindful eating. Parte I (2.ª edición)"
     },
@@ -9848,6 +9947,57 @@
   },
   {
     "title": {
+      "gl": "El mundo de los jardines",
+      "es": "El mundo de los jardines"
+    },
+    "town": "Online",
+    "venue": "UNED Madrid Sur",
+    "date": "2027-02-18",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56999",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 30.0,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "organizer": "UNED Madrid Sur",
+    "source_id": "uned:56999",
+    "end_date": "2027-05-13",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-18",
+        "time": "19:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-03-04",
+        "time": "19:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-04-01",
+        "time": "19:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-05-06",
+        "time": "19:30",
+        "end_time": "21:30"
+      },
+      {
+        "date": "2027-05-13",
+        "time": "19:30",
+        "end_time": "21:30"
+      }
+    ],
+    "time": "19:30",
+    "end_time": "21:30",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56999",
+    "id": "qf-559d9943b490676cced47500"
+  },
+  {
+    "title": {
       "gl": "The Book of Mormon — musical",
       "es": "The Book of Mormon — musical"
     },
@@ -9926,6 +10076,185 @@
     ],
     "registration_url": "https://extension.uned.es/inscripcion/idactividad/54239",
     "id": "qf-cfd36544ade8b21584fee8fd"
+  },
+  {
+    "title": {
+      "gl": "Iniciación a la apreciación de la pintura: ampliación I cómo mirar un cuadro (pintura figurativa). 3ª edición.",
+      "es": "Iniciación a la apreciación de la pintura: ampliación I cómo mirar un cuadro (pintura figurativa). 3ª edición."
+    },
+    "town": "Online",
+    "venue": "UNED Madrid",
+    "date": "2027-02-19",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56785",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 70.0,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "organizer": "UNED Madrid",
+    "source_id": "uned:56785",
+    "end_date": "2027-04-02",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-19",
+        "time": "09:30",
+        "end_time": "11:30"
+      },
+      {
+        "date": "2027-02-26",
+        "time": "09:30",
+        "end_time": "11:30"
+      },
+      {
+        "date": "2027-03-05",
+        "time": "09:30",
+        "end_time": "11:30"
+      },
+      {
+        "date": "2027-03-12",
+        "time": "09:30",
+        "end_time": "11:30"
+      },
+      {
+        "date": "2027-04-02",
+        "time": "10:00",
+        "end_time": "12:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56785",
+    "id": "qf-f8efb32dce8d1eca80f4e4be"
+  },
+  {
+    "title": {
+      "gl": "Investigación criminal: inspección ocular y prueba",
+      "es": "Investigación criminal: inspección ocular y prueba"
+    },
+    "town": "Online",
+    "venue": "UNED Madrid",
+    "date": "2027-02-19",
+    "source_url": "https://extension.uned.es/actividad/idactividad/57017",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 40.0,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "organizer": "UNED Madrid",
+    "source_id": "uned:57017",
+    "end_date": "2027-03-05",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-19",
+        "time": "17:30",
+        "end_time": "19:15"
+      },
+      {
+        "date": "2027-02-19",
+        "time": "19:15",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-02-26",
+        "time": "17:30",
+        "end_time": "19:15"
+      },
+      {
+        "date": "2027-02-26",
+        "time": "19:15",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2027-03-05",
+        "time": "17:30",
+        "end_time": "19:15"
+      },
+      {
+        "date": "2027-03-05",
+        "time": "19:15",
+        "end_time": "21:00"
+      }
+    ],
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/57017",
+    "id": "qf-71ec00efa3a6704ef841ba6e"
+  },
+  {
+    "title": {
+      "gl": "Iniciación a la apreciación de la pintura: hacia una pintura no figurativa VIII (de la figuración a la abstracción)",
+      "es": "Iniciación a la apreciación de la pintura: hacia una pintura no figurativa VIII (de la figuración a la abstracción)"
+    },
+    "town": "Online",
+    "venue": "UNED Madrid",
+    "date": "2027-02-19",
+    "source_url": "https://extension.uned.es/actividad/idactividad/56791",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 130.0,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "organizer": "UNED Madrid",
+    "source_id": "uned:56791",
+    "end_date": "2027-05-07",
+    "date_type": "range",
+    "sessions": [
+      {
+        "date": "2027-02-19",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-02-26",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-03-05",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-03-12",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-04-02",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-04-09",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-04-16",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-04-23",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-04-30",
+        "time": "12:00",
+        "end_time": "14:00"
+      },
+      {
+        "date": "2027-05-07",
+        "time": "12:00",
+        "end_time": "14:00"
+      }
+    ],
+    "time": "12:00",
+    "end_time": "14:00",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/56791",
+    "id": "qf-6b1d9df4dd9eb3521327863d"
   },
   {
     "title": {
