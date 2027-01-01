@@ -7,7 +7,7 @@ Updated: 2027-01-01
 - PR #5 merged: 554811f0ef2a2a1c7429c6cd742cd6be0b40a920. Library discovery unit tests passed; live extraction pending run 53182095753. No library event publication yet.
 - Six configured sources: four verified event importers, one discovery source, one blocked press source. Candidate directory may overlap; do not sum as unique sources.
 - Last completed dry run 53180148420: 354 total, 204 active, 150 archived, 40 matches, zero validation errors; Cultura 4, UNED 25, Coruña 11 verified; La Voz 106 links and 16 review candidates; El Progreso HTTP 403. Dry run did not publish.
-- Registration email delivery not confirmed. No credentials or paid services authorized.
+- The user confirmed receipt of the registration email during a previous signup test. No credentials or paid services authorized.
 - Municipal coverage, UI/auth security and live deployment still require independent verification.
 
 - PR #6 merged at 8d8a14a. Actions tests 53182969459 and Pages 53182969390 passed. Discovery run 53182095753 found six Lugo library candidates, zero verified.
@@ -31,6 +31,6 @@ Updated: 2027-01-01
 - Four Concello de Lugo URLs responded using a 22-second timeout. Down Lugo returned HTTP 503. Leave rate-limited O Vello Cárcere to the normal schedule. UNED Lugo DNS still pending.
 
 - PR #11 merged at 09a4678. Workflow 53186488227 confirmed all four calendars readable after increasing the timeout. Lugo empty, Sarria 7 days, Deputación 8 entries and O Vello Cárcere 16 links for review. Separate www host rate limit remains unconfirmed.
-- Replaced obsolete UNED Lugo DNS address with the institutional page, verified its heading and news section and confirmed extension index 41 selects Lugo. No matching signup confirmation found in the connected mailbox. No messages sent.
+- Replaced obsolete UNED Lugo DNS address with the institutional page, verified its heading and news section and confirmed extension index 41 selects Lugo.
 
-Next: check scheduled history retention, verify organizer details for municipal candidates and confirm registration email delivery with an authorized test mailbox.
+Next: check scheduled history retention and verify organizer details for municipal candidates.
