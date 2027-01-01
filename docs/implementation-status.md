@@ -15,4 +15,6 @@ Updated: 2027-01-01
 
 - PR #7 merged at f496dc1. Actions 53183359399 passed including browser smoke. Cloudflare Workers build failed again. Manual comparison of all six January 2027 detail pages confirmed matching ICS starts and Biblioteca Pública de Lugo as venue. Local validation checked 354 events without errors.
 
+- Cloudflare correction: Workers Builds failed on PR branches #5–7 but succeeded on their main merges and 9a11afc. PR #7 and its merge have identical trees. GitHub provides no error details. Diagnosis requires the private Cloudflare build log for 7ef16167-4dcc-45cf-a9c8-f95f9a403a9f.
+
 Next: inspect dry runs 53182969381 and 53183484916. Automate date and venue comparison scoped to the main event (related articles also have dates). Validate review output before enabling publication. Check scheduled persistence separately.
