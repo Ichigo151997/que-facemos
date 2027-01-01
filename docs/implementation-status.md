@@ -17,4 +17,7 @@ Updated: 2027-01-01
 
 - Cloudflare correction: Workers Builds failed on PR branches #5–7 but succeeded on their main merges and 9a11afc. PR #7 and its merge have identical trees. GitHub provides no error details. The supplied log for 7ef16167-4dcc-45cf-a9c8-f95f9a403a9f confirms Wrangler 4.177.0 rejected preview because the previews block was missing. Added wrangler.json with previews enabled and a public-only dist build.
 
-Next: inspect dry runs 53182969381 and 53183484916. Automate date and venue comparison scoped to the main event (related articles also have dates). Validate review output before enabling publication. Check scheduled persistence separately.
+- Dry runs 53182969381 and 53183484916 confirmed library calendar extraction improved from 0 to 6 of 6 candidates. Zero published.
+- PR #8 merged at c4f3b1c. Cloudflare main build passed, branch preview passed in 30s and Actions 53184120717 passed. Wrangler 4.177.0 dry run built 110 public files from a clean checkout.
+
+Next: Automate date and venue comparison scoped to the main event (related articles also have dates). Validate review output before enabling publication. Check scheduled persistence separately.
