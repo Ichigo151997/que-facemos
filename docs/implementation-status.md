@@ -52,4 +52,6 @@ Updated: 2027-01-01
 - PR #14 merged at 3177fa4. Run 53189653628 read all six agendas with no source errors. Monforte and Lugo empty, six Viveiro cards flagged. Guitiriz homepage verified at the root and directory URL corrected.
 - Ribadeo municipal Christmas programme, page 2, supplied six January 2027 entries. No inferred admission prices. Other items require venue, route or public access confirmation. The municipal RSS contains general news. No calendar feed confirmed. 370 records validated, no changes on repeat merge.
 
+- PR #15 merged at 092dc9a. Public Pages run 53190092478 and Cloudflare Workers passed. Verified 370 records (220 active on January 1), including six Ribadeo entries and four from the Begonte organizer, plus the corrected Guitiriz homepage. The latest source health run remains manual.
+
 Next: check scheduled history retention, verify post-Epiphany visiting hours and locate an official accessible Ribadeo calendar feed.
