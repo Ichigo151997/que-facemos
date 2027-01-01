@@ -27,4 +27,7 @@ Updated: 2027-01-01
 
 - PR #10 merged at 8ead494. Tests 53185199228 and Cloudflare preview passed. Public Pages data contained 357 events including all six Lugo library sources. Full dry run 53185053691 confirmed 6 library events, 207 active and 150 archived across the catalog, 46 matches, no duplicates flagged or validation errors. The follow-up dry run is 53185343818.
 
-Next: check scheduled history retention. Review seven outstanding probe failures (five timeouts, one DNS error, one rate limit), remaining municipal adapters and registration email delivery. Do not retry restricted sources outside normal access rules.
+- Import 53185343818 passed. Daily review now includes Lugo and Sarria municipal calendars and the provincial tourism agenda. Live samples showed an empty Lugo calendar, 7 Sarria days and 8 provincial records. Dates are unverified, never automatically published. 32 tests passed.
+- Four Concello de Lugo URLs responded using a 22-second timeout. Down Lugo returned HTTP 503. Leave rate-limited O Vello Cárcere to the normal schedule. UNED Lugo DNS still pending.
+
+Next: check scheduled history retention, verify organizer details for municipal candidates and confirm registration email delivery with an authorized test mailbox.

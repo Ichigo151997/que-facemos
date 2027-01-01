@@ -94,9 +94,9 @@
       "name": "Axenda cultural municipal Lugo — concertos, teatro e humor",
       "url": "https://concellodelugo.gal/gl/turismo/axenda-en-curso",
       "type": "municipal_agenda",
-      "status": "candidate_pending_validation",
+      "status": "discovery_only",
       "priority": "high",
-      "integration_strategy": "review_concerts_theatre_comedy_events",
+      "integration_strategy": "daily_discovery_and_review",
       "publish_policy": "manual_verification",
       "notes": "Verificar cartel, data, recinto, entradas e ligazón oficial antes de publicar."
     },
@@ -607,10 +607,11 @@
       "name": "Turismo Deputación de Lugo — agenda provincial",
       "url": "https://turismo.deputacionlugo.gal/es/eventos-todos?field_date_month=All&field_date_year=All&page=0",
       "type": "provincial_calendar",
-      "status": "listing_access_verified_adapter_pending",
+      "status": "discovery_only",
       "priority": "high",
-      "publish_policy": "manual_verification_until_parser_tested",
-      "notes": "Revisada 2026-12-22. Incluye festivales 2027 y eventos rurales. Las fechas estructuradas pueden contradecir el texto (XuvenLugo: fin 07/06/2027 frente a últimas sesiones 7 de enero); contrastar con organizador, no asumir horas de apertura ni recinto."
+      "publish_policy": "manual_verification",
+      "notes": "Revisada 2026-12-22. Incluye festivales 2027 y eventos rurales. Las fechas estructuradas pueden contradecir el texto (XuvenLugo: fin 07/06/2027 frente a últimas sesiones 7 de enero); contrastar con organizador, no asumir horas de apertura ni recinto.",
+      "integration_strategy": "daily_discovery_and_review"
     },
     {
       "name": "A Hedreira — calendario e obradoiros",
@@ -696,9 +697,9 @@
       "name": "Concello de Sarria — axenda oficial e programa Nadal 2026-27",
       "url": "https://www.sarria.gal/gl/cidadania/participacion/eventos",
       "type": "municipal_calendar",
-      "status": "official_calendar_verified_detail_pending",
+      "status": "discovery_only",
       "priority": "high",
-      "integration_strategy": "use official events calendar and Christmas program; verify each date, eligibility, registration and dedup",
+      "integration_strategy": "daily_discovery_and_review",
       "publish_policy": "manual_verification",
       "notes": "2026-12-22: Official events calendar exists. Deputacion official 2026-12-18 notice confirms ~30 Christmas activities 2026-12-15 to 2027-01-15, free Circus Nova Áurea performances; official Sarria Concilia ludoteca 2026-12-22 to 2027-01-07 but applications closed 2026-12-07; do not imply open registration."
     },
