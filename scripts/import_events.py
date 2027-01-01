@@ -449,6 +449,23 @@ def discover_press(source, fetch, today, existing):
              'pending_review': len(pending), 'access_errors': errors}
     return pending, stats
 
+def discover_library(source, fetch, today):
+    """Discover official detail URLs without assuming listing dates are correct."""
+    root=source['url'].rstrip('/')
+    doc=parse_html(fetch(root))
+    pending={}
+    for a in doc.xpath('//a[@href]'):
+        url=urljoin(root+'/',a.get('href')).split('#')[0].split('?')[0]
+        if not url.startswith(root+'/') or not re.fullmatch(r'[a-z0-9][a-z0-9-]*',url[len(root)+1:]):
+            continue
+        title=clean(a.text_content())
+        if title:
+            pending[url]={'title':title,'url':url,'status':'pending_review',
+                          'reason':'Official library detail: verify date, time and registration before publication'}
+    if not pending:
+        raise ValueError('No official library detail links extracted')
+    return list(pending.values())
+
 def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=None,report_path=None):
     today=today or today_madrid(); fetch=fetch or Fetcher()
     config=sources or json.loads(SOURCES.read_text(encoding='utf-8'))
@@ -463,6 +480,9 @@ def import_events(dry_run=False,center_limit=8,fetch=None,today=None,sources=Non
                 review, stats = discover_press(source, fetch, today, existing)
                 info.update(stats)
                 events=[]
+            elif source['type']=='library_discovery':
+                events=[]; review=discover_library(source,fetch,today)
+                info['integration_mode']='discovery_only'
             elif source['type']=='cultura_rss':
                 events,review=parse_cultura(fetch(source['url']),today)
                 for event in events[:12]:

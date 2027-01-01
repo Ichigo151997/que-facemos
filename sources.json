@@ -50,6 +50,13 @@
         "https://www.lavozdegalicia.es/amarina/",
         "https://www.lavozdegalicia.es/lemos/"
       ]
+    },
+    {
+      "name": "Biblioteca Pública de Lugo — descubrimento oficial",
+      "url": "https://bibliotecas.xunta.gal/gl/lugo/axenda",
+      "type": "library_discovery",
+      "status": "validated",
+      "notes": "Discovery only; detail parser and live extraction validation pending."
     }
   ],
   "candidates": [
