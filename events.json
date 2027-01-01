@@ -4737,6 +4737,37 @@
   },
   {
     "title": {
+      "gl": "XXXVII Certame Galego de Arte · José Domínguez Guizán",
+      "es": "XXXVII Certame Galego de Arte · José Domínguez Guizán"
+    },
+    "town": "Lugo",
+    "venue": "Delegación Territorial da Xunta de Galicia · Sala de exposicións",
+    "date": "2026-12-29",
+    "source_url": "https://www.belendebegonte.es/content/o-bel%C3%A9n-de-begonte-exp%C3%B3n-en-lugo-14-obras-presentadas-ao-seu-xxxvii-certame-galego-de-arte",
+    "category": "Exposicions",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "organizer": "Centro Cultural José Domínguez Guizán",
+    "summary": {
+      "gl": "Mostra das 14 obras do certame de Begonte.",
+      "es": "Exposición de las 14 obras del certamen de Begonte."
+    },
+    "additional_sources": [
+      "https://www.belendebegonte.es/content/calendario-de-o-nadal-en-begonte-2026"
+    ],
+    "end_date": "2027-01-15",
+    "date_type": "range",
+    "schedule_note": {
+      "gl": "Consulta coa sala os días e horarios de visita.",
+      "es": "Consulta con la sala los días y horarios de visita."
+    },
+    "id": "qf-10c82a9c3cbdc3bc76d9c4d7"
+  },
+  {
+    "title": {
       "gl": "Os libros fuxitivos",
       "es": "Los libros fugitivos"
     },
@@ -8485,6 +8516,31 @@
   },
   {
     "title": {
+      "gl": "Inauguración · XXXVII Certame Galego de Arte",
+      "es": "Inauguración · XXXVII Certamen Gallego de Arte"
+    },
+    "town": "Begonte",
+    "venue": "Casa da Cultura de Begonte",
+    "date": "2027-01-15",
+    "source_url": "https://www.belendebegonte.es/content/calendario-de-o-nadal-en-begonte-2026",
+    "category": "Exposicions",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "organizer": "Centro Cultural José Domínguez Guizán",
+    "summary": {
+      "gl": "A exposición chega a Begonte despois do seu paso por Lugo. Hora por confirmar.",
+      "es": "La exposición llega a Begonte tras su paso por Lugo. Hora por confirmar."
+    },
+    "additional_sources": [
+      "https://www.belendebegonte.es/content/o-bel%C3%A9n-de-begonte-exp%C3%B3n-en-lugo-14-obras-presentadas-ao-seu-xxxvii-certame-galego-de-arte"
+    ],
+    "id": "qf-c03af79c0b59b6cc18f1b35a"
+  },
+  {
+    "title": {
       "gl": "Concerto de Flora + Lu Gambinos",
       "es": "Concierto de Flora + Lu Gambinos"
     },
@@ -9216,6 +9272,29 @@
       "es": "Entrada gratuita con inscripción previa. Consulta en la ficha oficial las edades, plazas y condiciones de inscripción."
     },
     "id": "qf-3cd8218c2f733233642d86d9"
+  },
+  {
+    "title": {
+      "gl": "Clausura de O Nadal en Begonte",
+      "es": "Clausura de O Nadal en Begonte"
+    },
+    "town": "Begonte",
+    "venue": "Centro Cultural José Domínguez Guizán · Salón de actos",
+    "date": "2027-01-30",
+    "source_url": "https://www.belendebegonte.es/content/calendario-de-o-nadal-en-begonte-2026",
+    "category": "Cultura",
+    "audience": "all",
+    "modality": "presencial",
+    "price": null,
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "organizer": "Centro Cultural José Domínguez Guizán",
+    "summary": {
+      "gl": "Entrega de premios dos certames culturais e actuación de solistas das Escolas Mancomunadas de Rábade, Begonte, Outeiro de Rei e Friol.",
+      "es": "Entrega de premios de los certámenes culturales y actuación de solistas de las escuelas mancomunadas de Rábade, Begonte, Outeiro de Rei y Friol."
+    },
+    "time": "17:00",
+    "id": "qf-dbd00d60dfb75262222bd019"
   },
   {
     "title": {

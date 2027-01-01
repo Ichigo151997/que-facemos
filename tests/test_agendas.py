@@ -99,3 +99,25 @@ class AgendaTests(unittest.TestCase):
             with self.assertRaises(type(error)):
                 fetch_agenda(fetch,url)
             self.assertEqual(fetch.call_count,count)
+
+    def test_monforte_distinguishes_empty_grid_and_missing_markup(self):
+        host = 'www.monfortedelemos.es'
+        empty = '<td class="single-day no-entry" data-date="2027-01-03"></td>'
+        self.assertEqual(self.read(host, empty)['status'], 'empty')
+        self.assertEqual(self.read(host, '<p>Unavailable</p>')['status'], 'error')
+        cell = '<td class="single-day" data-date="2027-01-03"><a href="/gl/node/12">Teatro</a></td>'
+        record = self.read(host, cell + cell)
+        self.assertEqual(len(record['links']), 1)
+        self.assertEqual(record['links'][0]['day'], '2027-01-03')
+        self.assertEqual(self.read(host, cell.replace('/gl/node/12','//other.example/'))['status'], 'error')
+
+    def test_viveiro_keeps_yearless_and_archived_cards_for_review(self):
+        card = '<a class="ev" href="/eventos/festa/"><h2>Festa</h2><ul><li>Praza</li><li>3 de maio</li></ul></a>'
+        past = card.replace('festa/', 'outra/').replace('maio','maio de 2026')
+        record = self.read('viveiro.gal', card + card + past)
+        self.assertEqual(record['status'], 'review_required')
+        first, second = record['links']
+        self.assertIn('Year missing', first['warnings'][0])
+        self.assertEqual(second['warnings'], ['Past edition'])
+        self.assertNotIn('date', first)
+        self.assertEqual(first['venue'], 'Praza')
