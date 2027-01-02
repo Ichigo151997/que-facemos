@@ -5,12 +5,48 @@ import json
 from concurrent.futures import ThreadPoolExecutor
 from collections import defaultdict
 from datetime import datetime
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urlsplit, urlunsplit
 from zoneinfo import ZoneInfo
 from import_events import Fetcher, ROOT, write_json, parse_html
 from validate_events import safe_https
 
 SOCIAL = {'instagram.com','facebook.com','tiktok.com','x.com','twitter.com','linkedin.com'}
+def canonical_url(value):
+    """Deduplicate harmless URL variants while retaining query parameters."""
+    if not isinstance(value, str):
+        return None
+    value = value.strip()
+    if value.startswith('http://'):
+        value = 'https://' + value[7:]
+    try:
+        parts = urlsplit(value)
+        if parts.scheme != 'https' or not parts.hostname or parts.username or parts.password:
+            return value or None
+        hostname = parts.hostname.lower().rstrip('.')
+        port = f':{parts.port}' if parts.port and parts.port != 443 else ''
+        path = parts.path.rstrip('/') or '/'
+        return urlunsplit(('https', hostname + port, path, parts.query, ''))
+    except ValueError:
+        return value or None
+
+
+def summarize_sources(rows, history, urls):
+    """Report unique source URLs; availability is not import or publication."""
+    configured = set(urls)
+    observed = {url: history[url]['status'] for url in configured if url in history}
+    return {
+        'source_rows': len(rows),
+        'unique_urls_configured': len(configured),
+        'duplicate_url_rows': sum(row.get('url') in configured for row in rows) - len(configured),
+        'manual_review_rows': sum(row.get('status') == 'manual_review' for row in rows),
+        'unique_urls_observed': len(observed),
+        'unique_urls_reachable': sum(status == 'reachable_not_import_verified' for status in observed.values()),
+        'unique_urls_error': sum(status == 'error' for status in observed.values()),
+        'unique_urls_not_observed': len(configured) - len(observed),
+        'caveat': 'URL reachability is not validated extraction or automatic publication.',
+    }
+
+
 def source_rows():
     config=json.loads((ROOT/'sources.json').read_text())
     directory=json.loads((ROOT/'directory.json').read_text())['sources']
@@ -56,9 +92,7 @@ def main():
     report={'checked_at':now.isoformat(),'results':[]}
     rows=[];urls=[]
     for source in source_rows():
-        url=source.get('website_url') or source.get('rss_url') or source.get('url')
-        if isinstance(url,str) and url.startswith('http://'):
-            url='https://'+url[7:] # probe secure equivalent only; report exact tested URL
+        url=canonical_url(source.get('website_url') or source.get('rss_url') or source.get('url'))
         host=urlparse(url or '').hostname or ''
         result={'name':source['name'],'url':url,'configured_status':source.get('status')}
         if not url or not safe_https(url) or any(host==s or host.endswith('.'+s) for s in SOCIAL):
@@ -88,6 +122,7 @@ def main():
     report['unique_urls_configured']=len(urls)
     report['unique_urls_ever_checked']=len(report['history'])
     report['results']=rows
+    report['summary']=summarize_sources(rows, report['history'], set(urls))
     report['unique_urls_checked']=len(found)
     write_json(ROOT/'source-health.json',report)
 if __name__=='__main__': main()
