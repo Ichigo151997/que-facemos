@@ -55,3 +55,10 @@ Updated: 2027-01-01
 - PR #15 merged at 092dc9a. Public Pages run 53190092478 and Cloudflare Workers passed. Verified 370 records (220 active on January 1), including six Ribadeo entries and four from the Begonte organizer, plus the corrected Guitiriz homepage. The latest source health run remains manual.
 
 Next: check scheduled history retention, verify post-Epiphany visiting hours and locate an official accessible Ribadeo calendar feed.
+
+
+## 02/01/2027 — auditoría de fuentes y ejecución programada
+
+- Consultados el historial de Actions y el estado de main (commit `1a95b695`). El 01/01 se ejecutaron con éxito los workflows programados de importación, pruebas, descubrimiento, salud de fuentes y revisión de agendas. Sus marcas horarias reales no corresponden a las 07:00 Europe/Madrid; comprobar horario y posible retraso de GitHub Actions antes de confirmar puntualidad.
+- El informe de fuentes guardado el 01/01 a las 20:03 Europe/Madrid tiene 245 filas, 178 URL únicas configuradas, 30 URL comprobadas, 22 alcanzables, 8 errores y 15 filas de revisión manual. **Alcanzable no equivale a importación validada.**
+- Rama de mejora: se normalizan variantes no significativas de las URL (host, esquema HTTP a HTTPS, fragmentos y slash final, preservando parámetros de consulta) para evitar recuentos duplicados y se incorpora un resumen diferenciado de filas, URL únicas, accesibilidad y errores en `source-health.json`. Pruebas unitarias añadidas; publicación automática de nuevas fuentes no habilitada.
