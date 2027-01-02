@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "results": [
     {
       "name": "Cultura de Galicia — RSS axenda",
@@ -12,40 +12,10 @@
     {
       "name": "UNED — índice oficial de actividades",
       "url": "https://extension.uned.es/indice",
-      "status": "partial",
-      "verified": 31,
-      "review": 5,
-      "review_examples": [
-        {
-          "title": "CURSO DE CONVERSACIÓN EN INGLÉS - C1 Speaking",
-          "url": "https://extension.uned.es/actividad/idactividad/54669",
-          "status": "pending_review",
-          "reason": "public registration link not found; access not confirmed"
-        },
-        {
-          "title": "CURSO DE CONVERSACIÓN EN INGLÉS - B2 Speaking",
-          "url": "https://extension.uned.es/actividad/idactividad/54687",
-          "status": "pending_review",
-          "reason": "public registration link not found; access not confirmed"
-        },
-        {
-          "title": "CURSO DE CONVERSACIÓN EN INGLÉS - B1 Speaking",
-          "url": "https://extension.uned.es/actividad/idactividad/54665",
-          "status": "pending_review",
-          "reason": "public registration link not found; access not confirmed"
-        },
-        {
-          "title": "Flamenco: familia de cantiñas (alegrías, mirabrás, caracoles...)",
-          "url": "https://extension.uned.es/actividad/idactividad/57635",
-          "status": "pending_review",
-          "reason": "public registration link not found; access not confirmed"
-        },
-        {
-          "url": "https://extension.uned.es/indice",
-          "status": "pending_review",
-          "reason": "7 listings deferred by detail request limit"
-        }
-      ]
+      "status": "ok",
+      "verified": 26,
+      "review": 0,
+      "review_examples": []
     },
     {
       "name": "Concello da Coruña — axenda de concertos",
@@ -54,14 +24,95 @@
       "verified": 11,
       "review": 0,
       "review_examples": []
+    },
+    {
+      "name": "El Progreso — axenda",
+      "url": "https://www.elprogreso.es/agenda/",
+      "status": "error",
+      "verified": 0,
+      "review": 0,
+      "articles_analyzed": 0,
+      "activities_detected": 0,
+      "new_published": 0,
+      "duplicates_avoided": 0,
+      "pending_review": 0,
+      "access_errors": [
+        {
+          "url": "https://www.elprogreso.es/agenda/",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.elprogreso.es/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "review_examples": [],
+      "integration_mode": "discovery_only",
+      "error": "No article links extracted; access or parser requires validation"
+    },
+    {
+      "name": "La Voz de Galicia — Lugo",
+      "url": "https://www.lavozdegalicia.es/lugo/",
+      "status": "partial",
+      "verified": 0,
+      "review": 16,
+      "articles_analyzed": 107,
+      "activities_detected": 16,
+      "new_published": 0,
+      "duplicates_avoided": 0,
+      "pending_review": 16,
+      "access_errors": [],
+      "review_examples": [
+        {
+          "title": "Gu�a de ocio para el s�bado 2 en Lugo: la Navidad se vive en las calles con mercados y animaci�n",
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/lugo/2027/01/02/guia-ocio-sabado-2-lugo-navidad-vive-calles-mercados-animacion/0003_202701L2C6991.htm",
+          "status": "pending_review",
+          "reason": "Press discovery: verify future event date, municipality, venue and organizer before publication"
+        },
+        {
+          "title": "Los mejores planes para estrenar el 2027 en Lugo: de los ballets cl�sicos y conciertos de A�o Nuevo al San Vicenzo de R�bade o la Feira do Butelo de A Fonsagrada",
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/2026/12/30/mejores-planes-estrenar-2027-lugo-ballets-clasicos-conciertos-ano-nuevo-san-vicenzo-rabade-feira-do-butelo-fonsagrada/0003_202612L30C6992.htm",
+          "status": "pending_review",
+          "reason": "Press discovery: verify future event date, municipality, venue and organizer before publication"
+        },
+        {
+          "title": "Gu�a de ocio para Nochevieja y A�o Nuevo en Lugo: carreras y fiestas hasta la madrugada para despedir el 2026",
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/2026/12/31/guia-ocio-nochevieja-ano-nuevo-lugo-carreras-fiestas-madrugada-despedir-2026/0003_202612L31C6991.htm",
+          "status": "pending_review",
+          "reason": "Press discovery: verify future event date, municipality, venue and organizer before publication"
+        },
+        {
+          "title": "Gran festival de Navidad en el HULA con m�sica y entrega de premios",
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/2026/12/27/gran-festival-navidad-hula-musica-entrega-premios/00031798366208102870451.htm",
+          "status": "pending_review",
+          "reason": "Press discovery: verify future event date, municipality, venue and organizer before publication"
+        },
+        {
+          "title": "Los museos de Lugo recuperan la memoria de la emigraci�n: �� un exercicio contra os discursos de odio nun territorio onde conviven m�is de 126 nacionalidades�",
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/2026/12/11/museos-lugo-recuperan-memoria-emigracion-span-langgle-exercicio-contra-os-discursos-odio-nun-territorio-onde-conviven-mais-126-nacionalidadesspan/0003_202612L11C6991.htm",
+          "status": "pending_review",
+          "reason": "Press discovery: verify future event date, municipality, venue and organizer before publication"
+        }
+      ],
+      "integration_mode": "discovery_only"
+    },
+    {
+      "name": "Biblioteca Pública de Lugo — axenda verificada",
+      "url": "https://bibliotecas.xunta.gal/gl/lugo/axenda",
+      "status": "ok",
+      "verified": 6,
+      "review": 0,
+      "calendar_details": 6,
+      "integration_mode": "verified_details",
+      "review_examples": []
     }
   ],
-  "added": 6,
+  "added": 1,
   "updated": 0,
-  "total": 354,
-  "active": 204,
-  "archived": 150,
-  "matched_existing": 40,
+  "total": 371,
+  "active": 218,
+  "archived": 153,
+  "matched_existing": 46,
   "possible_duplicates": 0,
   "validation_errors": []
 }

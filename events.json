@@ -9918,6 +9918,28 @@
   },
   {
     "title": {
+      "gl": "Neuroanimación con mayores",
+      "es": "Neuroanimación con mayores"
+    },
+    "town": "Online",
+    "venue": "UNED Mérida",
+    "date": "2027-02-16",
+    "source_url": "https://extension.uned.es/actividad/idactividad/53997",
+    "category": "Cursos",
+    "audience": "adult",
+    "modality": "online",
+    "price": 25.0,
+    "verified": true,
+    "verified_on": "2027-01-02",
+    "organizer": "UNED Mérida",
+    "source_id": "uned:53997",
+    "end_date": "2027-02-17",
+    "date_type": "range",
+    "registration_url": "https://extension.uned.es/inscripcion/idactividad/53997",
+    "id": "qf-e869526ff3745766c4963041"
+  },
+  {
+    "title": {
       "gl": "La política de defensa común europea y colectiva de la OTAN ante los cambios del sistema internacional",
       "es": "La política de defensa común europea y colectiva de la OTAN ante los cambios del sistema internacional"
     },
